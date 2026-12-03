@@ -118,6 +118,31 @@ endpoint the moment somebody edits one uuid in the network tab.
   tie it to an account, and their deletion API works on identifiers you
   supply. Dropping the `_ga` cookies is the honest whole of what we can do.
 
+### ~~A rack dealt as its own answer~~ — fixed November 2026
+Every shuffle in the site and the generator was `sort(() => rng() - 0.5)`,
+which is not a shuffle: a comparator answering at random favours the order it
+started from. On a seven-letter word it left the word as it was 2.36% of the
+time, where a fair shuffle would 0.079%. Run over 2026-11-01 to 11-24, the
+generator dealt six racks that spelled a word, five of them in the dev feed
+(2026-11-20's easy rack was p-r-o-s-p-e-r, the same one anagrimoire found,
+which is how it was noticed) and one, 2026-11-23's extreme, in the
+production feed as this generator seeds it. Whether that one reached players
+depends on the deployment's `PUZZLES_SEED_SALT`, which changes every seed; not
+checked against the live feed.
+
+Now one Fisher–Yates shuffle a side (`src/shuffle.ts`, `scripts/shuffle.mjs`;
+the two copies squares and weave kept in the generator are that module now),
+ported from anagrimoire's fix. A rack is dealt until it spells no seven-letter
+word in the widest list, blocked words included, and themed and pinned racks
+the same way; not only the word it was cut from, since parsley dealt as
+"players" gives the bonus away just the same. A practice rack is dealt the
+same way against its band, and the Shuffle buttons in Scramble and Hive
+always move something (Scramble's never landing on a word). The other
+generated boards (Boxed sides, Hive letters, the Grid) are shuffled fairly
+from the first run after this, so they come out differently from then on;
+nothing already published changes. `tests/contract/racks.test.ts` runs the
+generator for 2026-11-20 and fails on the old shuffle.
+
 ### Verified results — a word list in the database
 **Built** (August 2026): `result_is_plausible` grew from arithmetic-only to
 three layers — arithmetic always; dictionary membership at the row's
