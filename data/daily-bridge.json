@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "mist",
+          "y": "proof"
+        },
+        {
+          "x": "carry",
+          "y": "reach"
+        },
+        {
+          "x": "fore",
+          "y": "thing"
+        },
+        {
+          "x": "house",
+          "y": "down"
+        },
+        {
+          "x": "back",
+          "y": "bag"
+        }
+      ],
+      "answers": "WyJydXN0Iiwib3V0IiwicGxheSIsImJyZWFrIiwiaGFuZCJd",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "door",
+          "y": "father"
+        },
+        {
+          "x": "wood",
+          "y": "shop"
+        },
+        {
+          "x": "country",
+          "y": "kick"
+        },
+        {
+          "x": "hold",
+          "y": "kill"
+        },
+        {
+          "x": "pick",
+          "y": "knife"
+        }
+      ],
+      "answers": "WyJzdGVwIiwid29yayIsInNpZGUiLCJvdmVyIiwicG9ja2V0Il0=",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "letter",
+          "y": "rest"
+        },
+        {
+          "x": "sign",
+          "y": "box"
+        },
+        {
+          "x": "mail",
+          "y": "kind"
+        },
+        {
+          "x": "wood",
+          "y": "fall"
+        },
+        {
+          "x": "log",
+          "y": "maker"
+        }
+      ],
+      "answers": "WyJoZWFkIiwicG9zdCIsIm1hbiIsIndpbmQiLCJib29rIl0=",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-04T17:02:49.369Z"
+}

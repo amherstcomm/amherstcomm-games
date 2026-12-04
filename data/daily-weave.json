@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Out on the water",
+      "cols": 6,
+      "board": [
+        "wrkafy",
+        "aapyre",
+        "fytuar",
+        "ateknt",
+        "crtaft",
+        "hcrrel",
+        "storaw",
+        "choner"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid2F0ZXJjcmFmdCIsInBhdGgiOlswLDcsMTQsMjAsMjUsMzEsMzIsMjcsMjgsMjldfSwid29yZHMiOlt7InciOiJyYWZ0IiwicGF0aCI6WzEsNiwxMiwxOV19LHsidyI6ImtheWFrIiwicGF0aCI6WzIsMyw5LDE2LDIxXX0seyJ3IjoiZmVycnkiLCJwYXRoIjpbNCwxMSwxNywxMCw1XX0seyJ3IjoicHVudCIsInBhdGgiOls4LDE1LDIyLDIzXX0seyJ3IjoieWFjaHQiLCJwYXRoIjpbMTMsMTgsMjQsMzAsMzddfSx7InciOiJ0cmF3bGVyIiwicGF0aCI6WzI2LDMzLDQwLDQxLDM1LDM0LDM5XX0seyJ3Ijoic2Nob29uZXIiLCJwYXRoIjpbMzYsNDIsNDMsMzgsNDQsNDUsNDYsNDddfV19"
+    },
+    "hard": {
+      "clue": "In bloom",
+      "cols": 7,
+      "board": [
+        "diacpeo",
+        "alrrenp",
+        "hocwbey",
+        "flouted",
+        "losadun",
+        "icrisir",
+        "lahmtea",
+        "cgazini",
+        "iroldan"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZmxvd2VyYmVkIiwicGF0aCI6WzIxLDIyLDIzLDE3LDExLDEwLDE4LDI2LDI3XX0sIndvcmRzIjpbeyJ3IjoiZGFobGlhIiwicGF0aCI6WzAsNywxNCw4LDEsMl19LHsidyI6ImNyb2N1cyIsInBhdGgiOlszLDksMTUsMTYsMjQsMzBdfSx7InciOiJwZW9ueSIsInBhdGgiOls0LDUsNiwxMiwyMF19LHsidyI6InBldHVuaWEiLCJwYXRoIjpbMTMsMTksMjUsMzMsMzQsNDAsNDhdfSx7InciOiJsaWxhYyIsInBhdGgiOlsyOCwzNSw0Miw0Myw0OV19LHsidyI6Im9yY2hpZCIsInBhdGgiOlsyOSwzNywzNiw0NCwzOCwzMl19LHsidyI6ImFzdGVyIiwicGF0aCI6WzMxLDM5LDQ2LDQ3LDQxXX0seyJ3IjoibWFyaWdvbGQiLCJwYXRoIjpbNDUsNTEsNTcsNTYsNTAsNTgsNTksNjBdfSx7InciOiJ6aW5uaWEiLCJwYXRoIjpbNTIsNTMsNTQsNjIsNTUsNjFdfV19"
+    },
+    "extreme": {
+      "clue": "Deal me in",
+      "cols": 8,
+      "board": [
+        "spcgbrdg",
+        "ardraiee",
+        "daibamuc",
+        "cewbgeeh",
+        "shssprrs",
+        "tiomuine",
+        "hemllhco",
+        "ayitpeca",
+        "sriaosan",
+        "trekerta"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2FyZGdhbWVzIiwicGF0aCI6WzI0LDE3LDksMTAsMywxMiwyMSwzMCwzOV19LCJ3b3JkcyI6W3sidyI6InNwYWRlcyIsInBhdGgiOlswLDEsOCwxNiwyNSwzNF19LHsidyI6ImNyaWJiYWdlIiwicGF0aCI6WzIsMTEsMTgsMTksMjcsMjAsMjgsMjldfSx7InciOiJicmlkZ2UiLCJwYXRoIjpbNCw1LDEzLDYsNywxNF19LHsidyI6ImV1Y2hyZSIsInBhdGgiOlsxNSwyMiwyMywzMSwzOCw0N119LHsidyI6IndoaXN0IiwicGF0aCI6WzI2LDMzLDQxLDMyLDQwXX0seyJ3Ijoic29saXRhaXJlIiwicGF0aCI6WzM1LDQyLDUxLDU4LDU5LDY3LDY2LDczLDc0XX0seyJ3IjoicGlub2NobGUiLCJwYXRoIjpbMzYsNDUsNDYsNTUsNjIsNTMsNTIsNjFdfSx7InciOiJydW1teSIsInBhdGgiOlszNyw0NCw0Myw1MCw1N119LHsidyI6ImhlYXJ0cyIsInBhdGgiOls0OCw0OSw1Niw2NSw3Miw2NF19LHsidyI6ImNhbmFzdGEiLCJwYXRoIjpbNTQsNjMsNzEsNzAsNjksNzgsNzldfSx7InciOiJwb2tlciIsInBhdGgiOls2MCw2OCw3NSw3Niw3N119XX0="
+    }
+  },
+  "fetchedAt": "2026-12-04T17:02:49.369Z"
+}

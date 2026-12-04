@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Getting around town",
+      "cols": 6,
+      "board": [
+        "rcttra",
+        "iskram",
+        "bihiwt",
+        "cnsana",
+        "tyapix",
+        "crsoyt",
+        "lefura",
+        "yrrebw"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidHJhbnNwb3J0IiwicGF0aCI6WzI0LDMxLDI2LDE5LDIwLDI3LDMzLDQwLDM1XX0sIndvcmRzIjpbeyJ3Ijoicmlja3NoYXciLCJwYXRoIjpbMCw2LDEsOCw3LDE0LDIxLDE2XX0seyJ3IjoidHJhaW4iLCJwYXRoIjpbMiw5LDEwLDE1LDIyXX0seyJ3IjoidHJhbSIsInBhdGgiOlszLDQsNSwxMV19LHsidyI6ImJpY3ljbGUiLCJwYXRoIjpbMTIsMTMsMTgsMjUsMzAsMzYsMzddfSx7InciOiJ0YXhpIiwicGF0aCI6WzE3LDIzLDI5LDI4XX0seyJ3Ijoic3Vid2F5IiwicGF0aCI6WzMyLDM5LDQ2LDQ3LDQxLDM0XX0seyJ3IjoiZmVycnkiLCJwYXRoIjpbMzgsNDUsNDQsNDMsNDJdfV19"
+    },
+    "hard": {
+      "clue": "Back to school",
+      "cols": 7,
+      "board": [
+        "echalqu",
+        "rbnnkir",
+        "saiodez",
+        "embetrm",
+        "rkaoeou",
+        "erorolr",
+        "rksrhem",
+        "cssecoe",
+        "laskrow"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2xhc3Nyb29tIiwicGF0aCI6WzQ5LDU2LDU3LDU4LDUxLDQ1LDM5LDMzLDI3XX0sIndvcmRzIjpbeyJ3IjoiZXJhc2VyIiwicGF0aCI6WzAsNywxNSwxNCwyMSwyOF19LHsidyI6ImNoYWxrIiwicGF0aCI6WzEsMiwzLDQsMTFdfSx7InciOiJxdWl6IiwicGF0aCI6WzUsNiwxMiwyMF19LHsidyI6ImJpbmRlciIsInBhdGgiOls4LDE2LDEwLDE4LDE5LDEzXX0seyJ3Ijoibm90ZWJvb2siLCJwYXRoIjpbOSwxNywyNSwyNCwyMywzMSwzNywyOV19LHsidyI6Im1hcmtlciIsInBhdGgiOlsyMiwzMCwzNiw0MywzNSw0Ml19LHsidyI6InJ1bGVyIiwicGF0aCI6WzI2LDM0LDQwLDMyLDM4XX0seyJ3IjoicmVjZXNzIiwicGF0aCI6WzQxLDQ3LDUzLDUyLDQ0LDUwXX0seyJ3IjoiaG9tZXdvcmsiLCJwYXRoIjpbNDYsNTQsNDgsNTUsNjIsNjEsNjAsNTldfV19"
+    },
+    "extreme": {
+      "clue": "Trick or treat",
+      "cols": 8,
+      "board": [
+        "gbpupkva",
+        "zorlminm",
+        "obboinpe",
+        "maieomir",
+        "hlswitsh",
+        "cplowtcl",
+        "adigieea",
+        "ynhdecnn",
+        "coorkeet",
+        "tsstumrn"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaGFsbG93ZWVuIiwicGF0aCI6WzMyLDI1LDMzLDQyLDQzLDQ0LDUzLDU0LDYzXX0sIndvcmRzIjpbeyJ3IjoiZ29ibGluIiwicGF0aCI6WzAsOSwxOCwxMSwyMCwyMV19LHsidyI6ImJyb29tc3RpY2siLCJwYXRoIjpbMSwxMCwxOSwyOCwyOSwzOCw0NSw1Miw2MSw2OF19LHsidyI6InB1bXBraW4iLCJwYXRoIjpbMiwzLDEyLDQsNSwxMywxNF19LHsidyI6InZhbXBpcmUiLCJwYXRoIjpbNiw3LDE1LDIyLDMwLDMxLDIzXX0seyJ3Ijoiem9tYmllIiwicGF0aCI6WzgsMTYsMjQsMTcsMjYsMjddfSx7InciOiJzcGlkZXIiLCJwYXRoIjpbMzQsNDEsNTAsNTksNjAsNjddfSx7InciOiJ3aXRjaCIsInBhdGgiOlszNSwzNiwzNyw0NiwzOV19LHsidyI6ImNhbmR5IiwicGF0aCI6WzQwLDQ4LDU3LDQ5LDU2XX0seyJ3IjoibGFudGVybiIsInBhdGgiOls0Nyw1NSw2Miw3MSw3MCw3OCw3OV19LHsidyI6Imdob3N0IiwicGF0aCI6WzUxLDU4LDY2LDczLDcyXX0seyJ3IjoiY29zdHVtZSIsInBhdGgiOls2NCw2NSw3NCw3NSw3Niw3Nyw2OV19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-04T17:02:50.162Z"
+}

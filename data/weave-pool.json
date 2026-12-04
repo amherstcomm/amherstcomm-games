@@ -1,0 +1,1940 @@
+{
+  "date": "2026-12-04",
+  "pool": {
+    "6x8": [
+      {
+        "clue": "Up, up, and away",
+        "cols": 6,
+        "board": [
+          "ktabip",
+          "ieihli",
+          "arsgpm",
+          "tkiaht",
+          "zeplip",
+          "nefplr",
+          "gilera",
+          "lideen"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidGFrZWZsaWdodCIsInBhdGgiOlsxOCwxMiwxOSwyNSwzMiwyNywyMCwxNSwyMiwyM119LCJ3b3JkcyI6W3sidyI6ImtpdGUiLCJwYXRoIjpbMCw2LDEsN119LHsidyI6ImFpcnNoaXAiLCJwYXRoIjpbMiw4LDEzLDE0LDksNCw1XX0seyJ3IjoiYmxpbXAiLCJwYXRoIjpbMywxMCwxMSwxNywxNl19LHsidyI6ImFpcnBsYW5lIiwicGF0aCI6WzIxLDI4LDM1LDI5LDM0LDQxLDQ3LDQ2XX0seyJ3IjoiemVwcGVsaW4iLCJwYXRoIjpbMjQsMzEsMjYsMzMsMzksMzgsMzcsMzBdfSx7InciOiJnbGlkZXIiLCJwYXRoIjpbMzYsNDIsNDMsNDQsNDUsNDBdfV19"
+      },
+      {
+        "clue": "Jewelry box",
+        "cols": 6,
+        "board": [
+          "garone",
+          "entasr",
+          "tsmgub",
+          "besaay",
+          "geetpe",
+          "znrpir",
+          "oiyhtp",
+          "rclzao"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2Vtc3RvbmVzIiwicGF0aCI6WzI0LDE5LDE0LDEzLDgsMyw0LDUsMTBdfSwid29yZHMiOlt7InciOiJnYXJuZXQiLCJwYXRoIjpbMCwxLDIsNyw2LDEyXX0seyJ3IjoiYWdhdGUiLCJwYXRoIjpbOSwxNSwyMiwyNywyNl19LHsidyI6InJ1YnkiLCJwYXRoIjpbMTEsMTYsMTcsMjNdfSx7InciOiJiZXJ5bCIsInBhdGgiOlsxOCwyNSwzMiwzOCw0NF19LHsidyI6InNhcHBoaXJlIiwicGF0aCI6WzIwLDIxLDI4LDMzLDM5LDM0LDM1LDI5XX0seyJ3IjoiemlyY29uIiwicGF0aCI6WzMwLDM3LDQyLDQzLDM2LDMxXX0seyJ3IjoidG9wYXoiLCJwYXRoIjpbNDAsNDcsNDEsNDYsNDVdfV19"
+      },
+      {
+        "clue": "Picture perfect",
+        "cols": 6,
+        "board": [
+          "htogtr",
+          "pofrip",
+          "dmrapo",
+          "aeaipd",
+          "rmxexh",
+          "okecop",
+          "orlasu",
+          "aremer"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGhvdG9ncmFwaCIsInBhdGgiOls2LDAsNywxLDIsMyw5LDE1LDIyLDI5XX0sIndvcmRzIjpbeyJ3IjoidHJpcG9kIiwicGF0aCI6WzQsNSwxMCwxMSwxNywyM119LHsidyI6ImZyYW1lIiwicGF0aCI6WzgsMTQsMjAsMTMsMTldfSx7InciOiJkYXJrcm9vbSIsInBhdGgiOlsxMiwxOCwyNCwzMSwzNywzNiwzMCwyNV19LHsidyI6InBpeGVsIiwicGF0aCI6WzE2LDIxLDI2LDMyLDM4XX0seyJ3IjoiZXhwb3N1cmUiLCJwYXRoIjpbMjcsMjgsMzUsMzQsNDAsNDEsNDcsNDZdfSx7InciOiJjYW1lcmEiLCJwYXRoIjpbMzMsMzksNDUsNDQsNDMsNDJdfV19"
+      },
+      {
+        "clue": "Strike up the band",
+        "cols": 6,
+        "board": [
+          "tbment",
+          "uuavis",
+          "irtpog",
+          "nsiful",
+          "bainii",
+          "anndtv",
+          "jodaai",
+          "oelrlo"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaW5zdHJ1bWVudHMiLCJwYXRoIjpbMTIsMTgsMTksMTQsMTMsNywyLDMsNCw1LDExXX0sIndvcmRzIjpbeyJ3IjoidHViYSIsInBhdGgiOlswLDYsMSw4XX0seyJ3IjoidmlvbGluIiwicGF0aCI6WzksMTAsMTYsMjMsMjgsMjddfSx7InciOiJwaWFubyIsInBhdGgiOlsxNSwyMCwyNSwzMiwzN119LHsidyI6Imd1aXRhciIsInBhdGgiOlsxNywyMiwyOSwzNCw0MCw0NV19LHsidyI6ImZpZGRsZSIsInBhdGgiOlsyMSwyNiwzMywzOCw0NCw0M119LHsidyI6ImJhbmpvIiwicGF0aCI6WzI0LDMwLDMxLDM2LDQyXX0seyJ3IjoidmlvbGEiLCJwYXRoIjpbMzUsNDEsNDcsNDYsMzldfV19"
+      },
+      {
+        "clue": "Going nuts",
+        "cols": 6,
+        "board": [
+          "acpeac",
+          "aorchn",
+          "mlnesr",
+          "nocket",
+          "dahken",
+          "trartu",
+          "ucztnl",
+          "nelnue"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibnV0Y3JhY2tlciIsInBhdGgiOls0MiwzNiwzMCwzNywzMSwyNSwyMCwyNywyMiwxN119LCJ3b3JkcyI6W3sidyI6ImFjb3JuIiwicGF0aCI6WzAsMSw3LDgsMTRdfSx7InciOiJwZWNhbiIsInBhdGgiOlsyLDMsOSw0LDExXX0seyJ3IjoiY2hlc3RudXQiLCJwYXRoIjpbNSwxMCwxNSwxNiwyMywyOSwzNSwzNF19LHsidyI6ImFsbW9uZCIsInBhdGgiOls2LDEzLDEyLDE5LDE4LDI0XX0seyJ3Ijoia2VybmVsIiwicGF0aCI6WzIxLDI4LDMzLDQwLDQ3LDQxXX0seyJ3IjoiaGF6ZWxudXQiLCJwYXRoIjpbMjYsMzIsMzgsNDMsNDQsNDUsNDYsMzldfV19"
+      },
+      {
+        "clue": "Under the hood",
+        "cols": 6,
+        "board": [
+          "fenacl",
+          "baxdeu",
+          "rkelbt",
+          "rreucl",
+          "eumhei",
+          "aptomb",
+          "pitwor",
+          "nosipe"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXV0b21vYmlsZSIsInBhdGgiOlszMCwyNSwzMiwzMywzNCw0MCwzNSwyOSwyMywyOF19LCJ3b3JkcyI6W3sidyI6ImZlbmRlciIsInBhdGgiOlswLDEsMiw5LDE0LDE5XX0seyJ3IjoiYXhsZSIsInBhdGgiOlszLDgsMTUsMTBdfSx7InciOiJjbHV0Y2giLCJwYXRoIjpbNCw1LDExLDE3LDIyLDI3XX0seyJ3IjoiYnJha2UiLCJwYXRoIjpbNiwxMiw3LDEzLDIwXX0seyJ3IjoiYnVtcGVyIiwicGF0aCI6WzE2LDIxLDI2LDMxLDI0LDE4XX0seyJ3IjoicGlzdG9uIiwicGF0aCI6WzM2LDM3LDQ0LDM4LDQzLDQyXX0seyJ3Ijoid2lwZXIiLCJwYXRoIjpbMzksNDUsNDYsNDcsNDFdfV19"
+      },
+      {
+        "clue": "Under the sea",
+        "cols": 6,
+        "board": [
+          "ceamar",
+          "ocnifl",
+          "arlwie",
+          "ubhsna",
+          "relaeh",
+          "chisor",
+          "icqnes",
+          "duoral"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoib2NlYW5saWZlIiwicGF0aCI6WzYsMCwxLDIsOCwxNCw5LDEwLDE3XX0sIndvcmRzIjpbeyJ3IjoibWFybGluIiwicGF0aCI6WzMsNCw1LDExLDE2LDIyXX0seyJ3IjoiY3JhYiIsInBhdGgiOls3LDEzLDEyLDE5XX0seyJ3Ijoid2hhbGUiLCJwYXRoIjpbMTUsMjAsMjcsMjYsMjVdfSx7InciOiJ1cmNoaW4iLCJwYXRoIjpbMTgsMjQsMzAsMzEsMzIsMzldfSx7InciOiJzZWFob3JzZSIsInBhdGgiOlsyMSwyOCwyMywyOSwzNCwzNSw0MSw0MF19LHsidyI6InNxdWlkIiwicGF0aCI6WzMzLDM4LDQzLDM2LDQyXX0seyJ3IjoiY29yYWwiLCJwYXRoIjpbMzcsNDQsNDUsNDYsNDddfV19"
+      },
+      {
+        "clue": "Little ones",
+        "cols": 6,
+        "board": [
+          "pnacol",
+          "iiytts",
+          "gbmalp",
+          "aleado",
+          "btgolc",
+          "dngshe",
+          "ucilik",
+          "klingc"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYmFieWFuaW1hbHMiLCJwYXRoIjpbMjQsMTgsMTMsOCwyLDEsNywxNCwyMSwxNiwxMV19LCJ3b3JkcyI6W3sidyI6InBpZ2xldCIsInBhdGgiOlswLDYsMTIsMTksMjAsMjVdfSx7InciOiJjb2x0IiwicGF0aCI6WzMsNCw1LDEwXX0seyJ3IjoidGFkcG9sZSIsInBhdGgiOls5LDE1LDIyLDE3LDIzLDI4LDM1XX0seyJ3IjoiZ29zbGluZyIsInBhdGgiOlsyNiwyNywzMywzOSw0NCw0NSw0Nl19LHsidyI6ImNoaWNrIiwicGF0aCI6WzI5LDM0LDQwLDQ3LDQxXX0seyJ3IjoiZHVja2xpbmciLCJwYXRoIjpbMzAsMzYsMzcsNDIsNDMsMzgsMzEsMzJdfV19"
+      },
+      {
+        "clue": "Sweet dreams",
+        "cols": 6,
+        "board": [
+          "linihs",
+          "bhgtgn",
+          "cltcot",
+          "rasauo",
+          "anpozq",
+          "dkepeu",
+          "lmatai",
+          "esajtl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGlnaHRzb3V0IiwicGF0aCI6WzAsMSw4LDcsMTQsMjAsMjcsMjIsMTddfSwid29yZHMiOlt7InciOiJuaWdodGNhcCIsInBhdGgiOlsyLDMsMTAsNCw5LDE1LDIxLDI2XX0seyJ3Ijoic25vb3plIiwicGF0aCI6WzUsMTEsMTYsMjMsMjgsMzRdfSx7InciOiJibGFua2V0IiwicGF0aCI6WzYsMTMsMTksMjUsMzEsMzIsMzldfSx7InciOiJjcmFkbGUiLCJwYXRoIjpbMTIsMTgsMjQsMzAsMzYsNDJdfSx7InciOiJxdWlsdCIsInBhdGgiOlsyOSwzNSw0MSw0Nyw0Nl19LHsidyI6InBhamFtYXMiLCJwYXRoIjpbMzMsNDAsNDUsNDQsMzcsMzgsNDNdfV19"
+      },
+      {
+        "clue": "Bundle up",
+        "cols": 6,
+        "board": [
+          "wbeeti",
+          "itlrmi",
+          "fnilgc",
+          "lztoco",
+          "zuoooo",
+          "darbga",
+          "rsirng",
+          "leygha"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid2ludGVydGltZSIsInBhdGgiOlswLDYsMTMsNywyLDksNCw1LDEwLDNdfSwid29yZHMiOlt7InciOiJibGl6emFyZCIsInBhdGgiOlsxLDgsMTQsMTksMjQsMzEsMzYsMzBdfSx7InciOiJpZ2xvbyIsInBhdGgiOlsxMSwxNiwxNSwyMSwyNl19LHsidyI6ImZsdXJyeSIsInBhdGgiOlsxMiwxOCwyNSwzMiwzOSw0NF19LHsidyI6ImNvY29hIiwicGF0aCI6WzE3LDIzLDIyLDI5LDM1XX0seyJ3IjoidG9ib2dnYW4iLCJwYXRoIjpbMjAsMjcsMzMsMjgsMzQsNDEsNDcsNDBdfSx7InciOiJzbGVpZ2giLCJwYXRoIjpbMzcsNDIsNDMsMzgsNDUsNDZdfV19"
+      },
+      {
+        "clue": "Best in show",
+        "cols": 6,
+        "board": [
+          "tripoi",
+          "reehun",
+          "wirsts",
+          "phapke",
+          "epinyr",
+          "dtlepo",
+          "goeldo",
+          "breeds"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZG9nYnJlZWRzIiwicGF0aCI6WzMwLDM3LDM2LDQyLDQzLDQ0LDQ1LDQwLDQ3XX0sIndvcmRzIjpbeyJ3IjoidGVycmllciIsInBhdGgiOlswLDcsNiwxLDIsOCwxNF19LHsidyI6InBvaW50ZXIiLCJwYXRoIjpbMyw0LDUsMTEsMTYsMjMsMjldfSx7InciOiJodXNreSIsInBhdGgiOls5LDEwLDE3LDIyLDI4XX0seyJ3Ijoid2hpcHBldCIsInBhdGgiOlsxMiwxOSwxMywxOCwyNSwyNCwzMV19LHsidyI6InNwYW5pZWwiLCJwYXRoIjpbMTUsMjEsMjAsMjcsMjYsMzMsMzJdfSx7InciOiJwb29kbGUiLCJwYXRoIjpbMzQsMzUsNDEsNDYsMzksMzhdfV19"
+      },
+      {
+        "clue": "Turn up the volume",
+        "cols": 6,
+        "board": [
+          "counba",
+          "tonhtl",
+          "secrla",
+          "uoyadf",
+          "ltnklo",
+          "ukhbox",
+          "jeefun",
+          "mpunkk"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoianVrZWJveCIsInBhdGgiOlszNiwzMCwzMSwzOCwzMywzNCwzNV19LCJ3b3JkcyI6W3sidyI6ImNvdW50cnkiLCJwYXRoIjpbMCwxLDIsMywxMCwxNSwyMF19LHsidyI6ImJhbGxhZCIsInBhdGgiOls0LDUsMTEsMTYsMTcsMjJdfSx7InciOiJ0ZWNobm8iLCJwYXRoIjpbNiwxMywxNCw5LDgsN119LHsidyI6InNvdWwiLCJwYXRoIjpbMTIsMTksMTgsMjRdfSx7InciOiJhbnRoZW0iLCJwYXRoIjpbMjEsMjYsMjUsMzIsMzcsNDJdfSx7InciOiJmb2xrIiwicGF0aCI6WzIzLDI5LDI4LDI3XX0seyJ3IjoiZnVuayIsInBhdGgiOlszOSw0MCw0MSw0N119LHsidyI6InB1bmsiLCJwYXRoIjpbNDMsNDQsNDUsNDZdfV19"
+      },
+      {
+        "clue": "Slice of the action",
+        "cols": 6,
+        "board": [
+          "cacovy",
+          "rznhio",
+          "zuerra",
+          "pisnge",
+          "peotag",
+          "pppeal",
+          "enrpir",
+          "iroepc"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGl6emVyaWEiLCJwYXRoIjpbMjQsMTksMTIsNywxNCwxNSwxMCwxN119LCJ3b3JkcyI6W3sidyI6ImNydXN0IiwicGF0aCI6WzAsNiwxMywyMCwyN119LHsidyI6ImFuY2hvdnkiLCJwYXRoIjpbMSw4LDIsOSwzLDQsNV19LHsidyI6Im9yZWdhbm8iLCJwYXRoIjpbMTEsMTYsMjMsMjIsMjgsMjEsMjZdfSx7InciOiJwZXBwZXIiLCJwYXRoIjpbMTgsMjUsMzEsMzAsMzYsNDNdfSx7InciOiJnYXJsaWMiLCJwYXRoIjpbMjksMzQsNDEsMzUsNDAsNDddfSx7InciOiJwZXBwZXJvbmkiLCJwYXRoIjpbMzIsMzMsMzksNDYsNDUsMzgsNDQsMzcsNDJdfV19"
+      },
+      {
+        "clue": "Legendary creatures",
+        "cols": 6,
+        "board": [
+          "memnot",
+          "mrniua",
+          "argocr",
+          "oipeta",
+          "gdenhu",
+          "myagyr",
+          "thscrd",
+          "suiaal"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibXl0aGljYWwiLCJwYXRoIjpbMzAsMzEsMzYsMzcsNDQsMzksNDYsNDddfSwid29yZHMiOlt7InciOiJtZXJtYWlkIiwicGF0aCI6WzAsMSw3LDYsMTIsMTksMjVdfSx7InciOiJtaW5vdGF1ciIsInBhdGgiOlsyLDksMyw0LDUsMTEsMTAsMTddfSx7InciOiJnb3Jnb24iLCJwYXRoIjpbMjQsMTgsMTMsMTQsMTUsOF19LHsidyI6ImNlbnRhdXIiLCJwYXRoIjpbMTYsMjEsMjcsMjIsMjMsMjksMzVdfSx7InciOiJwZWdhc3VzIiwicGF0aCI6WzIwLDI2LDMzLDMyLDM4LDQzLDQyXX0seyJ3IjoiaHlkcmEiLCJwYXRoIjpbMjgsMzQsNDEsNDAsNDVdfV19"
+      },
+      {
+        "clue": "Life is better in flip-flops",
+        "cols": 6,
+        "board": [
+          "sntids",
+          "orsena",
+          "ckluad",
+          "oeernb",
+          "olbrcs",
+          "bdralr",
+          "roweek",
+          "aezeen"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYm9hcmR3YWxrIiwicGF0aCI6WzMwLDM3LDQyLDM2LDMxLDM4LDMzLDM0LDQxXX0sIndvcmRzIjpbeyJ3Ijoic25vcmtlbCIsInBhdGgiOlswLDEsNiw3LDEzLDE5LDE0XX0seyJ3IjoidGlkZSIsInBhdGgiOlsyLDMsNCw5XX0seyJ3Ijoic2FuZGJhciIsInBhdGgiOls1LDExLDEwLDE3LDIzLDE2LDIxXX0seyJ3Ijoic3Vuc2NyZWVuIiwicGF0aCI6WzgsMTUsMjIsMjksMjgsMzUsNDAsNDYsNDddfSx7InciOiJjb29sZXIiLCJwYXRoIjpbMTIsMTgsMjQsMjUsMjAsMjddfSx7InciOiJicmVlemUiLCJwYXRoIjpbMjYsMzIsMzksNDUsNDQsNDNdfV19"
+      },
+      {
+        "clue": "In the fruit bowl",
+        "cols": 6,
+        "board": [
+          "kitada",
+          "wisblm",
+          "iuaoae",
+          "prpnln",
+          "feplap",
+          "maanee",
+          "nlarac",
+          "goimeh"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZnJ1aXRzYWxhZCIsInBhdGgiOlsyNCwxOSwxMyw3LDIsOCwzLDEwLDUsNF19LCJ3b3JkcyI6W3sidyI6Imtpd2kiLCJwYXRoIjpbMCwxLDYsMTJdfSx7InciOiJiYW5hbmEiLCJwYXRoIjpbOSwxNiwyMywyOCwzMywzOF19LHsidyI6Im1lbG9uIiwicGF0aCI6WzExLDE3LDIyLDE1LDIxXX0seyJ3IjoiYXBwbGUiLCJwYXRoIjpbMTQsMjAsMjYsMjcsMzRdfSx7InciOiJwZWFyIiwicGF0aCI6WzE4LDI1LDMyLDM5XX0seyJ3IjoicGVhY2giLCJwYXRoIjpbMjksMzUsNDAsNDEsNDddfSx7InciOiJtYW5nbyIsInBhdGgiOlszMCwzMSwzNiw0Miw0M119LHsidyI6ImxpbWUiLCJwYXRoIjpbMzcsNDQsNDUsNDZdfV19"
+      },
+      {
+        "clue": "Kitchen drawer",
+        "cols": 6,
+        "board": [
+          "sesilm",
+          "ivntas",
+          "eenohs",
+          "utlgde",
+          "kwsalr",
+          "nihsfe",
+          "sicpor",
+          "kefook"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidXRlbnNpbHMiLCJwYXRoIjpbMTgsMTksMTMsOCwyLDMsNCwxMV19LCJ3b3JkcyI6W3sidyI6InNpZXZlIiwicGF0aCI6WzAsNiwxLDcsMTJdfSx7InciOiJtYXNoZXIiLCJwYXRoIjpbNSwxMCwxNywxNiwyMywyOV19LHsidyI6InRvbmdzIiwicGF0aCI6WzksMTUsMTQsMjEsMjZdfSx7InciOiJsYWRsZSIsInBhdGgiOlsyMCwyNywyMiwyOCwzNV19LHsidyI6ImtuaWZlIiwicGF0aCI6WzI0LDMwLDM3LDQ0LDQzXX0seyJ3Ijoid2hpc2siLCJwYXRoIjpbMjUsMzIsMzEsMzYsNDJdfSx7InciOiJzY29vcCIsInBhdGgiOlszMywzOCw0NSw0NiwzOV19LHsidyI6ImZvcmsiLCJwYXRoIjpbMzQsNDAsNDEsNDddfV19"
+      },
+      {
+        "clue": "Al dente",
+        "cols": 6,
+        "board": [
+          "npaght",
+          "soleet",
+          "rdomiz",
+          "rotaii",
+          "iainct",
+          "gtrali",
+          "ioogia",
+          "nannas"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic3BhZ2hldHRpIiwicGF0aCI6WzYsMSwyLDMsNCwxMCw1LDExLDE2XX0sIndvcmRzIjpbeyJ3Ijoibm9vZGxlIiwicGF0aCI6WzAsNywxNCwxMyw4LDldfSx7InciOiJyb3RpbmkiLCJwYXRoIjpbMTIsMTksMjAsMjYsMjcsMjJdfSx7InciOiJtYWNhcm9uaSIsInBhdGgiOlsxNSwyMSwyOCwzMywzMiwzNyw0MiwzNl19LHsidyI6InppdGkiLCJwYXRoIjpbMTcsMjMsMjksMzVdfSx7InciOiJyaWdhdG9uaSIsInBhdGgiOlsxOCwyNCwzMCwyNSwzMSwzOCw0NSw0MF19LHsidyI6Imxhc2FnbmEiLCJwYXRoIjpbMzQsNDEsNDcsNDYsMzksNDQsNDNdfV19"
+      },
+      {
+        "clue": "Save room for it",
+        "cols": 6,
+        "board": [
+          "futebr",
+          "daitco",
+          "gernwl",
+          "eserta",
+          "sesris",
+          "dudcos",
+          "tanooi",
+          "eebrke"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZGVzc2VydHMiLCJwYXRoIjpbMzAsMjUsMjQsMTksMjAsMjEsMjIsMjldfSwid29yZHMiOlt7InciOiJmdWRnZSIsInBhdGgiOlswLDEsNiwxMiwxOF19LHsidyI6InRhcnQiLCJwYXRoIjpbMiw3LDE0LDldfSx7InciOiJlY2xhaXIiLCJwYXRoIjpbMywxMCwxNywyMywyOCwyN119LHsidyI6ImJyb3duaWUiLCJwYXRoIjpbNCw1LDExLDE2LDE1LDgsMTNdfSx7InciOiJzdW5kYWUiLCJwYXRoIjpbMjYsMzEsMzgsMzIsMzcsNDJdfSx7InciOiJjb29raWUiLCJwYXRoIjpbMzMsMzQsMzksNDYsNDEsNDddfSx7InciOiJzb3JiZXQiLCJwYXRoIjpbMzUsNDAsNDUsNDQsNDMsMzZdfV19"
+      },
+      {
+        "clue": "Creepy crawlies",
+        "cols": 6,
+        "board": [
+          "flcmoc",
+          "erctei",
+          "aihkct",
+          "lostas",
+          "cuectd",
+          "gsegwa",
+          "nntaia",
+          "iarwsp"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaW5zZWN0cyIsInBhdGgiOls0MiwzNiwzMSwyNiwyNywyOCwyM119LCJ3b3JkcyI6W3sidyI6ImZsZWEiLCJwYXRoIjpbMCwxLDYsMTJdfSx7InciOiJjcmlja2V0IiwicGF0aCI6WzIsNywxMyw4LDE1LDEwLDE3XX0seyJ3IjoibW90aCIsInBhdGgiOlszLDQsOSwxNF19LHsidyI6ImNpY2FkYSIsInBhdGgiOls1LDExLDE2LDIyLDI5LDM1XX0seyJ3IjoibG9jdXN0IiwicGF0aCI6WzE4LDE5LDI0LDI1LDIwLDIxXX0seyJ3IjoiZ25hdCIsInBhdGgiOlszMCwzNyw0MywzOF19LHsidyI6ImVhcndpZyIsInBhdGgiOlszMiwzOSw0NCw0NSw0MCwzM119LHsidyI6Indhc3AiLCJwYXRoIjpbMzQsNDEsNDYsNDddfV19"
+      }
+    ],
+    "7x9": [
+      {
+        "clue": "Paint swatches",
+        "cols": 7,
+        "board": [
+          "vioette",
+          "ccwleea",
+          "orrhnll",
+          "olciors",
+          "bormsut",
+          "seaagoa",
+          "icrllzi",
+          "gtgldnu",
+          "eoeider"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY29sb3J3aGVlbCIsInBhdGgiOls3LDE0LDIyLDIxLDE1LDksMTcsMTEsMTIsMjBdfSwid29yZHMiOlt7InciOiJ2aW9sZXQiLCJwYXRoIjpbMCwxLDIsMTAsMyw0XX0seyJ3IjoidGVhbCIsInBhdGgiOls1LDYsMTMsMTldfSx7InciOiJjcmltc29uIiwicGF0aCI6WzgsMTYsMjQsMzEsMzIsMjUsMThdfSx7InciOiJjb3JhbCIsInBhdGgiOlsyMywyOSwzMCwzOCw0NV19LHsidyI6InJ1c3QiLCJwYXRoIjpbMjYsMzMsMjcsMzRdfSx7InciOiJiZWlnZSIsInBhdGgiOlsyOCwzNiw0Miw0OSw1Nl19LHsidyI6InNjYXJsZXQiLCJwYXRoIjpbMzUsNDMsMzcsNDQsNTIsNTgsNTBdfSx7InciOiJnb2xkIiwicGF0aCI6WzM5LDQwLDQ2LDUzXX0seyJ3IjoiYXp1cmUiLCJwYXRoIjpbNDEsNDcsNTUsNjIsNjFdfSx7InciOiJpbmRpZ28iLCJwYXRoIjpbNDgsNTQsNjAsNTksNTEsNTddfV19"
+      },
+      {
+        "clue": "Strike up the band",
+        "cols": 7,
+        "board": [
+          "dumetua",
+          "rumsnbs",
+          "gurclto",
+          "iateolb",
+          "tsrorot",
+          "inbgvre",
+          "javaoiu",
+          "noilntm",
+          "aloinep"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaW5zdHJ1bWVudHMiLCJwYXRoIjpbMzUsMzYsMjksMjMsMTYsOCw5LDMsMTEsMTksMTNdfSwid29yZHMiOlt7InciOiJkcnVtcyIsInBhdGgiOlswLDcsMSwyLDEwXX0seyJ3IjoidHViYSIsInBhdGgiOls0LDUsMTIsNl19LHsidyI6Imd1aXRhciIsInBhdGgiOlsxNCwxNSwyMSwyOCwyMiwzMF19LHsidyI6ImNlbGxvIiwicGF0aCI6WzE3LDI0LDE4LDI2LDI1XX0seyJ3Ijoib2JvZSIsInBhdGgiOlsyMCwyNywzMyw0MV19LHsidyI6Im9yZ2FuIiwicGF0aCI6WzMxLDMyLDM4LDQ1LDUzXX0seyJ3IjoidHJ1bXBldCIsInBhdGgiOlszNCw0MCw0OCw1NSw2Miw2MSw1NF19LHsidyI6ImJhbmpvIiwicGF0aCI6WzM3LDQzLDQ5LDQyLDUwXX0seyJ3IjoidmlvbGluIiwicGF0aCI6WzM5LDQ3LDQ2LDUyLDU5LDYwXX0seyJ3IjoidmlvbGEiLCJwYXRoIjpbNDQsNTEsNTgsNTcsNTZdfV19"
+      },
+      {
+        "clue": "On the rise",
+        "cols": 7,
+        "board": [
+          "cttacum",
+          "aisonrp",
+          "sbacece",
+          "ourohtr",
+          "addugon",
+          "ebasueo",
+          "rpfcktt",
+          "brioaac",
+          "atollci"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnJlYWRiYXNrZXQiLCJwYXRoIjpbNDksNDIsMzUsMjgsMjksMzYsMzcsMzgsNDYsNDAsNDhdfSwid29yZHMiOlt7InciOiJjaWFiYXR0YSIsInBhdGgiOlswLDgsMTYsMTUsNywxLDIsM119LHsidyI6ImNydW1wZXQiLCJwYXRoIjpbNCwxMiw1LDYsMTMsMjAsMjZdfSx7InciOiJzY29uZSIsInBhdGgiOls5LDE3LDEwLDExLDE4XX0seyJ3Ijoic291cmRvdWdoIiwicGF0aCI6WzE0LDIxLDIyLDIzLDMwLDI0LDMxLDMyLDI1XX0seyJ3IjoiY3JvdXRvbiIsInBhdGgiOlsxOSwyNywzMywzOSw0Nyw0MSwzNF19LHsidyI6InBpdGEiLCJwYXRoIjpbNDMsNTEsNTcsNTZdfSx7InciOiJmb2NhY2NpYSIsInBhdGgiOls0NCw1Miw0NSw1Myw2MSw1NSw2Miw1NF19LHsidyI6InJvbGwiLCJwYXRoIjpbNTAsNTgsNTksNjBdfV19"
+      },
+      {
+        "clue": "Pocket change",
+        "cols": 7,
+        "board": [
+          "doreeeo",
+          "clupurs",
+          "lurllch",
+          "anirniy",
+          "rngefqu",
+          "bilraac",
+          "ilcfwnr",
+          "lekaoet",
+          "tellrld"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY3VycmVuY3kiLCJwYXRoIjpbNywxNSwxNiwyNCwzMSwyNSwxOSwyN119LCJ3b3JkcyI6W3sidyI6ImRvbGxhciIsInBhdGgiOlswLDEsOCwxNCwyMSwyOF19LHsidyI6InJ1cGVlIiwicGF0aCI6WzIsOSwxMCw0LDVdfSx7InciOiJldXJvIiwicGF0aCI6WzMsMTEsMTIsNl19LHsidyI6InNoaWxsaW5nIiwicGF0aCI6WzEzLDIwLDI2LDE4LDE3LDIzLDIyLDMwXX0seyJ3Ijoibmlja2VsIiwicGF0aCI6WzI5LDM2LDQ0LDUxLDU3LDQ5XX0seyJ3IjoiZnJhbmMiLCJwYXRoIjpbMzIsMzgsMzksNDcsNDFdfSx7InciOiJxdWFydGVyIiwicGF0aCI6WzMzLDM0LDQwLDQ4LDU1LDU0LDYwXX0seyJ3IjoiYmlsbGZvbGQiLCJwYXRoIjpbMzUsNDIsNDMsMzcsNDUsNTMsNjEsNjJdfSx7InciOiJ3YWxsZXQiLCJwYXRoIjpbNDYsNTIsNTksNTgsNTAsNTZdfV19"
+      },
+      {
+        "clue": "Say cheese",
+        "cols": 7,
+        "board": [
+          "asftage",
+          "wserrry",
+          "iiiseue",
+          "agsctad",
+          "gosotma",
+          "oebeard",
+          "eudohaa",
+          "chdaarv",
+          "chedrit"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2hlZXNlYm9hcmQiLCJwYXRoIjpbNTYsNTAsNDIsMzYsMzAsMzgsMzcsNDUsMzksNDAsNDFdfSwid29yZHMiOlt7InciOiJhc2lhZ28iLCJwYXRoIjpbMCw4LDE0LDIxLDIyLDI5XX0seyJ3Ijoic3dpc3MiLCJwYXRoIjpbMSw3LDE1LDIzLDE3XX0seyJ3IjoiZmV0YSIsInBhdGgiOlsyLDksMyw0XX0seyJ3IjoiZ3J1eWVyZSIsInBhdGgiOls1LDExLDE5LDEzLDYsMTIsMThdfSx7InciOiJyaWNvdHRhIiwicGF0aCI6WzEwLDE2LDI0LDMxLDMyLDI1LDI2XX0seyJ3IjoiZWRhbSIsInBhdGgiOlsyMCwyNywzNCwzM119LHsidyI6ImdvdWRhIiwicGF0aCI6WzI4LDM1LDQzLDQ0LDUyXX0seyJ3IjoiaGF2YXJ0aSIsInBhdGgiOls0Niw0Nyw1NSw0OCw1NCw2Miw2MV19LHsidyI6ImNoZWRkYXIiLCJwYXRoIjpbNDksNTcsNTgsNTEsNTksNTMsNjBdfV19"
+      },
+      {
+        "clue": "In the tool shed",
+        "cols": 7,
+        "board": [
+          "csahdri",
+          "lapnall",
+          "wmdmmal",
+          "reesnev",
+          "rercvle",
+          "ncheril",
+          "hrwwarc",
+          "apdrehe",
+          "lielssi"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaGFyZHdhcmUiLCJwYXRoIjpbNDIsNDksNDMsNTEsNDUsNDYsNDcsNTVdfSwid29yZHMiOlt7InciOiJjbGFtcCIsInBhdGgiOlswLDcsOCwxNSw5XX0seyJ3Ijoic2FuZGVyIiwicGF0aCI6WzEsMiwxMCwxNiwyMiwyOF19LHsidyI6ImhhbW1lciIsInBhdGgiOlszLDExLDE4LDE3LDIzLDMwXX0seyJ3IjoiZHJpbGwiLCJwYXRoIjpbNCw1LDYsMTIsMTNdfSx7InciOiJ3cmVuY2giLCJwYXRoIjpbMTQsMjEsMjksMzUsMzYsMzddfSx7InciOiJhbnZpbCIsInBhdGgiOlsxOSwyNSwzMiw0MCw0MV19LHsidyI6ImxldmVsIiwicGF0aCI6WzIwLDI2LDI3LDM0LDMzXX0seyJ3Ijoic2NyZXciLCJwYXRoIjpbMjQsMzEsMzksMzgsNDRdfSx7InciOiJjaGlzZWwiLCJwYXRoIjpbNDgsNTQsNjIsNjEsNTMsNTldfSx7InciOiJwbGllcnMiLCJwYXRoIjpbNTAsNTYsNTcsNTgsNTIsNjBdfV19"
+      },
+      {
+        "clue": "Slice of the action",
+        "cols": 7,
+        "board": [
+          "tozpgrl",
+          "ozmeeai",
+          "iliarpc",
+          "pvtepia",
+          "ebromss",
+          "slauauh",
+          "aassclr",
+          "megaiho",
+          "ieseeom"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGl6emVyaWEiLCJwYXRoIjpbMjEsMTQsOCwyLDEwLDE4LDI2LDI3XX0sIndvcmRzIjpbeyJ3IjoidG9tYXRvIiwicGF0aCI6WzAsMSw5LDE3LDIzLDMxXX0seyJ3IjoicGVwcGVyIiwicGF0aCI6WzMsMTEsMTksMjUsMjQsMzBdfSx7InciOiJnYXJsaWMiLCJwYXRoIjpbNCwxMiw1LDYsMTMsMjBdfSx7InciOiJvbGl2ZSIsInBhdGgiOls3LDE1LDE2LDIyLDI4XX0seyJ3IjoiYmFzaWwiLCJwYXRoIjpbMjksMzcsNDUsNTMsNDddfSx7InciOiJtdXNocm9vbSIsInBhdGgiOlszMiw0MCwzNCw0MSw0OCw1NSw2MSw2Ml19LHsidyI6InNhdXNhZ2UiLCJwYXRoIjpbMzMsMzksMzgsNDQsNTIsNTEsNTBdfSx7InciOiJzYWxhbWkiLCJwYXRoIjpbMzUsNDMsMzYsNDIsNDksNTZdfSx7InciOiJjaGVlc2UiLCJwYXRoIjpbNDYsNTQsNjAsNTksNTgsNTddfV19"
+      },
+      {
+        "clue": "Under the sea",
+        "cols": 7,
+        "board": [
+          "suimdso",
+          "qcadeoc",
+          "rirsalt",
+          "anlhupo",
+          "lbcoeph",
+          "oborsni",
+          "sarawha",
+          "etnrlfl",
+          "oceliee"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoib2NlYW5saWZlIiwicGF0aCI6WzU2LDU3LDQ5LDQzLDUxLDU5LDYwLDU0LDYyXX0sIndvcmRzIjpbeyJ3Ijoic3F1aWQiLCJwYXRoIjpbMCw3LDEsMiwxMF19LHsidyI6Im1hcmxpbiIsInBhdGgiOlszLDksMTYsMjMsMTUsMjJdfSx7InciOiJkb2xwaGluIiwicGF0aCI6WzQsMTIsMTksMjYsMzQsNDEsNDBdfSx7InciOiJzZWFob3JzZSIsInBhdGgiOls1LDExLDE4LDI0LDMxLDM4LDM5LDMyXX0seyJ3Ijoib2N0b3B1cyIsInBhdGgiOls2LDEzLDIwLDI3LDMzLDI1LDE3XX0seyJ3IjoiY3JhYiIsInBhdGgiOls4LDE0LDIxLDI5XX0seyJ3IjoibG9ic3RlciIsInBhdGgiOlsyOCwzNSwzNiw0Miw1MCw1OCw1Ml19LHsidyI6ImNvcmFsIiwicGF0aCI6WzMwLDM3LDQ0LDQ1LDUzXX0seyJ3Ijoid2hhbGUiLCJwYXRoIjpbNDYsNDcsNDgsNTUsNjFdfV19"
+      },
+      {
+        "clue": "Happy campers",
+        "cols": 7,
+        "board": [
+          "lteerct",
+          "antnonr",
+          "cmtpmia",
+          "amprasl",
+          "acgosnd",
+          "tthkung",
+          "hefiini",
+          "semrdlo",
+          "sorewod"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2FtcGdyb3VuZCIsInBhdGgiOlsxNCwyMSwxNSwyMywzMCwyNCwzMSwzOSwzMywzNF19LCJ3b3JkcyI6W3sidyI6ImxhbnRlcm4iLCJwYXRoIjpbMCw3LDgsOSwzLDQsMTJdfSx7InciOiJ0ZW50IiwicGF0aCI6WzEsMiwxMCwxNl19LHsidyI6ImNvbXBhc3MiLCJwYXRoIjpbNSwxMSwxOCwxNywyNSwyNiwzMl19LHsidyI6InRyYWlsIiwicGF0aCI6WzYsMTMsMjAsMTksMjddfSx7InciOiJtYXRjaGVzIiwicGF0aCI6WzIyLDI4LDM2LDI5LDM3LDQzLDQ5XX0seyJ3IjoidGhlcm1vcyIsInBhdGgiOlszNSw0Miw1MCw1OCw1MSw1Nyw1Nl19LHsidyI6ImtpbmRsaW5nIiwicGF0aCI6WzM4LDQ2LDQ3LDUzLDU0LDQ4LDQwLDQxXX0seyJ3IjoiZmlyZXdvb2QiLCJwYXRoIjpbNDQsNDUsNTIsNTksNjAsNjEsNTUsNjJdfV19"
+      },
+      {
+        "clue": "Al dente",
+        "cols": 7,
+        "board": [
+          "lsrnood",
+          "alaoorl",
+          "gnigtze",
+          "uinnino",
+          "peraeig",
+          "ieanton",
+          "lvnecti",
+          "oihzici",
+          "spagtih"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic3BhZ2hldHRpIiwicGF0aCI6WzU2LDU3LDU4LDU5LDUxLDQ1LDM5LDQ3LDQ4XX0sIndvcmRzIjpbeyJ3IjoibGFzYWduYSIsInBhdGgiOlswLDcsMSw5LDE3LDI0LDMxXX0seyJ3Ijoicm90aW5pIiwicGF0aCI6WzIsMTAsMTgsMjUsMjYsMzNdfSx7InciOiJub29kbGUiLCJwYXRoIjpbMyw0LDUsNiwxMywyMF19LHsidyI6Imxpbmd1aW5lIiwicGF0aCI6WzgsMTYsMTUsMTQsMjEsMjIsMjMsMjldfSx7InciOiJvcnpvIiwicGF0aCI6WzExLDEyLDE5LDI3XX0seyJ3IjoicGVubmUiLCJwYXRoIjpbMjgsMzYsNDQsMzgsMzJdfSx7InciOiJyYXZpb2xpIiwicGF0aCI6WzMwLDM3LDQzLDUwLDQ5LDQyLDM1XX0seyJ3IjoiZ25vY2NoaSIsInBhdGgiOlszNCw0MSw0MCw0Niw1NCw2Miw1NV19LHsidyI6InppdGkiLCJwYXRoIjpbNTIsNTMsNjAsNjFdfV19"
+      },
+      {
+        "clue": "Little ones",
+        "cols": 7,
+        "board": [
+          "kitclgo",
+          "batjafs",
+          "nebcoli",
+          "foayyen",
+          "anigagy",
+          "flnmdls",
+          "latepuc",
+          "abwpuik",
+          "mypngnl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYmFieWFuaW1hbHMiLCJwYXRoIjpbNyw4LDE2LDI0LDIzLDI5LDMwLDM4LDMyLDQwLDQxXX0sIndvcmRzIjpbeyJ3Ijoia2l0dGVuIiwicGF0aCI6WzAsMSwyLDksMTUsMTRdfSx7InciOiJjYWxmIiwicGF0aCI6WzMsMTEsNCwxMl19LHsidyI6Imdvc2xpbmciLCJwYXRoIjpbNSw2LDEzLDE5LDIwLDI3LDMzXX0seyJ3Ijoiam9leSIsInBhdGgiOlsxMCwxOCwyNiwzNF19LHsidyI6ImN5Z25ldCIsInBhdGgiOlsxNywyNSwzMSwzNyw0NSw0NF19LHsidyI6ImZvYWwiLCJwYXRoIjpbMjEsMjIsMjgsMzZdfSx7InciOiJmYXduIiwicGF0aCI6WzM1LDQzLDUxLDU5XX0seyJ3IjoiZHVja2xpbmciLCJwYXRoIjpbMzksNDcsNDgsNTUsNjIsNTQsNjEsNjBdfSx7InciOiJsYW1iIiwicGF0aCI6WzQyLDQ5LDU2LDUwXX0seyJ3IjoicHVwcHkiLCJwYXRoIjpbNDYsNTMsNTIsNTgsNTddfV19"
+      },
+      {
+        "clue": "Days of yore",
+        "cols": 7,
+        "board": [
+          "caswoad",
+          "stdivrl",
+          "meledmo",
+          "cenhraa",
+          "roweswt",
+          "ddrhjib",
+          "uliaedr",
+          "neelseg",
+          "gnodter"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibWVkaWV2YWwiLCJwYXRoIjpbMTQsMTUsOSwxMCwxNywxMSw1LDEzXX0sIndvcmRzIjpbeyJ3IjoiY2FzdGxlIiwicGF0aCI6WzAsMSw3LDgsMTYsMjJdfSx7InciOiJzd29yZCIsInBhdGgiOlsyLDMsNCwxMiw2XX0seyJ3IjoiZHJhd2JyaWRnZSIsInBhdGgiOlsxOCwyNSwyNiwzMyw0MSw0OCw0MCw0Nyw1NSw2MV19LHsidyI6Im1vYXQiLCJwYXRoIjpbMTksMjAsMjcsMzRdfSx7InciOiJjcm93biIsInBhdGgiOlsyMSwyOCwyOSwzMCwyM119LHsidyI6ImhlcmFsZCIsInBhdGgiOlsyNCwzMSwzNyw0NSw1Miw1OV19LHsidyI6InNoaWVsZCIsInBhdGgiOlszMiwzOCw0NCw1MSw0MywzNV19LHsidyI6ImR1bmdlb24iLCJwYXRoIjpbMzYsNDIsNDksNTYsNTAsNTgsNTddfSx7InciOiJqZXN0ZXIiLCJwYXRoIjpbMzksNDYsNTMsNjAsNTQsNjJdfV19"
+      },
+      {
+        "clue": "Weather report",
+        "cols": 7,
+        "board": [
+          "thurasn",
+          "orncait",
+          "fdessho",
+          "ergletw",
+          "lamiere",
+          "eclstcl",
+          "bcyoneo",
+          "erdriud",
+          "ezezzle"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZm9yZWNhc3QiLCJwYXRoIjpbMTQsNyw4LDE2LDEwLDExLDUsMTNdfSwid29yZHMiOlt7InciOiJ0aHVuZGVyIiwicGF0aCI6WzAsMSwyLDksMTUsMjEsMjJdfSx7InciOiJyYWluIiwicGF0aCI6WzMsNCwxMiw2XX0seyJ3Ijoic2xlZXQiLCJwYXRoIjpbMTcsMjQsMjUsMzIsMjZdfSx7InciOiJzaG93ZXIiLCJwYXRoIjpbMTgsMTksMjAsMjcsMzQsMzNdfSx7InciOiJnYWxlIiwicGF0aCI6WzIzLDI5LDI4LDM1XX0seyJ3IjoibWlzdCIsInBhdGgiOlszMCwzMSwzOCwzOV19LHsidyI6ImN5Y2xvbmUiLCJwYXRoIjpbMzYsNDQsNDMsMzcsNDUsNDYsNDddfSx7InciOiJjbG91ZCIsInBhdGgiOls0MCw0MSw0OCw1NCw1NV19LHsidyI6ImJyZWV6ZSIsInBhdGgiOls0Miw1MCw0OSw1Niw1Nyw1OF19LHsidyI6ImRyaXp6bGUiLCJwYXRoIjpbNTEsNTIsNTMsNTksNjAsNjEsNjJdfV19"
+      },
+      {
+        "clue": "Nine to five",
+        "cols": 7,
+        "board": [
+          "lprreci",
+          "reigubc",
+          "enddfol",
+          "toedlme",
+          "wreskme",
+          "skirock",
+          "tapnaee",
+          "lpbldyb",
+          "eroxrao"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid29ya3BsYWNlIiwicGF0aCI6WzI4LDIyLDI5LDM2LDQ0LDUyLDQ2LDQwLDQ4XX0sIndvcmRzIjpbeyJ3IjoibGVkZ2VyIiwicGF0aCI6WzAsOCwxNiwxMCw0LDNdfSx7InciOiJwcmludGVyIiwicGF0aCI6WzEsMiw5LDE1LDIxLDE0LDddfSx7InciOiJjdWJpY2xlIiwicGF0aCI6WzUsMTEsMTIsNiwxMywyMCwyN119LHsidyI6ImRlc2siLCJwYXRoIjpbMTcsMjMsMzEsMzJdfSx7InciOiJmb2xkZXIiLCJwYXRoIjpbMTgsMTksMjUsMjQsMzAsMzhdfSx7InciOiJtZW1vIiwicGF0aCI6WzI2LDM0LDMzLDM5XX0seyJ3Ijoic3RhcGxlciIsInBhdGgiOlszNSw0Miw0Myw1MCw0OSw1Niw1N119LHsidyI6ImluYm94IiwicGF0aCI6WzM3LDQ1LDUxLDU4LDU5XX0seyJ3Ijoia2V5Ym9hcmQiLCJwYXRoIjpbNDEsNDcsNTQsNTUsNjIsNjEsNjAsNTNdfV19"
+      },
+      {
+        "clue": "In the fruit bowl",
+        "cols": 7,
+        "board": [
+          "rchepme",
+          "furgael",
+          "orirppo",
+          "reytaan",
+          "angslay",
+          "bmnapad",
+          "aagpaea",
+          "anoecpe",
+          "naarhpl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZnJ1aXRzYWxhZCIsInBhdGgiOls3LDAsOCwxNiwyNCwzMSwzOCwzMiw0MCw0MV19LCJ3b3JkcyI6W3sidyI6ImNoZXJyeSIsInBhdGgiOlsxLDIsMyw5LDE1LDIzXX0seyJ3IjoicGFwYXlhIiwicGF0aCI6WzQsMTEsMTksMjYsMzQsMzNdfSx7InciOiJtZWxvbiIsInBhdGgiOls1LDYsMTMsMjAsMjddfSx7InciOiJncmFwZSIsInBhdGgiOlsxMCwxNywyNSwxOCwxMl19LHsidyI6Im9yYW5nZSIsInBhdGgiOlsxNCwyMSwyOCwyOSwzMCwyMl19LHsidyI6ImJhbmFuYSIsInBhdGgiOlszNSw0Miw1MCw0OSw1Niw1N119LHsidyI6Im1hbmdvIiwicGF0aCI6WzM2LDQzLDM3LDQ0LDUxXX0seyJ3IjoicGVhY2giLCJwYXRoIjpbMzksNDcsNDYsNTMsNjBdfSx7InciOiJwZWFyIiwicGF0aCI6WzQ1LDUyLDU4LDU5XX0seyJ3IjoiYXBwbGUiLCJwYXRoIjpbNDgsNTQsNjEsNjIsNTVdfV19"
+      },
+      {
+        "clue": "Sweet dreams",
+        "cols": 7,
+        "board": [
+          "ssmatre",
+          "eitatss",
+          "ynslreb",
+          "waquump",
+          "lhtlija",
+          "gitsamt",
+          "dozloua",
+          "cdeeusb",
+          "arlllay"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGlnaHRzb3V0IiwicGF0aCI6WzI4LDM2LDM1LDI5LDMwLDM4LDQ2LDQ3LDQxXX0sIndvcmRzIjpbeyJ3Ijoic2llc3RhIiwicGF0aCI6WzAsOCw3LDEsOSwzXX0seyJ3IjoibWF0dHJlc3MiLCJwYXRoIjpbMiwxMCwxMSw0LDUsNiwxMiwxM119LHsidyI6Inlhd24iLCJwYXRoIjpbMTQsMjIsMjEsMTVdfSx7InciOiJzbHVtYmVyIiwicGF0aCI6WzE2LDE3LDI1LDI2LDIwLDE5LDE4XX0seyJ3IjoicXVpbHQiLCJwYXRoIjpbMjMsMjQsMzIsMzEsMzddfSx7InciOiJwYWphbWFzIiwicGF0aCI6WzI3LDM0LDMzLDM5LDQwLDQ4LDU0XX0seyJ3IjoiZG96ZSIsInBhdGgiOls0Miw0Myw0NCw1MV19LHsidyI6Imx1bGxhYnkiLCJwYXRoIjpbNDUsNTMsNTksNjAsNjEsNTUsNjJdfSx7InciOiJjcmFkbGUiLCJwYXRoIjpbNDksNTcsNTYsNTAsNTgsNTJdfV19"
+      },
+      {
+        "clue": "Under the hood",
+        "cols": 7,
+        "board": [
+          "eninega",
+          "pgtigst",
+          "isonike",
+          "aunbile",
+          "mtmortd",
+          "ufohiai",
+          "flbuota",
+          "pcebneo",
+          "arumprr"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXV0b21vYmlsZSIsInBhdGgiOlsyMSwyMiwyOSwzNywzMCwzMSwyNCwxOCwyNiwyN119LCJ3b3JkcyI6W3sidyI6ImVuZ2luZSIsInBhdGgiOlswLDEsOCwyLDMsNF19LHsidyI6Imdhc2tldCIsInBhdGgiOls1LDYsMTIsMTksMjAsMTNdfSx7InciOiJwaXN0b24iLCJwYXRoIjpbNywxNCwxNSw5LDE2LDIzXX0seyJ3IjoiaWduaXRpb24iLCJwYXRoIjpbMTAsMTEsMTcsMjUsMzMsMzksNDYsNTNdfSx7InciOiJtdWZmbGVyIiwicGF0aCI6WzI4LDM1LDQyLDM2LDQzLDUxLDU3XX0seyJ3IjoicmFkaWF0b3IiLCJwYXRoIjpbMzIsNDAsMzQsNDEsNDgsNDcsNTUsNjFdfSx7InciOiJodWJjYXAiLCJwYXRoIjpbMzgsNDUsNDQsNTAsNTYsNDldfSx7InciOiJidW1wZXIiLCJwYXRoIjpbNTIsNTgsNTksNjAsNTQsNjJdfV19"
+      },
+      {
+        "clue": "Lay of the land",
+        "cols": 7,
+        "board": [
+          "decclip",
+          "lanyfra",
+          "tsuonfi",
+          "mafmirl",
+          "peoemil",
+          "lasohir",
+          "atntvat",
+          "laedipe",
+          "uascane"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGFuZHNjYXBlIiwicGF0aCI6WzQ5LDUwLDQ0LDUyLDU4LDU5LDYwLDU0LDYyXX0sIndvcmRzIjpbeyJ3IjoiZGVsdGEiLCJwYXRoIjpbMCwxLDcsMTQsMjJdfSx7InciOiJjYW55b24iLCJwYXRoIjpbMiw4LDksMTAsMTcsMThdfSx7InciOiJjbGlmZiIsInBhdGgiOlszLDQsNSwxMSwxOV19LHsidyI6InByYWlyaWUiLCJwYXRoIjpbNiwxMiwxMywyMCwyNiwyNSwzMV19LHsidyI6InN1bW1pdCIsInBhdGgiOlsxNSwxNiwyNCwzMiw0MCw0OF19LHsidyI6Im1lc2EiLCJwYXRoIjpbMjEsMjksMzcsMzZdfSx7InciOiJmb290aGlsbCIsInBhdGgiOlsyMywzMCwzOCw0NSwzOSwzMywyNywzNF19LHsidyI6InBsYXRlYXUiLCJwYXRoIjpbMjgsMzUsNDIsNDMsNTEsNTcsNTZdfSx7InciOiJyYXZpbmUiLCJwYXRoIjpbNDEsNDcsNDYsNTMsNjEsNTVdfV19"
+      },
+      {
+        "clue": "Turn up the volume",
+        "cols": 7,
+        "board": [
+          "jukrbfo",
+          "bsueool",
+          "lolctkx",
+          "euhkepa",
+          "sgncmun",
+          "oobehtn",
+          "esarekg",
+          "plmldga",
+          "latelae"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoianVrZWJveCIsInBhdGgiOlswLDEsMiwxMCw0LDEyLDIwXX0sIndvcmRzIjpbeyJ3Ijoicm9jayIsInBhdGgiOlszLDExLDE3LDI0XX0seyJ3IjoiZm9sayIsInBhdGgiOls1LDYsMTMsMTldfSx7InciOiJibHVlcyIsInBhdGgiOls3LDE0LDIyLDIxLDI4XX0seyJ3Ijoic291bCIsInBhdGgiOls4LDE1LDksMTZdfSx7InciOiJ0ZWNobm8iLCJwYXRoIjpbMTgsMjUsMzEsMjMsMzAsMzZdfSx7InciOiJwdW5rIiwicGF0aCI6WzI2LDMzLDQxLDQ3XX0seyJ3IjoiYW50aGVtIiwicGF0aCI6WzI3LDM0LDQwLDM5LDM4LDMyXX0seyJ3IjoiZ29zcGVsIiwicGF0aCI6WzI5LDM1LDQzLDQ5LDQyLDUwXX0seyJ3IjoiYmFsbGFkIiwicGF0aCI6WzM3LDQ0LDUyLDYwLDYxLDUzXX0seyJ3IjoicmVnZ2FlIiwicGF0aCI6WzQ1LDQ2LDU0LDQ4LDU1LDYyXX0seyJ3IjoibWV0YWwiLCJwYXRoIjpbNTEsNTksNTgsNTcsNTZdfV19"
+      },
+      {
+        "clue": "Airing dirty laundry",
+        "cols": 7,
+        "board": [
+          "liwashh",
+          "dgntmae",
+          "eereper",
+          "tntromr",
+          "wndelat",
+          "uriskir",
+          "labnton",
+          "kahanai",
+          "setnger"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGF1bmRyb21hdCIsInBhdGgiOls0Miw0MywzNSwyOSwzMCwyNCwyNSwyNiwzMywzNF19LCJ3b3JkcyI6W3sidyI6ImxpbnQiLCJwYXRoIjpbMCwxLDksMTBdfSx7InciOiJ3YXNoZXIiLCJwYXRoIjpbMiwzLDQsNSwxMywyMF19LHsidyI6ImhhbXBlciIsInBhdGgiOls2LDEyLDExLDE4LDE5LDI3XX0seyJ3IjoiZGV0ZXJnZW50IiwicGF0aCI6WzcsMTUsMjMsMTcsMTYsOCwxNCwyMiwyMV19LHsidyI6IndyaW5rbGUiLCJwYXRoIjpbMjgsMzYsMzcsNDUsMzksMzIsMzFdfSx7InciOiJzdGFpbiIsInBhdGgiOlszOCw0Niw1NCw1NSw0OF19LHsidyI6Imlyb24iLCJwYXRoIjpbNDAsNDEsNDcsNTNdfSx7InciOiJiYXNrZXQiLCJwYXRoIjpbNDQsNTAsNTYsNDksNTcsNThdfSx7InciOiJoYW5nZXIiLCJwYXRoIjpbNTEsNTIsNTksNjAsNjEsNjJdfV19"
+      }
+    ],
+    "8x10": [
+      {
+        "clue": "Picture perfect",
+        "cols": 8,
+        "board": [
+          "fshzocam",
+          "luteaofe",
+          "astrpmrr",
+          "shheraam",
+          "peotrpie",
+          "lftguaex",
+          "eionrlph",
+          "xeeeetip",
+          "oprtagov",
+          "suiartre"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGhvdG9ncmFwaCIsInBhdGgiOlszMiwyNSwzNCw0Miw1MCw0MywzNiw0NSw1NCw1NV19LCJ3b3JkcyI6W3sidyI6ImZsYXNoIiwicGF0aCI6WzAsOCwxNiwxNywyNl19LHsidyI6InNodXR0ZXIiLCJwYXRoIjpbMSwyLDksMTAsMTgsMTEsMTldfSx7InciOiJ6b29tIiwicGF0aCI6WzMsNCwxMywyMV19LHsidyI6ImNhbWVyYSIsInBhdGgiOls1LDYsNywxNSwyMiwyOV19LHsidyI6ImFwZXJ0dXJlIiwicGF0aCI6WzEyLDIwLDI3LDI4LDM1LDQ0LDUyLDU5XX0seyJ3IjoiZnJhbWUiLCJwYXRoIjpbMTQsMjMsMzAsMzEsMzldfSx7InciOiJzZWxmaWUiLCJwYXRoIjpbMjQsMzMsNDAsNDEsNDksNThdfSx7InciOiJwaXhlbCIsInBhdGgiOlszNywzOCw0Nyw0Niw1M119LHsidyI6ImV4cG9zdXJlIiwicGF0aCI6WzQ4LDU2LDY1LDY0LDcyLDczLDY2LDU3XX0seyJ3IjoibmVnYXRpdmUiLCJwYXRoIjpbNTEsNjAsNjksNjgsNjEsNjIsNzEsNzldfSx7InciOiJwb3J0cmFpdCIsInBhdGgiOls2Myw3MCw3OCw3Nyw3Niw3NSw3NCw2N119XX0="
+      },
+      {
+        "clue": "Paint swatches",
+        "cols": 8,
+        "board": [
+          "idccrilm",
+          "nioorama",
+          "trgssosr",
+          "elutceno",
+          "aorwhaeo",
+          "colmronl",
+          "olvlavco",
+          "vieuehil",
+          "eazterte",
+          "erubeige"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY29sb3J3aGVlbCIsInBhdGgiOls0MCwzMyw0Miw0MSwzNCwzNSwzNiwyOSwzOCw0N119LCJ3b3JkcyI6W3sidyI6ImluZGlnbyIsInBhdGgiOlswLDgsMSw5LDE4LDEwXX0seyJ3IjoiY29yYWwiLCJwYXRoIjpbMiwxMSwxMiwxMyw2XX0seyJ3IjoiY3JpbXNvbiIsInBhdGgiOlszLDQsNSwxNCwyMiwyMSwzMF19LHsidyI6Im1hcm9vbiIsInBhdGgiOls3LDE1LDIzLDMxLDM5LDQ2XX0seyJ3IjoidGVhbCIsInBhdGgiOlsxNiwyNCwzMiwyNV19LHsidyI6InJ1c3QiLCJwYXRoIjpbMTcsMjYsMTksMjddfSx7InciOiJzY2FybGV0IiwicGF0aCI6WzIwLDI4LDM3LDQ0LDUxLDYwLDY3XX0seyJ3IjoibWF1dmUiLCJwYXRoIjpbNDMsNTIsNTksNTAsNThdfSx7InciOiJvY2hyZSIsInBhdGgiOls0NSw1NCw2MSw2OSw2OF19LHsidyI6Im9saXZlIiwicGF0aCI6WzQ4LDQ5LDU3LDU2LDY0XX0seyJ3IjoidmlvbGV0IiwicGF0aCI6WzUzLDYyLDU1LDYzLDcxLDcwXX0seyJ3IjoiYXp1cmUiLCJwYXRoIjpbNjUsNjYsNzQsNzMsNzJdfSx7InciOiJiZWlnZSIsInBhdGgiOls3NSw3Niw3Nyw3OCw3OV19XX0="
+      },
+      {
+        "clue": "Well-rounded (and otherwise)",
+        "cols": 8,
+        "board": [
+          "geomeova",
+          "tianhtrl",
+          "rlgexcoy",
+          "speagunc",
+          "pehcnobt",
+          "rrciroea",
+          "iseoncgp",
+          "mcyrleyr",
+          "ileseead",
+          "ndquarim"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2VvbWV0cnkiLCJwYXRoIjpbMCwxLDIsMyw0LDEzLDE0LDIzXX0sIndvcmRzIjpbeyJ3Ijoib3ZhbCIsInBhdGgiOls1LDYsNywxNV19LHsidyI6InRyaWFuZ2xlIiwicGF0aCI6WzgsMTYsOSwxMCwxMSwxOCwxNywyNl19LHsidyI6ImhleGFnb24iLCJwYXRoIjpbMTIsMTksMjAsMjcsMjgsMzcsMzBdfSx7InciOiJjdWJlIiwicGF0aCI6WzIxLDI5LDM4LDQ2XX0seyJ3Ijoib2N0YWdvbiIsInBhdGgiOlsyMiwzMSwzOSw0Nyw1NCw0NSwzNl19LHsidyI6InNwaGVyZSIsInBhdGgiOlsyNCwyNSwzNCwzMyw0MSw1MF19LHsidyI6InByaXNtIiwicGF0aCI6WzMyLDQwLDQ4LDQ5LDU2XX0seyJ3IjoiY2lyY2xlIiwicGF0aCI6WzM1LDQzLDQ0LDUzLDYwLDY4XX0seyJ3IjoiY29uZSIsInBhdGgiOls0Miw1MSw1Miw2MV19LHsidyI6InB5cmFtaWQiLCJwYXRoIjpbNTUsNjIsNjMsNzAsNzksNzgsNzFdfSx7InciOiJjeWxpbmRlciIsInBhdGgiOls1Nyw1OCw2NSw2NCw3Miw3Myw2Niw1OV19LHsidyI6InNxdWFyZSIsInBhdGgiOls2Nyw3NCw3NSw3Niw3Nyw2OV19XX0="
+      },
+      {
+        "clue": "Airing dirty laundry",
+        "cols": 8,
+        "board": [
+          "deristsf",
+          "yrbrnaot",
+          "aleaonie",
+          "lundchrn",
+          "dtegroae",
+          "eerntwmt",
+          "lbrnseah",
+          "inairesa",
+          "esthprhn",
+          "ktreameg"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGF1bmRyb21hdCIsInBhdGgiOlsyNCwxNiwyNSwyNiwyNywzNiwzNyw0NiwzOCw0N119LCJ3b3JkcyI6W3sidyI6ImRyeWVyIiwicGF0aCI6WzAsOSw4LDEsMl19LHsidyI6Imlyb24iLCJwYXRoIjpbMywxMSwyMCwxMl19LHsidyI6InN0YWluIiwicGF0aCI6WzQsNSwxMywyMiwyMV19LHsidyI6InNvZnRlbmVyIiwicGF0aCI6WzYsMTQsNywxNSwyMywzMSwzOSwzMF19LHsidyI6ImJsZWFjaCIsInBhdGgiOlsxMCwxNywxOCwxOSwyOCwyOV19LHsidyI6ImRldGVyZ2VudCIsInBhdGgiOlszMiw0MCwzMyw0MSw0MiwzNSwzNCw0Myw0NF19LHsidyI6Indhc2hlciIsInBhdGgiOls0NSw1NCw2Miw3MCw2MSw2MF19LHsidyI6ImxpbnQiLCJwYXRoIjpbNDgsNTYsNTcsNjZdfSx7InciOiJiYXNrZXQiLCJwYXRoIjpbNDksNTgsNjUsNzIsNjQsNzNdfSx7InciOiJyaW5zZSIsInBhdGgiOls1MCw1OSw1MSw1Miw1M119LHsidyI6ImhhbmdlciIsInBhdGgiOls1NSw2Myw3MSw3OSw3OCw2OV19LHsidyI6ImhhbXBlciIsInBhdGgiOls2Nyw3Niw3Nyw2OCw3NSw3NF19XX0="
+      },
+      {
+        "clue": "On the side",
+        "cols": 8,
+        "board": [
+          "pckchnts",
+          "ineleumu",
+          "odamteys",
+          "cviipntm",
+          "ineeooaa",
+          "twgsilyr",
+          "aaatoktd",
+          "rrssbehc",
+          "taaagipu",
+          "arlsravy"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY29uZGltZW50cyIsInBhdGgiOlsyNCwxNiw5LDE3LDI2LDE5LDEyLDUsNiw3XX0sIndvcmRzIjpbeyJ3IjoicGlja2xlIiwicGF0aCI6WzAsOCwxLDIsMTEsMTBdfSx7InciOiJjaHV0bmV5IiwicGF0aCI6WzMsNCwxMywyMCwyOSwyMSwyMl19LHsidyI6Im11c3RhcmQiLCJwYXRoIjpbMTQsMTUsMjMsMzAsMzgsNDcsNTVdfSx7InciOiJhaW9saSIsInBhdGgiOlsxOCwyNywzNiw0NSw0NF19LHsidyI6InZpbmVnYXIiLCJwYXRoIjpbMjUsMzIsMzMsMzQsNDIsNDksNTddfSx7InciOiJwZXN0byIsInBhdGgiOlsyOCwzNSw0Myw1MSw1Ml19LHsidyI6Im1heW8iLCJwYXRoIjpbMzEsMzksNDYsMzddfSx7InciOiJ0YXJ0YXIiLCJwYXRoIjpbNDAsNDgsNTYsNjQsNzIsNzNdfSx7InciOiJ3YXNhYmkiLCJwYXRoIjpbNDEsNTAsNTksNjcsNjAsNjldfSx7InciOiJrZXRjaHVwIiwicGF0aCI6WzUzLDYxLDU0LDYzLDYyLDcxLDcwXX0seyJ3Ijoic2Fsc2EiLCJwYXRoIjpbNTgsNjUsNzQsNzUsNjZdfSx7InciOiJncmF2eSIsInBhdGgiOls2OCw3Niw3Nyw3OCw3OV19XX0="
+      },
+      {
+        "clue": "Lay of the land",
+        "cols": 8,
+        "board": [
+          "gsmesaci",
+          "ularplfl",
+          "mticratf",
+          "imdeiufe",
+          "lageliao",
+          "tnralhto",
+          "uddscape",
+          "npdetrne",
+          "berlraai",
+          "uttaiiev"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGFuZHNjYXBlIiwicGF0aCI6WzMyLDMzLDQxLDUwLDUxLDUyLDUzLDU0LDU1XX0sIndvcmRzIjpbeyJ3IjoiZ2xhY2llciIsInBhdGgiOlswLDksMTAsMTksMjgsMjcsMjBdfSx7InciOiJzdW1taXQiLCJwYXRoIjpbMSw4LDE2LDI1LDI0LDE3XX0seyJ3IjoibWVzYSIsInBhdGgiOlsyLDMsNCw1XX0seyJ3IjoiY2xpZmYiLCJwYXRoIjpbNiwxNSw3LDE0LDIzXX0seyJ3IjoicmlkZ2UiLCJwYXRoIjpbMTEsMTgsMjYsMzQsMzVdfSx7InciOiJwbGF0ZWF1IiwicGF0aCI6WzEyLDEzLDIxLDIyLDMxLDM4LDI5XX0seyJ3IjoiZm9vdGhpbGwiLCJwYXRoIjpbMzAsMzksNDcsNDYsNDUsMzcsNDQsMzZdfSx7InciOiJ0dW5kcmEiLCJwYXRoIjpbNDAsNDgsNTYsNDksNDIsNDNdfSx7InciOiJwcmFpcmllIiwicGF0aCI6WzU3LDY2LDc1LDc2LDY4LDc3LDc4XX0seyJ3IjoiZGVsdGEiLCJwYXRoIjpbNTgsNTksNjcsNjAsNjldfSx7InciOiJyYXZpbmUiLCJwYXRoIjpbNjEsNzAsNzksNzEsNjIsNjNdfSx7InciOiJidXR0ZSIsInBhdGgiOls2NCw3Miw3Myw3NCw2NV19XX0="
+      },
+      {
+        "clue": "Breakfast spread",
+        "cols": 8,
+        "board": [
+          "jpcerial",
+          "ueahteme",
+          "cicngrmf",
+          "brncsauf",
+          "tuauanin",
+          "okesocwa",
+          "abalarff",
+          "sgagelob",
+          "etelpmea",
+          "lteeenoc"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnJ1bmNodGltZSIsInBhdGgiOlsyNCwyNSwzMywyNiwxOCwxMSwxMiw1LDE0LDE1XX0sIndvcmRzIjpbeyJ3IjoianVpY2UiLCJwYXRoIjpbMCw4LDE3LDE2LDldfSx7InciOiJwYW5jYWtlIiwicGF0aCI6WzEsMTAsMTksMjcsMzQsNDEsNDJdfSx7InciOiJjZXJlYWwiLCJwYXRoIjpbMiwzLDQsMTMsNiw3XX0seyJ3IjoiZ3Jhbm9sYSIsInBhdGgiOlsyMCwyMSwyOSwzNyw0NCw1MSw1OF19LHsidyI6Im11ZmZpbiIsInBhdGgiOlsyMiwzMCwyMywzMSwzOCwzOV19LHsidyI6InNhdXNhZ2UiLCJwYXRoIjpbMjgsMzYsMzUsNDMsNTIsNTksNjZdfSx7InciOiJ0b2FzdCIsInBhdGgiOlszMiw0MCw0OCw1Niw2NV19LHsidyI6ImNyZXBlIiwicGF0aCI6WzQ1LDUzLDYwLDY4LDc1XX0seyJ3Ijoid2FmZmxlIiwicGF0aCI6WzQ2LDQ3LDU1LDU0LDYxLDcwXX0seyJ3IjoiYmFnZWwiLCJwYXRoIjpbNDksNTAsNTcsNjQsNzJdfSx7InciOiJvbWVsZXQiLCJwYXRoIjpbNjIsNjksNzYsNjcsNzQsNzNdfSx7InciOiJiYWNvbiIsInBhdGgiOls2Myw3MSw3OSw3OCw3N119XX0="
+      },
+      {
+        "clue": "Herb garden",
+        "cols": 8,
+        "board": [
+          "ttaagpcl",
+          "hserroao",
+          "yagelrnv",
+          "mmbydsoe",
+          "iesailrg",
+          "ntillrae",
+          "asoeonoc",
+          "ecmnsnli",
+          "sunaiago",
+          "miyrntrs"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic2Vhc29uaW5ncyIsInBhdGgiOls2NCw1Niw0OCw0OSw1MCw1OSw2OCw2MSw3MCw3OV19LCJ3b3JkcyI6W3sidyI6InRoeW1lIiwicGF0aCI6WzAsOCwxNiwyNCwzM119LHsidyI6InRhcnJhZ29uIiwicGF0aCI6WzEsMiwxMSwxMiwzLDQsMTMsMjJdfSx7InciOiJwYXJzbGV5IiwicGF0aCI6WzUsMTQsMjEsMjksMjAsMTksMjddfSx7InciOiJjbG92ZSIsInBhdGgiOls2LDcsMTUsMjMsMzFdfSx7InciOiJzYWdlIiwicGF0aCI6WzksMTcsMTgsMTBdfSx7InciOiJtaW50IiwicGF0aCI6WzI1LDMyLDQwLDQxXX0seyJ3IjoiYmFzaWwiLCJwYXRoIjpbMjYsMzUsMzQsNDIsNDNdfSx7InciOiJkaWxsIiwicGF0aCI6WzI4LDM2LDM3LDQ0XX0seyJ3Ijoib3JlZ2FubyIsInBhdGgiOlszMCwzOCw0NywzOSw0Niw1Myw1NF19LHsidyI6InJvc2VtYXJ5IiwicGF0aCI6WzQ1LDUyLDYwLDUxLDU4LDY3LDc1LDc0XX0seyJ3IjoiY2lsYW50cm8iLCJwYXRoIjpbNTUsNjMsNjIsNjksNzYsNzcsNzgsNzFdfSx7InciOiJjdW1pbiIsInBhdGgiOls1Nyw2NSw3Miw3Myw2Nl19XX0="
+      },
+      {
+        "clue": "Down on the farm",
+        "cols": 8,
+        "board": [
+          "mdlgoats",
+          "oueyghrh",
+          "nkelooes",
+          "lvmaosee",
+          "ibesepcc",
+          "duchtoak",
+          "tcrciekt",
+          "kuaknctl",
+          "pfleelml",
+          "iglytaea"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGl2ZXN0b2NrIiwicGF0aCI6WzI0LDMyLDI1LDM0LDM1LDQ0LDQ1LDM4LDQ3XX0sIndvcmRzIjpbeyJ3IjoibXVsZSIsInBhdGgiOlswLDksMiwxMF19LHsidyI6ImRvbmtleSIsInBhdGgiOlsxLDgsMTYsMTcsMTgsMTFdfSx7InciOiJnb2F0IiwicGF0aCI6WzMsNCw1LDZdfSx7InciOiJzaGVlcCIsInBhdGgiOls3LDE1LDIyLDMwLDM3XX0seyJ3IjoiZ29vc2UiLCJwYXRoIjpbMTIsMjAsMjgsMjksMzZdfSx7InciOiJob3JzZSIsInBhdGgiOlsxMywyMSwxNCwyMywzMV19LHsidyI6ImxhbWIiLCJwYXRoIjpbMTksMjcsMjYsMzNdfSx7InciOiJjYXR0bGUiLCJwYXRoIjpbMzksNDYsNTUsNjIsNjksNzhdfSx7InciOiJkdWNrIiwicGF0aCI6WzQwLDQxLDQ5LDU2XX0seyJ3IjoiY2hpY2tlbiIsInBhdGgiOls0Miw0Myw1Miw2MSw1NCw1Myw2MF19LHsidyI6InR1cmtleSIsInBhdGgiOls0OCw1Nyw1MCw1OSw2OCw3NV19LHsidyI6ImNhbGYiLCJwYXRoIjpbNTEsNTgsNjYsNjVdfSx7InciOiJsbGFtYSIsInBhdGgiOls2Myw3MSw3OSw3MCw3N119LHsidyI6InBpZ2xldCIsInBhdGgiOls2NCw3Miw3Myw3NCw2Nyw3Nl19XX0="
+      },
+      {
+        "clue": "Pocket change",
+        "cols": 8,
+        "board": [
+          "pednicpw",
+          "osimneka",
+          "curyenel",
+          "qperelcl",
+          "utordney",
+          "earunktf",
+          "rurnorsr",
+          "oupeahan",
+          "blfleicn",
+          "ilodllig"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY3VycmVuY3kiLCJwYXRoIjpbMTYsMTcsMTgsMjcsMjgsMzcsMzAsMzldfSwid29yZHMiOlt7InciOiJwZXNvIiwicGF0aCI6WzAsMSw5LDhdfSx7InciOiJkaW1lIiwicGF0aCI6WzIsMTAsMTEsMjBdfSx7InciOiJuaWNrZWwiLCJwYXRoIjpbMyw0LDUsMTQsMjIsMjldfSx7InciOiJwZW5ueSIsInBhdGgiOls2LDEzLDIxLDEyLDE5XX0seyJ3Ijoid2FsbGV0IiwicGF0aCI6WzcsMTUsMjMsMzEsMzgsNDZdfSx7InciOiJxdWFydGVyIiwicGF0aCI6WzI0LDMyLDQxLDQyLDMzLDI2LDM1XX0seyJ3IjoicG91bmQiLCJwYXRoIjpbMjUsMzQsNDMsNDQsMzZdfSx7InciOiJldXJvIiwicGF0aCI6WzQwLDQ5LDQ4LDU2XX0seyJ3Ijoia3JvbmEiLCJwYXRoIjpbNDUsNTMsNTIsNTEsNjBdfSx7InciOiJmcmFuYyIsInBhdGgiOls0Nyw1NSw2Miw2Myw3MF19LHsidyI6InJ1cGVlIiwicGF0aCI6WzUwLDU3LDU4LDU5LDY4XX0seyJ3Ijoic2hpbGxpbmciLCJwYXRoIjpbNTQsNjEsNjksNzYsNzcsNzgsNzEsNzldfSx7InciOiJiaWxsZm9sZCIsInBhdGgiOls2NCw3Miw2NSw3Myw2Niw3NCw2Nyw3NV19XX0="
+      },
+      {
+        "clue": "Ahoy, matey",
+        "cols": 8,
+        "board": [
+          "ebotycrr",
+          "ypotchee",
+          "egaadewa",
+          "accnnoun",
+          "lcanolbc",
+          "ulsnponh",
+          "beoploro",
+          "trenyakr",
+          "erlgsena",
+          "asuasnkk"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnVjY2FuZWVyIiwicGF0aCI6WzQ4LDQwLDMzLDI2LDE5LDI4LDIxLDE0LDddfSwid29yZHMiOlt7InciOiJleWVwYXRjaCIsInBhdGgiOlswLDgsMTYsOSwxOCwxMSwxMiwxM119LHsidyI6ImJvb3R5IiwicGF0aCI6WzEsMiwxMCwzLDRdfSx7InciOiJjcmV3IiwicGF0aCI6WzUsNiwxNSwyMl19LHsidyI6ImdhbGxlb24iLCJwYXRoIjpbMTcsMjQsMzIsNDEsNDksNTAsNTldfSx7InciOiJkb3VibG9vbiIsInBhdGgiOlsyMCwyOSwzMCwzOCwzNyw0NSw1Myw0Nl19LHsidyI6ImFuY2hvciIsInBhdGgiOlsyMywzMSwzOSw0Nyw1NSw1NF19LHsidyI6ImNhbm5vbiIsInBhdGgiOlsyNSwzNCwyNywzNSwzNiw0M119LHsidyI6InNweWdsYXNzIiwicGF0aCI6WzQyLDUxLDYwLDY3LDY2LDc1LDY4LDc2XX0seyJ3IjoicGxhbmsiLCJwYXRoIjpbNDQsNTIsNjEsNzAsNzldfSx7InciOiJ0cmVhc3VyZSIsInBhdGgiOls1Niw1Nyw2NCw3Miw3Myw3NCw2NSw1OF19LHsidyI6ImtyYWtlbiIsInBhdGgiOls2Miw2Myw3MSw3OCw2OSw3N119XX0="
+      },
+      {
+        "clue": "Look to the night sky",
+        "cols": 8,
+        "board": [
+          "scosmomy",
+          "gtarnosm",
+          "alaxonee",
+          "qstryctb",
+          "auatarue",
+          "orsealop",
+          "tbmarcru",
+          "inoreorl",
+          "soicmasn",
+          "epletavo"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXN0cm9ub215IiwicGF0aCI6WzMyLDI1LDI2LDI3LDIwLDEyLDEzLDYsN119LCJ3b3JkcyI6W3sidyI6InN0YXIiLCJwYXRoIjpbMCw5LDEwLDExXX0seyJ3IjoiY29zbW9zIiwicGF0aCI6WzEsMiwzLDQsNSwxNF19LHsidyI6ImdhbGF4eSIsInBhdGgiOls4LDE2LDE3LDE4LDE5LDI4XX0seyJ3IjoibWV0ZW9yIiwicGF0aCI6WzE1LDIzLDMwLDM5LDQ2LDU0XX0seyJ3IjoibmVidWxhIiwicGF0aCI6WzIxLDIyLDMxLDM4LDQ1LDQ0XX0seyJ3IjoicXVhc2FyIiwicGF0aCI6WzI0LDMzLDM0LDQyLDUxLDU5XX0seyJ3IjoiY3JhdGVyIiwicGF0aCI6WzI5LDM3LDM2LDM1LDQzLDUyXX0seyJ3Ijoib3JiaXQiLCJwYXRoIjpbNDAsNDEsNDksNTYsNDhdfSx7InciOiJwdWxzYXIiLCJwYXRoIjpbNDcsNTUsNjMsNzAsNjksNjJdfSx7InciOiJtb29uIiwicGF0aCI6WzUwLDU4LDY1LDU3XX0seyJ3IjoiY29tZXQiLCJwYXRoIjpbNTMsNjEsNjgsNzUsNzZdfSx7InciOiJlY2xpcHNlIiwicGF0aCI6WzYwLDY3LDc0LDY2LDczLDY0LDcyXX0seyJ3Ijoibm92YSIsInBhdGgiOls3MSw3OSw3OCw3N119XX0="
+      },
+      {
+        "clue": "Say cheese",
+        "cols": 8,
+        "board": [
+          "eeeboaed",
+          "phsbrrrd",
+          "crvaiima",
+          "loopseco",
+          "gogiaatf",
+          "rnoarmte",
+          "uegudeta",
+          "yomaesnc",
+          "eunrtrah",
+          "reesadde"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2hlZXNlYm9hcmQiLCJwYXRoIjpbMTYsOSwwLDEsMTAsMiwzLDQsNSwxNCw3XX0sIndvcmRzIjpbeyJ3IjoiZWRhbSIsInBhdGgiOls2LDE1LDIzLDIyXX0seyJ3IjoicHJvdm9sb25lIiwicGF0aCI6WzgsMTcsMjYsMTgsMjUsMjQsMzMsNDEsNDldfSx7InciOiJicmllIiwicGF0aCI6WzExLDEyLDIwLDI5XX0seyJ3Ijoicmljb3R0YSIsInBhdGgiOlsxMywyMSwzMCwzMSwzOCw0NiwzN119LHsidyI6ImFzaWFnbyIsInBhdGgiOlsxOSwyOCwzNSw0Myw1MCw1N119LHsidyI6InBhcm1lc2FuIiwicGF0aCI6WzI3LDM2LDQ0LDQ1LDUzLDYxLDcwLDYyXX0seyJ3IjoiZ3J1eWVyZSIsInBhdGgiOlszMiw0MCw0OCw1Niw2NCw3Miw3M119LHsidyI6ImdvdWRhIiwicGF0aCI6WzM0LDQyLDUxLDUyLDU5XX0seyJ3IjoiZmV0YSIsInBhdGgiOlszOSw0Nyw1NCw1NV19LHsidyI6Im11ZW5zdGVyIiwicGF0aCI6WzU4LDY1LDc0LDY2LDc1LDY4LDYwLDY5XX0seyJ3IjoiY2hlZGRhciIsInBhdGgiOls2Myw3MSw3OSw3OCw3Nyw3Niw2N119XX0="
+      },
+      {
+        "clue": "Family fun after dinner",
+        "cols": 8,
+        "board": [
+          "dobcahan",
+          "mningrdg",
+          "idopuosm",
+          "itelzjna",
+          "coeszsak",
+          "ehkercsc",
+          "ceekehhm",
+          "namcsgat",
+          "gtreisrb",
+          "aivinsel"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2FtZW5pZ2h0IiwicGF0aCI6WzY0LDU3LDU4LDY3LDc2LDY4LDYxLDU0LDYzXX0sIndvcmRzIjpbeyJ3IjoiZG9taW5vZXMiLCJwYXRoIjpbMCwxLDgsMTYsOSwxOCwyNiwzNV19LHsidyI6ImJpbmdvIiwicGF0aCI6WzIsMTAsMTEsMTIsMjFdfSx7InciOiJjYXJkcyIsInBhdGgiOlszLDQsMTMsMTQsMjJdfSx7InciOiJoYW5nbWFuIiwicGF0aCI6WzUsNiw3LDE1LDIzLDMxLDMwXX0seyJ3IjoiZGljZSIsInBhdGgiOlsxNywyNCwzMiw0MF19LHsidyI6InB1enpsZSIsInBhdGgiOlsxOSwyMCwyOCwzNiwyNywzNF19LHsidyI6InRva2VuIiwicGF0aCI6WzI1LDMzLDQyLDQ5LDU2XX0seyJ3IjoiamFja3MiLCJwYXRoIjpbMjksMzgsNDcsMzksNDZdfSx7InciOiJjaGVja2VycyIsInBhdGgiOls0OCw0MSw1MCw1OSw1MSw0Myw0NCwzN119LHsidyI6ImNoZXNzIiwicGF0aCI6WzQ1LDUzLDUyLDYwLDY5XX0seyJ3IjoibWFyYmxlcyIsInBhdGgiOls1NSw2Miw3MCw3MSw3OSw3OCw3N119LHsidyI6InRyaXZpYSIsInBhdGgiOls2NSw2Niw3NSw3NCw3Myw3Ml19XX0="
+      },
+      {
+        "clue": "Under the hood",
+        "cols": 8,
+        "board": [
+          "rahcluwh",
+          "dpaubitc",
+          "iitbrcpr",
+          "sornapae",
+          "ctogkiit",
+          "ahaoegni",
+          "sutsmbio",
+          "asmekonl",
+          "eitufere",
+          "snginfle"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXV0b21vYmlsZSIsInBhdGgiOls1Niw0OSw1MCw0Myw1Miw2MSw1Myw1NCw2Myw3MV19LCJ3b3JkcyI6W3sidyI6InJhZGlhdG9yIiwicGF0aCI6WzAsMSw4LDE3LDEwLDE4LDI1LDI2XX0seyJ3IjoiaHViY2FwIiwicGF0aCI6WzIsMTEsMTIsMjEsMzAsMjldfSx7InciOiJjbHV0Y2giLCJwYXRoIjpbMyw0LDUsMTQsMTUsN119LHsidyI6IndpcGVyIiwicGF0aCI6WzYsMTMsMjIsMzEsMjNdfSx7InciOiJwaXN0b24iLCJwYXRoIjpbOSwxNiwyNCwzMywzNCwyN119LHsidyI6ImJyYWtlIiwicGF0aCI6WzE5LDIwLDI4LDM2LDQ0XX0seyJ3IjoiY2hhc3NpcyIsInBhdGgiOlszMiw0MSw0MCw0OCw1Nyw2NSw3Ml19LHsidyI6Imdhc2tldCIsInBhdGgiOlszNSw0Miw1MSw2MCw1OSw2Nl19LHsidyI6Imlnbml0aW9uIiwicGF0aCI6WzM3LDQ1LDQ2LDM4LDM5LDQ3LDU1LDYyXX0seyJ3IjoibXVmZmxlciIsInBhdGgiOls1OCw2Nyw2OCw3Nyw3OCw3OSw3MF19LHsidyI6ImVuZ2luZSIsInBhdGgiOls2NCw3Myw3NCw3NSw3Niw2OV19XX0="
+      },
+      {
+        "clue": "Al dente",
+        "cols": 8,
+        "board": [
+          "penzitma",
+          "rneorioc",
+          "olozinar",
+          "tiiignoc",
+          "fnnreoci",
+          "usgnitnh",
+          "iliuigai",
+          "llasgliv",
+          "ipgnaoai",
+          "saahettr"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic3BhZ2hldHRpIiwicGF0aCI6WzcyLDY1LDczLDY2LDc1LDc2LDc3LDc4LDcxXX0sIndvcmRzIjpbeyJ3IjoicGVubmUiLCJwYXRoIjpbMCwxLDksMiwxMF19LHsidyI6InppdGkiLCJwYXRoIjpbMyw0LDUsMTNdfSx7InciOiJtYWNhcm9uaSIsInBhdGgiOls2LDcsMTUsMjIsMjMsMTQsMjEsMjBdfSx7InciOiJyb3RpbmkiLCJwYXRoIjpbOCwxNiwyNCwyNSwzNCwyN119LHsidyI6Im9yem8iLCJwYXRoIjpbMTEsMTIsMTksMThdfSx7InciOiJsaW5ndWluZSIsInBhdGgiOlsxNywyNiwzMyw0Miw1MSw1MCw0MywzNl19LHsidyI6Imdub2NjaGkiLCJwYXRoIjpbMjgsMjksMzAsMzEsMzgsNDcsNTVdfSx7InciOiJmdXNpbGxpIiwicGF0aCI6WzMyLDQwLDQxLDQ4LDQ5LDU2LDY0XX0seyJ3IjoicmlnYXRvbmkiLCJwYXRoIjpbMzUsNDQsNTMsNTQsNDUsMzcsNDYsMzldfSx7InciOiJyYXZpb2xpIiwicGF0aCI6Wzc5LDcwLDYzLDYyLDY5LDYxLDUyXX0seyJ3IjoibGFzYWduYSIsInBhdGgiOls1Nyw1OCw1OSw2OCw2MCw2Nyw3NF19XX0="
+      },
+      {
+        "clue": "Nine to five",
+        "cols": 8,
+        "board": [
+          "coflkybo",
+          "mefdeeam",
+          "eeergdro",
+          "tideaend",
+          "kengdtie",
+          "sriloacc",
+          "onkplrub",
+          "wreprcif",
+          "bgeirelo",
+          "eadtnedl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid29ya3BsYWNlIiwicGF0aCI6WzU2LDQ4LDQxLDUwLDU5LDUyLDQ1LDQ2LDM5XX0sIndvcmRzIjpbeyJ3IjoiY29mZmVlIiwicGF0aCI6WzAsMSwyLDEwLDE4LDE3XX0seyJ3IjoibGVkZ2VyIiwicGF0aCI6WzMsMTIsMTEsMjAsMjcsMTldfSx7InciOiJrZXlib2FyZCIsInBhdGgiOls0LDEzLDUsNiw3LDE0LDIyLDMxXX0seyJ3IjoibWVldGluZyIsInBhdGgiOls4LDksMTYsMjQsMjUsMzQsMzVdfSx7InciOiJtb25pdG9yIiwicGF0aCI6WzE1LDIzLDMwLDM4LDM3LDQ0LDUzXX0seyJ3IjoiZGVhZGxpbmUiLCJwYXRoIjpbMjEsMjksMjgsMzYsNDMsNDIsNDksNThdfSx7InciOiJkZXNrIiwicGF0aCI6WzI2LDMzLDQwLDMyXX0seyJ3IjoiY3ViaWNsZSIsInBhdGgiOls0Nyw1NCw1NSw2Miw2MSw3MCw2OV19LHsidyI6InByaW50ZXIiLCJwYXRoIjpbNTEsNjAsNjcsNzYsNzUsNjYsNTddfSx7InciOiJmb2xkZXIiLCJwYXRoIjpbNjMsNzEsNzksNzgsNzcsNjhdfSx7InciOiJiYWRnZSIsInBhdGgiOls2NCw3Myw3NCw2NSw3Ml19XX0="
+      },
+      {
+        "clue": "Days of yore",
+        "cols": 8,
+        "board": [
+          "mmjikgit",
+          "oedoenhs",
+          "atucavow",
+          "dsasdral",
+          "trsgtdrr",
+          "eheloabi",
+          "iltjnswd",
+          "rhdehqeg",
+          "oaresrur",
+          "enldetie"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibWVkaWV2YWwiLCJwYXRoIjpbMCw5LDEwLDMsMTIsMjEsMzAsMzFdfSwid29yZHMiOlt7InciOiJtb2F0IiwicGF0aCI6WzEsOCwxNiwxN119LHsidyI6ImpvdXN0IiwicGF0aCI6WzIsMTEsMTgsMjUsMzJdfSx7InciOiJrbmlnaHQiLCJwYXRoIjpbNCwxMyw2LDUsMTQsN119LHsidyI6InN3b3JkIiwicGF0aCI6WzE1LDIzLDIyLDI5LDI4XX0seyJ3IjoiY2FzdGxlIiwicGF0aCI6WzE5LDIwLDI3LDM2LDQzLDQyXX0seyJ3IjoiZHJhZ29uIiwicGF0aCI6WzI0LDMzLDI2LDM1LDQ0LDUyXX0seyJ3Ijoic2hpZWxkIiwicGF0aCI6WzM0LDQxLDQ4LDQwLDQ5LDU4XX0seyJ3IjoiZHJhd2JyaWRnZSIsInBhdGgiOlszNywzOCw0NSw1NCw0NiwzOSw0Nyw1NSw2Myw2Ml19LHsidyI6InRocm9uZSIsInBhdGgiOls1MCw1Nyw1Niw2NCw3Myw3Ml19LHsidyI6Implc3RlciIsInBhdGgiOls1MSw1OSw2OCw3Nyw3Niw2OV19LHsidyI6InNxdWlyZSIsInBhdGgiOls1Myw2MSw3MCw3OCw3MSw3OV19LHsidyI6ImhlcmFsZCIsInBhdGgiOls2MCw2Nyw2Niw2NSw3NCw3NV19XX0="
+      },
+      {
+        "clue": "Going nuts",
+        "cols": 8,
+        "board": [
+          "npeachet",
+          "kurackns",
+          "etcnaceu",
+          "rfiuwotr",
+          "nltlalrn",
+          "emacbenu",
+          "haaarpto",
+          "zmldatii",
+          "elodmash",
+          "nutnitac"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibnV0Y3JhY2tlciIsInBhdGgiOlswLDksMTcsMTgsMTAsMywxMiwxMywyMiwzMV19LCJ3b3JkcyI6W3sidyI6InBlYW51dCIsInBhdGgiOlsxLDIsMTEsMTksMjcsMzRdfSx7InciOiJjaGVzdG51dCIsInBhdGgiOls0LDUsNiwxNSw3LDE0LDIzLDMwXX0seyJ3Ijoia2VybmVsIiwicGF0aCI6WzgsMTYsMjQsMzIsNDAsMzNdfSx7InciOiJhY29ybiIsInBhdGgiOlsyMCwyMSwyOSwzOCwzOV19LHsidyI6ImZpbGJlcnQiLCJwYXRoIjpbMjUsMjYsMzUsNDQsNDUsNTIsNjFdfSx7InciOiJ3YWxudXQiLCJwYXRoIjpbMjgsMzYsMzcsNDYsNDcsNTRdfSx7InciOiJtYWNhZGFtaWEiLCJwYXRoIjpbNDEsNDIsNDMsNTAsNTksNjAsNjgsNzYsNjldfSx7InciOiJoYXplbG51dCIsInBhdGgiOls0OCw0OSw1Niw2NCw2NSw3Miw3Myw3NF19LHsidyI6ImFsbW9uZCIsInBhdGgiOls1MSw1OCw1Nyw2Niw3NSw2N119LHsidyI6InBpc3RhY2hpbyIsInBhdGgiOls1Myw2Miw3MCw3Nyw3OCw3OSw3MSw2Myw1NV19XX0="
+      },
+      {
+        "clue": "Up, up, and away",
+        "cols": 8,
+        "board": [
+          "tpadobmp",
+          "akrrneli",
+          "blealiht",
+          "oalfcgro",
+          "zoetuhac",
+          "enairitk",
+          "ppelsres",
+          "biinhpae",
+          "panilanp",
+          "lepenale"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidGFrZWZsaWdodCIsInBhdGgiOlswLDgsOSwxOCwyNywyMCwyMSwyOSwyMiwyM119LCJ3b3JkcyI6W3sidyI6InBhcmFjaHV0ZSIsInBhdGgiOlsxLDIsMTAsMTksMjgsMzcsMzYsMzUsMzRdfSx7InciOiJkcm9uZSIsInBhdGgiOlszLDExLDQsMTIsMTNdfSx7InciOiJibGltcCIsInBhdGgiOls1LDE0LDE1LDYsN119LHsidyI6ImJhbGxvb24iLCJwYXRoIjpbMTYsMjUsMjYsMTcsMjQsMzMsNDFdfSx7InciOiJyb2NrZXQiLCJwYXRoIjpbMzAsMzEsMzksNDcsNTQsNDZdfSx7InciOiJ6ZXBwZWxpbiIsInBhdGgiOlszMiw0MCw0OCw0OSw1MCw1MSw1OCw1OV19LHsidyI6ImFpcnBsYW5lIiwicGF0aCI6WzM4LDQ1LDUzLDYxLDY4LDY5LDcwLDc5XX0seyJ3IjoiYWlyc2hpcCIsInBhdGgiOls0Miw0Myw0NCw1Miw2MCw2Nyw3NF19LHsidyI6InNlYXBsYW5lIiwicGF0aCI6WzU1LDYzLDYyLDcxLDc4LDc3LDc2LDc1XX0seyJ3IjoiYmlwbGFuZSIsInBhdGgiOls1Niw1Nyw2NCw3Miw2NSw2Niw3M119XX0="
+      }
+    ]
+  },
+  "byDifficulty": {
+    "easy": [
+      {
+        "clue": "Up, up, and away",
+        "cols": 6,
+        "board": [
+          "ktabip",
+          "ieihli",
+          "arsgpm",
+          "tkiaht",
+          "zeplip",
+          "nefplr",
+          "gilera",
+          "lideen"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidGFrZWZsaWdodCIsInBhdGgiOlsxOCwxMiwxOSwyNSwzMiwyNywyMCwxNSwyMiwyM119LCJ3b3JkcyI6W3sidyI6ImtpdGUiLCJwYXRoIjpbMCw2LDEsN119LHsidyI6ImFpcnNoaXAiLCJwYXRoIjpbMiw4LDEzLDE0LDksNCw1XX0seyJ3IjoiYmxpbXAiLCJwYXRoIjpbMywxMCwxMSwxNywxNl19LHsidyI6ImFpcnBsYW5lIiwicGF0aCI6WzIxLDI4LDM1LDI5LDM0LDQxLDQ3LDQ2XX0seyJ3IjoiemVwcGVsaW4iLCJwYXRoIjpbMjQsMzEsMjYsMzMsMzksMzgsMzcsMzBdfSx7InciOiJnbGlkZXIiLCJwYXRoIjpbMzYsNDIsNDMsNDQsNDUsNDBdfV19"
+      },
+      {
+        "clue": "Jewelry box",
+        "cols": 6,
+        "board": [
+          "garone",
+          "entasr",
+          "tsmgub",
+          "besaay",
+          "geetpe",
+          "znrpir",
+          "oiyhtp",
+          "rclzao"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2Vtc3RvbmVzIiwicGF0aCI6WzI0LDE5LDE0LDEzLDgsMyw0LDUsMTBdfSwid29yZHMiOlt7InciOiJnYXJuZXQiLCJwYXRoIjpbMCwxLDIsNyw2LDEyXX0seyJ3IjoiYWdhdGUiLCJwYXRoIjpbOSwxNSwyMiwyNywyNl19LHsidyI6InJ1YnkiLCJwYXRoIjpbMTEsMTYsMTcsMjNdfSx7InciOiJiZXJ5bCIsInBhdGgiOlsxOCwyNSwzMiwzOCw0NF19LHsidyI6InNhcHBoaXJlIiwicGF0aCI6WzIwLDIxLDI4LDMzLDM5LDM0LDM1LDI5XX0seyJ3IjoiemlyY29uIiwicGF0aCI6WzMwLDM3LDQyLDQzLDM2LDMxXX0seyJ3IjoidG9wYXoiLCJwYXRoIjpbNDAsNDcsNDEsNDYsNDVdfV19"
+      },
+      {
+        "clue": "Picture perfect",
+        "cols": 6,
+        "board": [
+          "htogtr",
+          "pofrip",
+          "dmrapo",
+          "aeaipd",
+          "rmxexh",
+          "okecop",
+          "orlasu",
+          "aremer"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGhvdG9ncmFwaCIsInBhdGgiOls2LDAsNywxLDIsMyw5LDE1LDIyLDI5XX0sIndvcmRzIjpbeyJ3IjoidHJpcG9kIiwicGF0aCI6WzQsNSwxMCwxMSwxNywyM119LHsidyI6ImZyYW1lIiwicGF0aCI6WzgsMTQsMjAsMTMsMTldfSx7InciOiJkYXJrcm9vbSIsInBhdGgiOlsxMiwxOCwyNCwzMSwzNywzNiwzMCwyNV19LHsidyI6InBpeGVsIiwicGF0aCI6WzE2LDIxLDI2LDMyLDM4XX0seyJ3IjoiZXhwb3N1cmUiLCJwYXRoIjpbMjcsMjgsMzUsMzQsNDAsNDEsNDcsNDZdfSx7InciOiJjYW1lcmEiLCJwYXRoIjpbMzMsMzksNDUsNDQsNDMsNDJdfV19"
+      },
+      {
+        "clue": "Strike up the band",
+        "cols": 6,
+        "board": [
+          "tbment",
+          "uuavis",
+          "irtpog",
+          "nsiful",
+          "bainii",
+          "anndtv",
+          "jodaai",
+          "oelrlo"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaW5zdHJ1bWVudHMiLCJwYXRoIjpbMTIsMTgsMTksMTQsMTMsNywyLDMsNCw1LDExXX0sIndvcmRzIjpbeyJ3IjoidHViYSIsInBhdGgiOlswLDYsMSw4XX0seyJ3IjoidmlvbGluIiwicGF0aCI6WzksMTAsMTYsMjMsMjgsMjddfSx7InciOiJwaWFubyIsInBhdGgiOlsxNSwyMCwyNSwzMiwzN119LHsidyI6Imd1aXRhciIsInBhdGgiOlsxNywyMiwyOSwzNCw0MCw0NV19LHsidyI6ImZpZGRsZSIsInBhdGgiOlsyMSwyNiwzMywzOCw0NCw0M119LHsidyI6ImJhbmpvIiwicGF0aCI6WzI0LDMwLDMxLDM2LDQyXX0seyJ3IjoidmlvbGEiLCJwYXRoIjpbMzUsNDEsNDcsNDYsMzldfV19"
+      },
+      {
+        "clue": "Going nuts",
+        "cols": 6,
+        "board": [
+          "acpeac",
+          "aorchn",
+          "mlnesr",
+          "nocket",
+          "dahken",
+          "trartu",
+          "ucztnl",
+          "nelnue"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibnV0Y3JhY2tlciIsInBhdGgiOls0MiwzNiwzMCwzNywzMSwyNSwyMCwyNywyMiwxN119LCJ3b3JkcyI6W3sidyI6ImFjb3JuIiwicGF0aCI6WzAsMSw3LDgsMTRdfSx7InciOiJwZWNhbiIsInBhdGgiOlsyLDMsOSw0LDExXX0seyJ3IjoiY2hlc3RudXQiLCJwYXRoIjpbNSwxMCwxNSwxNiwyMywyOSwzNSwzNF19LHsidyI6ImFsbW9uZCIsInBhdGgiOls2LDEzLDEyLDE5LDE4LDI0XX0seyJ3Ijoia2VybmVsIiwicGF0aCI6WzIxLDI4LDMzLDQwLDQ3LDQxXX0seyJ3IjoiaGF6ZWxudXQiLCJwYXRoIjpbMjYsMzIsMzgsNDMsNDQsNDUsNDYsMzldfV19"
+      },
+      {
+        "clue": "Under the hood",
+        "cols": 6,
+        "board": [
+          "fenacl",
+          "baxdeu",
+          "rkelbt",
+          "rreucl",
+          "eumhei",
+          "aptomb",
+          "pitwor",
+          "nosipe"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXV0b21vYmlsZSIsInBhdGgiOlszMCwyNSwzMiwzMywzNCw0MCwzNSwyOSwyMywyOF19LCJ3b3JkcyI6W3sidyI6ImZlbmRlciIsInBhdGgiOlswLDEsMiw5LDE0LDE5XX0seyJ3IjoiYXhsZSIsInBhdGgiOlszLDgsMTUsMTBdfSx7InciOiJjbHV0Y2giLCJwYXRoIjpbNCw1LDExLDE3LDIyLDI3XX0seyJ3IjoiYnJha2UiLCJwYXRoIjpbNiwxMiw3LDEzLDIwXX0seyJ3IjoiYnVtcGVyIiwicGF0aCI6WzE2LDIxLDI2LDMxLDI0LDE4XX0seyJ3IjoicGlzdG9uIiwicGF0aCI6WzM2LDM3LDQ0LDM4LDQzLDQyXX0seyJ3Ijoid2lwZXIiLCJwYXRoIjpbMzksNDUsNDYsNDcsNDFdfV19"
+      },
+      {
+        "clue": "Under the sea",
+        "cols": 6,
+        "board": [
+          "ceamar",
+          "ocnifl",
+          "arlwie",
+          "ubhsna",
+          "relaeh",
+          "chisor",
+          "icqnes",
+          "duoral"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoib2NlYW5saWZlIiwicGF0aCI6WzYsMCwxLDIsOCwxNCw5LDEwLDE3XX0sIndvcmRzIjpbeyJ3IjoibWFybGluIiwicGF0aCI6WzMsNCw1LDExLDE2LDIyXX0seyJ3IjoiY3JhYiIsInBhdGgiOls3LDEzLDEyLDE5XX0seyJ3Ijoid2hhbGUiLCJwYXRoIjpbMTUsMjAsMjcsMjYsMjVdfSx7InciOiJ1cmNoaW4iLCJwYXRoIjpbMTgsMjQsMzAsMzEsMzIsMzldfSx7InciOiJzZWFob3JzZSIsInBhdGgiOlsyMSwyOCwyMywyOSwzNCwzNSw0MSw0MF19LHsidyI6InNxdWlkIiwicGF0aCI6WzMzLDM4LDQzLDM2LDQyXX0seyJ3IjoiY29yYWwiLCJwYXRoIjpbMzcsNDQsNDUsNDYsNDddfV19"
+      },
+      {
+        "clue": "Little ones",
+        "cols": 6,
+        "board": [
+          "pnacol",
+          "iiytts",
+          "gbmalp",
+          "aleado",
+          "btgolc",
+          "dngshe",
+          "ucilik",
+          "klingc"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYmFieWFuaW1hbHMiLCJwYXRoIjpbMjQsMTgsMTMsOCwyLDEsNywxNCwyMSwxNiwxMV19LCJ3b3JkcyI6W3sidyI6InBpZ2xldCIsInBhdGgiOlswLDYsMTIsMTksMjAsMjVdfSx7InciOiJjb2x0IiwicGF0aCI6WzMsNCw1LDEwXX0seyJ3IjoidGFkcG9sZSIsInBhdGgiOls5LDE1LDIyLDE3LDIzLDI4LDM1XX0seyJ3IjoiZ29zbGluZyIsInBhdGgiOlsyNiwyNywzMywzOSw0NCw0NSw0Nl19LHsidyI6ImNoaWNrIiwicGF0aCI6WzI5LDM0LDQwLDQ3LDQxXX0seyJ3IjoiZHVja2xpbmciLCJwYXRoIjpbMzAsMzYsMzcsNDIsNDMsMzgsMzEsMzJdfV19"
+      },
+      {
+        "clue": "Sweet dreams",
+        "cols": 6,
+        "board": [
+          "linihs",
+          "bhgtgn",
+          "cltcot",
+          "rasauo",
+          "anpozq",
+          "dkepeu",
+          "lmatai",
+          "esajtl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGlnaHRzb3V0IiwicGF0aCI6WzAsMSw4LDcsMTQsMjAsMjcsMjIsMTddfSwid29yZHMiOlt7InciOiJuaWdodGNhcCIsInBhdGgiOlsyLDMsMTAsNCw5LDE1LDIxLDI2XX0seyJ3Ijoic25vb3plIiwicGF0aCI6WzUsMTEsMTYsMjMsMjgsMzRdfSx7InciOiJibGFua2V0IiwicGF0aCI6WzYsMTMsMTksMjUsMzEsMzIsMzldfSx7InciOiJjcmFkbGUiLCJwYXRoIjpbMTIsMTgsMjQsMzAsMzYsNDJdfSx7InciOiJxdWlsdCIsInBhdGgiOlsyOSwzNSw0MSw0Nyw0Nl19LHsidyI6InBhamFtYXMiLCJwYXRoIjpbMzMsNDAsNDUsNDQsMzcsMzgsNDNdfV19"
+      },
+      {
+        "clue": "Bundle up",
+        "cols": 6,
+        "board": [
+          "wbeeti",
+          "itlrmi",
+          "fnilgc",
+          "lztoco",
+          "zuoooo",
+          "darbga",
+          "rsirng",
+          "leygha"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid2ludGVydGltZSIsInBhdGgiOlswLDYsMTMsNywyLDksNCw1LDEwLDNdfSwid29yZHMiOlt7InciOiJibGl6emFyZCIsInBhdGgiOlsxLDgsMTQsMTksMjQsMzEsMzYsMzBdfSx7InciOiJpZ2xvbyIsInBhdGgiOlsxMSwxNiwxNSwyMSwyNl19LHsidyI6ImZsdXJyeSIsInBhdGgiOlsxMiwxOCwyNSwzMiwzOSw0NF19LHsidyI6ImNvY29hIiwicGF0aCI6WzE3LDIzLDIyLDI5LDM1XX0seyJ3IjoidG9ib2dnYW4iLCJwYXRoIjpbMjAsMjcsMzMsMjgsMzQsNDEsNDcsNDBdfSx7InciOiJzbGVpZ2giLCJwYXRoIjpbMzcsNDIsNDMsMzgsNDUsNDZdfV19"
+      },
+      {
+        "clue": "Best in show",
+        "cols": 6,
+        "board": [
+          "tripoi",
+          "reehun",
+          "wirsts",
+          "phapke",
+          "epinyr",
+          "dtlepo",
+          "goeldo",
+          "breeds"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZG9nYnJlZWRzIiwicGF0aCI6WzMwLDM3LDM2LDQyLDQzLDQ0LDQ1LDQwLDQ3XX0sIndvcmRzIjpbeyJ3IjoidGVycmllciIsInBhdGgiOlswLDcsNiwxLDIsOCwxNF19LHsidyI6InBvaW50ZXIiLCJwYXRoIjpbMyw0LDUsMTEsMTYsMjMsMjldfSx7InciOiJodXNreSIsInBhdGgiOls5LDEwLDE3LDIyLDI4XX0seyJ3Ijoid2hpcHBldCIsInBhdGgiOlsxMiwxOSwxMywxOCwyNSwyNCwzMV19LHsidyI6InNwYW5pZWwiLCJwYXRoIjpbMTUsMjEsMjAsMjcsMjYsMzMsMzJdfSx7InciOiJwb29kbGUiLCJwYXRoIjpbMzQsMzUsNDEsNDYsMzksMzhdfV19"
+      },
+      {
+        "clue": "Turn up the volume",
+        "cols": 6,
+        "board": [
+          "counba",
+          "tonhtl",
+          "secrla",
+          "uoyadf",
+          "ltnklo",
+          "ukhbox",
+          "jeefun",
+          "mpunkk"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoianVrZWJveCIsInBhdGgiOlszNiwzMCwzMSwzOCwzMywzNCwzNV19LCJ3b3JkcyI6W3sidyI6ImNvdW50cnkiLCJwYXRoIjpbMCwxLDIsMywxMCwxNSwyMF19LHsidyI6ImJhbGxhZCIsInBhdGgiOls0LDUsMTEsMTYsMTcsMjJdfSx7InciOiJ0ZWNobm8iLCJwYXRoIjpbNiwxMywxNCw5LDgsN119LHsidyI6InNvdWwiLCJwYXRoIjpbMTIsMTksMTgsMjRdfSx7InciOiJhbnRoZW0iLCJwYXRoIjpbMjEsMjYsMjUsMzIsMzcsNDJdfSx7InciOiJmb2xrIiwicGF0aCI6WzIzLDI5LDI4LDI3XX0seyJ3IjoiZnVuayIsInBhdGgiOlszOSw0MCw0MSw0N119LHsidyI6InB1bmsiLCJwYXRoIjpbNDMsNDQsNDUsNDZdfV19"
+      },
+      {
+        "clue": "Slice of the action",
+        "cols": 6,
+        "board": [
+          "cacovy",
+          "rznhio",
+          "zuerra",
+          "pisnge",
+          "peotag",
+          "pppeal",
+          "enrpir",
+          "iroepc"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGl6emVyaWEiLCJwYXRoIjpbMjQsMTksMTIsNywxNCwxNSwxMCwxN119LCJ3b3JkcyI6W3sidyI6ImNydXN0IiwicGF0aCI6WzAsNiwxMywyMCwyN119LHsidyI6ImFuY2hvdnkiLCJwYXRoIjpbMSw4LDIsOSwzLDQsNV19LHsidyI6Im9yZWdhbm8iLCJwYXRoIjpbMTEsMTYsMjMsMjIsMjgsMjEsMjZdfSx7InciOiJwZXBwZXIiLCJwYXRoIjpbMTgsMjUsMzEsMzAsMzYsNDNdfSx7InciOiJnYXJsaWMiLCJwYXRoIjpbMjksMzQsNDEsMzUsNDAsNDddfSx7InciOiJwZXBwZXJvbmkiLCJwYXRoIjpbMzIsMzMsMzksNDYsNDUsMzgsNDQsMzcsNDJdfV19"
+      },
+      {
+        "clue": "Legendary creatures",
+        "cols": 6,
+        "board": [
+          "memnot",
+          "mrniua",
+          "argocr",
+          "oipeta",
+          "gdenhu",
+          "myagyr",
+          "thscrd",
+          "suiaal"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibXl0aGljYWwiLCJwYXRoIjpbMzAsMzEsMzYsMzcsNDQsMzksNDYsNDddfSwid29yZHMiOlt7InciOiJtZXJtYWlkIiwicGF0aCI6WzAsMSw3LDYsMTIsMTksMjVdfSx7InciOiJtaW5vdGF1ciIsInBhdGgiOlsyLDksMyw0LDUsMTEsMTAsMTddfSx7InciOiJnb3Jnb24iLCJwYXRoIjpbMjQsMTgsMTMsMTQsMTUsOF19LHsidyI6ImNlbnRhdXIiLCJwYXRoIjpbMTYsMjEsMjcsMjIsMjMsMjksMzVdfSx7InciOiJwZWdhc3VzIiwicGF0aCI6WzIwLDI2LDMzLDMyLDM4LDQzLDQyXX0seyJ3IjoiaHlkcmEiLCJwYXRoIjpbMjgsMzQsNDEsNDAsNDVdfV19"
+      },
+      {
+        "clue": "Life is better in flip-flops",
+        "cols": 6,
+        "board": [
+          "sntids",
+          "orsena",
+          "ckluad",
+          "oeernb",
+          "olbrcs",
+          "bdralr",
+          "roweek",
+          "aezeen"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYm9hcmR3YWxrIiwicGF0aCI6WzMwLDM3LDQyLDM2LDMxLDM4LDMzLDM0LDQxXX0sIndvcmRzIjpbeyJ3Ijoic25vcmtlbCIsInBhdGgiOlswLDEsNiw3LDEzLDE5LDE0XX0seyJ3IjoidGlkZSIsInBhdGgiOlsyLDMsNCw5XX0seyJ3Ijoic2FuZGJhciIsInBhdGgiOls1LDExLDEwLDE3LDIzLDE2LDIxXX0seyJ3Ijoic3Vuc2NyZWVuIiwicGF0aCI6WzgsMTUsMjIsMjksMjgsMzUsNDAsNDYsNDddfSx7InciOiJjb29sZXIiLCJwYXRoIjpbMTIsMTgsMjQsMjUsMjAsMjddfSx7InciOiJicmVlemUiLCJwYXRoIjpbMjYsMzIsMzksNDUsNDQsNDNdfV19"
+      },
+      {
+        "clue": "In the fruit bowl",
+        "cols": 6,
+        "board": [
+          "kitada",
+          "wisblm",
+          "iuaoae",
+          "prpnln",
+          "feplap",
+          "maanee",
+          "nlarac",
+          "goimeh"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZnJ1aXRzYWxhZCIsInBhdGgiOlsyNCwxOSwxMyw3LDIsOCwzLDEwLDUsNF19LCJ3b3JkcyI6W3sidyI6Imtpd2kiLCJwYXRoIjpbMCwxLDYsMTJdfSx7InciOiJiYW5hbmEiLCJwYXRoIjpbOSwxNiwyMywyOCwzMywzOF19LHsidyI6Im1lbG9uIiwicGF0aCI6WzExLDE3LDIyLDE1LDIxXX0seyJ3IjoiYXBwbGUiLCJwYXRoIjpbMTQsMjAsMjYsMjcsMzRdfSx7InciOiJwZWFyIiwicGF0aCI6WzE4LDI1LDMyLDM5XX0seyJ3IjoicGVhY2giLCJwYXRoIjpbMjksMzUsNDAsNDEsNDddfSx7InciOiJtYW5nbyIsInBhdGgiOlszMCwzMSwzNiw0Miw0M119LHsidyI6ImxpbWUiLCJwYXRoIjpbMzcsNDQsNDUsNDZdfV19"
+      },
+      {
+        "clue": "Kitchen drawer",
+        "cols": 6,
+        "board": [
+          "sesilm",
+          "ivntas",
+          "eenohs",
+          "utlgde",
+          "kwsalr",
+          "nihsfe",
+          "sicpor",
+          "kefook"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidXRlbnNpbHMiLCJwYXRoIjpbMTgsMTksMTMsOCwyLDMsNCwxMV19LCJ3b3JkcyI6W3sidyI6InNpZXZlIiwicGF0aCI6WzAsNiwxLDcsMTJdfSx7InciOiJtYXNoZXIiLCJwYXRoIjpbNSwxMCwxNywxNiwyMywyOV19LHsidyI6InRvbmdzIiwicGF0aCI6WzksMTUsMTQsMjEsMjZdfSx7InciOiJsYWRsZSIsInBhdGgiOlsyMCwyNywyMiwyOCwzNV19LHsidyI6ImtuaWZlIiwicGF0aCI6WzI0LDMwLDM3LDQ0LDQzXX0seyJ3Ijoid2hpc2siLCJwYXRoIjpbMjUsMzIsMzEsMzYsNDJdfSx7InciOiJzY29vcCIsInBhdGgiOlszMywzOCw0NSw0NiwzOV19LHsidyI6ImZvcmsiLCJwYXRoIjpbMzQsNDAsNDEsNDddfV19"
+      },
+      {
+        "clue": "Al dente",
+        "cols": 6,
+        "board": [
+          "npaght",
+          "soleet",
+          "rdomiz",
+          "rotaii",
+          "iainct",
+          "gtrali",
+          "ioogia",
+          "nannas"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic3BhZ2hldHRpIiwicGF0aCI6WzYsMSwyLDMsNCwxMCw1LDExLDE2XX0sIndvcmRzIjpbeyJ3Ijoibm9vZGxlIiwicGF0aCI6WzAsNywxNCwxMyw4LDldfSx7InciOiJyb3RpbmkiLCJwYXRoIjpbMTIsMTksMjAsMjYsMjcsMjJdfSx7InciOiJtYWNhcm9uaSIsInBhdGgiOlsxNSwyMSwyOCwzMywzMiwzNyw0MiwzNl19LHsidyI6InppdGkiLCJwYXRoIjpbMTcsMjMsMjksMzVdfSx7InciOiJyaWdhdG9uaSIsInBhdGgiOlsxOCwyNCwzMCwyNSwzMSwzOCw0NSw0MF19LHsidyI6Imxhc2FnbmEiLCJwYXRoIjpbMzQsNDEsNDcsNDYsMzksNDQsNDNdfV19"
+      },
+      {
+        "clue": "Save room for it",
+        "cols": 6,
+        "board": [
+          "futebr",
+          "daitco",
+          "gernwl",
+          "eserta",
+          "sesris",
+          "dudcos",
+          "tanooi",
+          "eebrke"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZGVzc2VydHMiLCJwYXRoIjpbMzAsMjUsMjQsMTksMjAsMjEsMjIsMjldfSwid29yZHMiOlt7InciOiJmdWRnZSIsInBhdGgiOlswLDEsNiwxMiwxOF19LHsidyI6InRhcnQiLCJwYXRoIjpbMiw3LDE0LDldfSx7InciOiJlY2xhaXIiLCJwYXRoIjpbMywxMCwxNywyMywyOCwyN119LHsidyI6ImJyb3duaWUiLCJwYXRoIjpbNCw1LDExLDE2LDE1LDgsMTNdfSx7InciOiJzdW5kYWUiLCJwYXRoIjpbMjYsMzEsMzgsMzIsMzcsNDJdfSx7InciOiJjb29raWUiLCJwYXRoIjpbMzMsMzQsMzksNDYsNDEsNDddfSx7InciOiJzb3JiZXQiLCJwYXRoIjpbMzUsNDAsNDUsNDQsNDMsMzZdfV19"
+      },
+      {
+        "clue": "Creepy crawlies",
+        "cols": 6,
+        "board": [
+          "flcmoc",
+          "erctei",
+          "aihkct",
+          "lostas",
+          "cuectd",
+          "gsegwa",
+          "nntaia",
+          "iarwsp"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaW5zZWN0cyIsInBhdGgiOls0MiwzNiwzMSwyNiwyNywyOCwyM119LCJ3b3JkcyI6W3sidyI6ImZsZWEiLCJwYXRoIjpbMCwxLDYsMTJdfSx7InciOiJjcmlja2V0IiwicGF0aCI6WzIsNywxMyw4LDE1LDEwLDE3XX0seyJ3IjoibW90aCIsInBhdGgiOlszLDQsOSwxNF19LHsidyI6ImNpY2FkYSIsInBhdGgiOls1LDExLDE2LDIyLDI5LDM1XX0seyJ3IjoibG9jdXN0IiwicGF0aCI6WzE4LDE5LDI0LDI1LDIwLDIxXX0seyJ3IjoiZ25hdCIsInBhdGgiOlszMCwzNyw0MywzOF19LHsidyI6ImVhcndpZyIsInBhdGgiOlszMiwzOSw0NCw0NSw0MCwzM119LHsidyI6Indhc3AiLCJwYXRoIjpbMzQsNDEsNDYsNDddfV19"
+      }
+    ],
+    "hard": [
+      {
+        "clue": "Paint swatches",
+        "cols": 7,
+        "board": [
+          "vioette",
+          "ccwleea",
+          "orrhnll",
+          "olciors",
+          "bormsut",
+          "seaagoa",
+          "icrllzi",
+          "gtgldnu",
+          "eoeider"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY29sb3J3aGVlbCIsInBhdGgiOls3LDE0LDIyLDIxLDE1LDksMTcsMTEsMTIsMjBdfSwid29yZHMiOlt7InciOiJ2aW9sZXQiLCJwYXRoIjpbMCwxLDIsMTAsMyw0XX0seyJ3IjoidGVhbCIsInBhdGgiOls1LDYsMTMsMTldfSx7InciOiJjcmltc29uIiwicGF0aCI6WzgsMTYsMjQsMzEsMzIsMjUsMThdfSx7InciOiJjb3JhbCIsInBhdGgiOlsyMywyOSwzMCwzOCw0NV19LHsidyI6InJ1c3QiLCJwYXRoIjpbMjYsMzMsMjcsMzRdfSx7InciOiJiZWlnZSIsInBhdGgiOlsyOCwzNiw0Miw0OSw1Nl19LHsidyI6InNjYXJsZXQiLCJwYXRoIjpbMzUsNDMsMzcsNDQsNTIsNTgsNTBdfSx7InciOiJnb2xkIiwicGF0aCI6WzM5LDQwLDQ2LDUzXX0seyJ3IjoiYXp1cmUiLCJwYXRoIjpbNDEsNDcsNTUsNjIsNjFdfSx7InciOiJpbmRpZ28iLCJwYXRoIjpbNDgsNTQsNjAsNTksNTEsNTddfV19"
+      },
+      {
+        "clue": "Strike up the band",
+        "cols": 7,
+        "board": [
+          "dumetua",
+          "rumsnbs",
+          "gurclto",
+          "iateolb",
+          "tsrorot",
+          "inbgvre",
+          "javaoiu",
+          "noilntm",
+          "aloinep"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaW5zdHJ1bWVudHMiLCJwYXRoIjpbMzUsMzYsMjksMjMsMTYsOCw5LDMsMTEsMTksMTNdfSwid29yZHMiOlt7InciOiJkcnVtcyIsInBhdGgiOlswLDcsMSwyLDEwXX0seyJ3IjoidHViYSIsInBhdGgiOls0LDUsMTIsNl19LHsidyI6Imd1aXRhciIsInBhdGgiOlsxNCwxNSwyMSwyOCwyMiwzMF19LHsidyI6ImNlbGxvIiwicGF0aCI6WzE3LDI0LDE4LDI2LDI1XX0seyJ3Ijoib2JvZSIsInBhdGgiOlsyMCwyNywzMyw0MV19LHsidyI6Im9yZ2FuIiwicGF0aCI6WzMxLDMyLDM4LDQ1LDUzXX0seyJ3IjoidHJ1bXBldCIsInBhdGgiOlszNCw0MCw0OCw1NSw2Miw2MSw1NF19LHsidyI6ImJhbmpvIiwicGF0aCI6WzM3LDQzLDQ5LDQyLDUwXX0seyJ3IjoidmlvbGluIiwicGF0aCI6WzM5LDQ3LDQ2LDUyLDU5LDYwXX0seyJ3IjoidmlvbGEiLCJwYXRoIjpbNDQsNTEsNTgsNTcsNTZdfV19"
+      },
+      {
+        "clue": "On the rise",
+        "cols": 7,
+        "board": [
+          "cttacum",
+          "aisonrp",
+          "sbacece",
+          "ourohtr",
+          "addugon",
+          "ebasueo",
+          "rpfcktt",
+          "brioaac",
+          "atollci"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnJlYWRiYXNrZXQiLCJwYXRoIjpbNDksNDIsMzUsMjgsMjksMzYsMzcsMzgsNDYsNDAsNDhdfSwid29yZHMiOlt7InciOiJjaWFiYXR0YSIsInBhdGgiOlswLDgsMTYsMTUsNywxLDIsM119LHsidyI6ImNydW1wZXQiLCJwYXRoIjpbNCwxMiw1LDYsMTMsMjAsMjZdfSx7InciOiJzY29uZSIsInBhdGgiOls5LDE3LDEwLDExLDE4XX0seyJ3Ijoic291cmRvdWdoIiwicGF0aCI6WzE0LDIxLDIyLDIzLDMwLDI0LDMxLDMyLDI1XX0seyJ3IjoiY3JvdXRvbiIsInBhdGgiOlsxOSwyNywzMywzOSw0Nyw0MSwzNF19LHsidyI6InBpdGEiLCJwYXRoIjpbNDMsNTEsNTcsNTZdfSx7InciOiJmb2NhY2NpYSIsInBhdGgiOls0NCw1Miw0NSw1Myw2MSw1NSw2Miw1NF19LHsidyI6InJvbGwiLCJwYXRoIjpbNTAsNTgsNTksNjBdfV19"
+      },
+      {
+        "clue": "Pocket change",
+        "cols": 7,
+        "board": [
+          "doreeeo",
+          "clupurs",
+          "lurllch",
+          "anirniy",
+          "rngefqu",
+          "bilraac",
+          "ilcfwnr",
+          "lekaoet",
+          "tellrld"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY3VycmVuY3kiLCJwYXRoIjpbNywxNSwxNiwyNCwzMSwyNSwxOSwyN119LCJ3b3JkcyI6W3sidyI6ImRvbGxhciIsInBhdGgiOlswLDEsOCwxNCwyMSwyOF19LHsidyI6InJ1cGVlIiwicGF0aCI6WzIsOSwxMCw0LDVdfSx7InciOiJldXJvIiwicGF0aCI6WzMsMTEsMTIsNl19LHsidyI6InNoaWxsaW5nIiwicGF0aCI6WzEzLDIwLDI2LDE4LDE3LDIzLDIyLDMwXX0seyJ3Ijoibmlja2VsIiwicGF0aCI6WzI5LDM2LDQ0LDUxLDU3LDQ5XX0seyJ3IjoiZnJhbmMiLCJwYXRoIjpbMzIsMzgsMzksNDcsNDFdfSx7InciOiJxdWFydGVyIiwicGF0aCI6WzMzLDM0LDQwLDQ4LDU1LDU0LDYwXX0seyJ3IjoiYmlsbGZvbGQiLCJwYXRoIjpbMzUsNDIsNDMsMzcsNDUsNTMsNjEsNjJdfSx7InciOiJ3YWxsZXQiLCJwYXRoIjpbNDYsNTIsNTksNTgsNTAsNTZdfV19"
+      },
+      {
+        "clue": "Say cheese",
+        "cols": 7,
+        "board": [
+          "asftage",
+          "wserrry",
+          "iiiseue",
+          "agsctad",
+          "gosotma",
+          "oebeard",
+          "eudohaa",
+          "chdaarv",
+          "chedrit"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2hlZXNlYm9hcmQiLCJwYXRoIjpbNTYsNTAsNDIsMzYsMzAsMzgsMzcsNDUsMzksNDAsNDFdfSwid29yZHMiOlt7InciOiJhc2lhZ28iLCJwYXRoIjpbMCw4LDE0LDIxLDIyLDI5XX0seyJ3Ijoic3dpc3MiLCJwYXRoIjpbMSw3LDE1LDIzLDE3XX0seyJ3IjoiZmV0YSIsInBhdGgiOlsyLDksMyw0XX0seyJ3IjoiZ3J1eWVyZSIsInBhdGgiOls1LDExLDE5LDEzLDYsMTIsMThdfSx7InciOiJyaWNvdHRhIiwicGF0aCI6WzEwLDE2LDI0LDMxLDMyLDI1LDI2XX0seyJ3IjoiZWRhbSIsInBhdGgiOlsyMCwyNywzNCwzM119LHsidyI6ImdvdWRhIiwicGF0aCI6WzI4LDM1LDQzLDQ0LDUyXX0seyJ3IjoiaGF2YXJ0aSIsInBhdGgiOls0Niw0Nyw1NSw0OCw1NCw2Miw2MV19LHsidyI6ImNoZWRkYXIiLCJwYXRoIjpbNDksNTcsNTgsNTEsNTksNTMsNjBdfV19"
+      },
+      {
+        "clue": "In the tool shed",
+        "cols": 7,
+        "board": [
+          "csahdri",
+          "lapnall",
+          "wmdmmal",
+          "reesnev",
+          "rercvle",
+          "ncheril",
+          "hrwwarc",
+          "apdrehe",
+          "lielssi"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaGFyZHdhcmUiLCJwYXRoIjpbNDIsNDksNDMsNTEsNDUsNDYsNDcsNTVdfSwid29yZHMiOlt7InciOiJjbGFtcCIsInBhdGgiOlswLDcsOCwxNSw5XX0seyJ3Ijoic2FuZGVyIiwicGF0aCI6WzEsMiwxMCwxNiwyMiwyOF19LHsidyI6ImhhbW1lciIsInBhdGgiOlszLDExLDE4LDE3LDIzLDMwXX0seyJ3IjoiZHJpbGwiLCJwYXRoIjpbNCw1LDYsMTIsMTNdfSx7InciOiJ3cmVuY2giLCJwYXRoIjpbMTQsMjEsMjksMzUsMzYsMzddfSx7InciOiJhbnZpbCIsInBhdGgiOlsxOSwyNSwzMiw0MCw0MV19LHsidyI6ImxldmVsIiwicGF0aCI6WzIwLDI2LDI3LDM0LDMzXX0seyJ3Ijoic2NyZXciLCJwYXRoIjpbMjQsMzEsMzksMzgsNDRdfSx7InciOiJjaGlzZWwiLCJwYXRoIjpbNDgsNTQsNjIsNjEsNTMsNTldfSx7InciOiJwbGllcnMiLCJwYXRoIjpbNTAsNTYsNTcsNTgsNTIsNjBdfV19"
+      },
+      {
+        "clue": "Slice of the action",
+        "cols": 7,
+        "board": [
+          "tozpgrl",
+          "ozmeeai",
+          "iliarpc",
+          "pvtepia",
+          "ebromss",
+          "slauauh",
+          "aassclr",
+          "megaiho",
+          "ieseeom"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGl6emVyaWEiLCJwYXRoIjpbMjEsMTQsOCwyLDEwLDE4LDI2LDI3XX0sIndvcmRzIjpbeyJ3IjoidG9tYXRvIiwicGF0aCI6WzAsMSw5LDE3LDIzLDMxXX0seyJ3IjoicGVwcGVyIiwicGF0aCI6WzMsMTEsMTksMjUsMjQsMzBdfSx7InciOiJnYXJsaWMiLCJwYXRoIjpbNCwxMiw1LDYsMTMsMjBdfSx7InciOiJvbGl2ZSIsInBhdGgiOls3LDE1LDE2LDIyLDI4XX0seyJ3IjoiYmFzaWwiLCJwYXRoIjpbMjksMzcsNDUsNTMsNDddfSx7InciOiJtdXNocm9vbSIsInBhdGgiOlszMiw0MCwzNCw0MSw0OCw1NSw2MSw2Ml19LHsidyI6InNhdXNhZ2UiLCJwYXRoIjpbMzMsMzksMzgsNDQsNTIsNTEsNTBdfSx7InciOiJzYWxhbWkiLCJwYXRoIjpbMzUsNDMsMzYsNDIsNDksNTZdfSx7InciOiJjaGVlc2UiLCJwYXRoIjpbNDYsNTQsNjAsNTksNTgsNTddfV19"
+      },
+      {
+        "clue": "Under the sea",
+        "cols": 7,
+        "board": [
+          "suimdso",
+          "qcadeoc",
+          "rirsalt",
+          "anlhupo",
+          "lbcoeph",
+          "oborsni",
+          "sarawha",
+          "etnrlfl",
+          "oceliee"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoib2NlYW5saWZlIiwicGF0aCI6WzU2LDU3LDQ5LDQzLDUxLDU5LDYwLDU0LDYyXX0sIndvcmRzIjpbeyJ3Ijoic3F1aWQiLCJwYXRoIjpbMCw3LDEsMiwxMF19LHsidyI6Im1hcmxpbiIsInBhdGgiOlszLDksMTYsMjMsMTUsMjJdfSx7InciOiJkb2xwaGluIiwicGF0aCI6WzQsMTIsMTksMjYsMzQsNDEsNDBdfSx7InciOiJzZWFob3JzZSIsInBhdGgiOls1LDExLDE4LDI0LDMxLDM4LDM5LDMyXX0seyJ3Ijoib2N0b3B1cyIsInBhdGgiOls2LDEzLDIwLDI3LDMzLDI1LDE3XX0seyJ3IjoiY3JhYiIsInBhdGgiOls4LDE0LDIxLDI5XX0seyJ3IjoibG9ic3RlciIsInBhdGgiOlsyOCwzNSwzNiw0Miw1MCw1OCw1Ml19LHsidyI6ImNvcmFsIiwicGF0aCI6WzMwLDM3LDQ0LDQ1LDUzXX0seyJ3Ijoid2hhbGUiLCJwYXRoIjpbNDYsNDcsNDgsNTUsNjFdfV19"
+      },
+      {
+        "clue": "Happy campers",
+        "cols": 7,
+        "board": [
+          "lteerct",
+          "antnonr",
+          "cmtpmia",
+          "amprasl",
+          "acgosnd",
+          "tthkung",
+          "hefiini",
+          "semrdlo",
+          "sorewod"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2FtcGdyb3VuZCIsInBhdGgiOlsxNCwyMSwxNSwyMywzMCwyNCwzMSwzOSwzMywzNF19LCJ3b3JkcyI6W3sidyI6ImxhbnRlcm4iLCJwYXRoIjpbMCw3LDgsOSwzLDQsMTJdfSx7InciOiJ0ZW50IiwicGF0aCI6WzEsMiwxMCwxNl19LHsidyI6ImNvbXBhc3MiLCJwYXRoIjpbNSwxMSwxOCwxNywyNSwyNiwzMl19LHsidyI6InRyYWlsIiwicGF0aCI6WzYsMTMsMjAsMTksMjddfSx7InciOiJtYXRjaGVzIiwicGF0aCI6WzIyLDI4LDM2LDI5LDM3LDQzLDQ5XX0seyJ3IjoidGhlcm1vcyIsInBhdGgiOlszNSw0Miw1MCw1OCw1MSw1Nyw1Nl19LHsidyI6ImtpbmRsaW5nIiwicGF0aCI6WzM4LDQ2LDQ3LDUzLDU0LDQ4LDQwLDQxXX0seyJ3IjoiZmlyZXdvb2QiLCJwYXRoIjpbNDQsNDUsNTIsNTksNjAsNjEsNTUsNjJdfV19"
+      },
+      {
+        "clue": "Al dente",
+        "cols": 7,
+        "board": [
+          "lsrnood",
+          "alaoorl",
+          "gnigtze",
+          "uinnino",
+          "peraeig",
+          "ieanton",
+          "lvnecti",
+          "oihzici",
+          "spagtih"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic3BhZ2hldHRpIiwicGF0aCI6WzU2LDU3LDU4LDU5LDUxLDQ1LDM5LDQ3LDQ4XX0sIndvcmRzIjpbeyJ3IjoibGFzYWduYSIsInBhdGgiOlswLDcsMSw5LDE3LDI0LDMxXX0seyJ3Ijoicm90aW5pIiwicGF0aCI6WzIsMTAsMTgsMjUsMjYsMzNdfSx7InciOiJub29kbGUiLCJwYXRoIjpbMyw0LDUsNiwxMywyMF19LHsidyI6Imxpbmd1aW5lIiwicGF0aCI6WzgsMTYsMTUsMTQsMjEsMjIsMjMsMjldfSx7InciOiJvcnpvIiwicGF0aCI6WzExLDEyLDE5LDI3XX0seyJ3IjoicGVubmUiLCJwYXRoIjpbMjgsMzYsNDQsMzgsMzJdfSx7InciOiJyYXZpb2xpIiwicGF0aCI6WzMwLDM3LDQzLDUwLDQ5LDQyLDM1XX0seyJ3IjoiZ25vY2NoaSIsInBhdGgiOlszNCw0MSw0MCw0Niw1NCw2Miw1NV19LHsidyI6InppdGkiLCJwYXRoIjpbNTIsNTMsNjAsNjFdfV19"
+      },
+      {
+        "clue": "Little ones",
+        "cols": 7,
+        "board": [
+          "kitclgo",
+          "batjafs",
+          "nebcoli",
+          "foayyen",
+          "anigagy",
+          "flnmdls",
+          "latepuc",
+          "abwpuik",
+          "mypngnl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYmFieWFuaW1hbHMiLCJwYXRoIjpbNyw4LDE2LDI0LDIzLDI5LDMwLDM4LDMyLDQwLDQxXX0sIndvcmRzIjpbeyJ3Ijoia2l0dGVuIiwicGF0aCI6WzAsMSwyLDksMTUsMTRdfSx7InciOiJjYWxmIiwicGF0aCI6WzMsMTEsNCwxMl19LHsidyI6Imdvc2xpbmciLCJwYXRoIjpbNSw2LDEzLDE5LDIwLDI3LDMzXX0seyJ3Ijoiam9leSIsInBhdGgiOlsxMCwxOCwyNiwzNF19LHsidyI6ImN5Z25ldCIsInBhdGgiOlsxNywyNSwzMSwzNyw0NSw0NF19LHsidyI6ImZvYWwiLCJwYXRoIjpbMjEsMjIsMjgsMzZdfSx7InciOiJmYXduIiwicGF0aCI6WzM1LDQzLDUxLDU5XX0seyJ3IjoiZHVja2xpbmciLCJwYXRoIjpbMzksNDcsNDgsNTUsNjIsNTQsNjEsNjBdfSx7InciOiJsYW1iIiwicGF0aCI6WzQyLDQ5LDU2LDUwXX0seyJ3IjoicHVwcHkiLCJwYXRoIjpbNDYsNTMsNTIsNTgsNTddfV19"
+      },
+      {
+        "clue": "Days of yore",
+        "cols": 7,
+        "board": [
+          "caswoad",
+          "stdivrl",
+          "meledmo",
+          "cenhraa",
+          "roweswt",
+          "ddrhjib",
+          "uliaedr",
+          "neelseg",
+          "gnodter"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibWVkaWV2YWwiLCJwYXRoIjpbMTQsMTUsOSwxMCwxNywxMSw1LDEzXX0sIndvcmRzIjpbeyJ3IjoiY2FzdGxlIiwicGF0aCI6WzAsMSw3LDgsMTYsMjJdfSx7InciOiJzd29yZCIsInBhdGgiOlsyLDMsNCwxMiw2XX0seyJ3IjoiZHJhd2JyaWRnZSIsInBhdGgiOlsxOCwyNSwyNiwzMyw0MSw0OCw0MCw0Nyw1NSw2MV19LHsidyI6Im1vYXQiLCJwYXRoIjpbMTksMjAsMjcsMzRdfSx7InciOiJjcm93biIsInBhdGgiOlsyMSwyOCwyOSwzMCwyM119LHsidyI6ImhlcmFsZCIsInBhdGgiOlsyNCwzMSwzNyw0NSw1Miw1OV19LHsidyI6InNoaWVsZCIsInBhdGgiOlszMiwzOCw0NCw1MSw0MywzNV19LHsidyI6ImR1bmdlb24iLCJwYXRoIjpbMzYsNDIsNDksNTYsNTAsNTgsNTddfSx7InciOiJqZXN0ZXIiLCJwYXRoIjpbMzksNDYsNTMsNjAsNTQsNjJdfV19"
+      },
+      {
+        "clue": "Weather report",
+        "cols": 7,
+        "board": [
+          "thurasn",
+          "orncait",
+          "fdessho",
+          "ergletw",
+          "lamiere",
+          "eclstcl",
+          "bcyoneo",
+          "erdriud",
+          "ezezzle"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZm9yZWNhc3QiLCJwYXRoIjpbMTQsNyw4LDE2LDEwLDExLDUsMTNdfSwid29yZHMiOlt7InciOiJ0aHVuZGVyIiwicGF0aCI6WzAsMSwyLDksMTUsMjEsMjJdfSx7InciOiJyYWluIiwicGF0aCI6WzMsNCwxMiw2XX0seyJ3Ijoic2xlZXQiLCJwYXRoIjpbMTcsMjQsMjUsMzIsMjZdfSx7InciOiJzaG93ZXIiLCJwYXRoIjpbMTgsMTksMjAsMjcsMzQsMzNdfSx7InciOiJnYWxlIiwicGF0aCI6WzIzLDI5LDI4LDM1XX0seyJ3IjoibWlzdCIsInBhdGgiOlszMCwzMSwzOCwzOV19LHsidyI6ImN5Y2xvbmUiLCJwYXRoIjpbMzYsNDQsNDMsMzcsNDUsNDYsNDddfSx7InciOiJjbG91ZCIsInBhdGgiOls0MCw0MSw0OCw1NCw1NV19LHsidyI6ImJyZWV6ZSIsInBhdGgiOls0Miw1MCw0OSw1Niw1Nyw1OF19LHsidyI6ImRyaXp6bGUiLCJwYXRoIjpbNTEsNTIsNTMsNTksNjAsNjEsNjJdfV19"
+      },
+      {
+        "clue": "Nine to five",
+        "cols": 7,
+        "board": [
+          "lprreci",
+          "reigubc",
+          "enddfol",
+          "toedlme",
+          "wreskme",
+          "skirock",
+          "tapnaee",
+          "lpbldyb",
+          "eroxrao"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid29ya3BsYWNlIiwicGF0aCI6WzI4LDIyLDI5LDM2LDQ0LDUyLDQ2LDQwLDQ4XX0sIndvcmRzIjpbeyJ3IjoibGVkZ2VyIiwicGF0aCI6WzAsOCwxNiwxMCw0LDNdfSx7InciOiJwcmludGVyIiwicGF0aCI6WzEsMiw5LDE1LDIxLDE0LDddfSx7InciOiJjdWJpY2xlIiwicGF0aCI6WzUsMTEsMTIsNiwxMywyMCwyN119LHsidyI6ImRlc2siLCJwYXRoIjpbMTcsMjMsMzEsMzJdfSx7InciOiJmb2xkZXIiLCJwYXRoIjpbMTgsMTksMjUsMjQsMzAsMzhdfSx7InciOiJtZW1vIiwicGF0aCI6WzI2LDM0LDMzLDM5XX0seyJ3Ijoic3RhcGxlciIsInBhdGgiOlszNSw0Miw0Myw1MCw0OSw1Niw1N119LHsidyI6ImluYm94IiwicGF0aCI6WzM3LDQ1LDUxLDU4LDU5XX0seyJ3Ijoia2V5Ym9hcmQiLCJwYXRoIjpbNDEsNDcsNTQsNTUsNjIsNjEsNjAsNTNdfV19"
+      },
+      {
+        "clue": "In the fruit bowl",
+        "cols": 7,
+        "board": [
+          "rchepme",
+          "furgael",
+          "orirppo",
+          "reytaan",
+          "angslay",
+          "bmnapad",
+          "aagpaea",
+          "anoecpe",
+          "naarhpl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZnJ1aXRzYWxhZCIsInBhdGgiOls3LDAsOCwxNiwyNCwzMSwzOCwzMiw0MCw0MV19LCJ3b3JkcyI6W3sidyI6ImNoZXJyeSIsInBhdGgiOlsxLDIsMyw5LDE1LDIzXX0seyJ3IjoicGFwYXlhIiwicGF0aCI6WzQsMTEsMTksMjYsMzQsMzNdfSx7InciOiJtZWxvbiIsInBhdGgiOls1LDYsMTMsMjAsMjddfSx7InciOiJncmFwZSIsInBhdGgiOlsxMCwxNywyNSwxOCwxMl19LHsidyI6Im9yYW5nZSIsInBhdGgiOlsxNCwyMSwyOCwyOSwzMCwyMl19LHsidyI6ImJhbmFuYSIsInBhdGgiOlszNSw0Miw1MCw0OSw1Niw1N119LHsidyI6Im1hbmdvIiwicGF0aCI6WzM2LDQzLDM3LDQ0LDUxXX0seyJ3IjoicGVhY2giLCJwYXRoIjpbMzksNDcsNDYsNTMsNjBdfSx7InciOiJwZWFyIiwicGF0aCI6WzQ1LDUyLDU4LDU5XX0seyJ3IjoiYXBwbGUiLCJwYXRoIjpbNDgsNTQsNjEsNjIsNTVdfV19"
+      },
+      {
+        "clue": "Sweet dreams",
+        "cols": 7,
+        "board": [
+          "ssmatre",
+          "eitatss",
+          "ynslreb",
+          "waquump",
+          "lhtlija",
+          "gitsamt",
+          "dozloua",
+          "cdeeusb",
+          "arlllay"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGlnaHRzb3V0IiwicGF0aCI6WzI4LDM2LDM1LDI5LDMwLDM4LDQ2LDQ3LDQxXX0sIndvcmRzIjpbeyJ3Ijoic2llc3RhIiwicGF0aCI6WzAsOCw3LDEsOSwzXX0seyJ3IjoibWF0dHJlc3MiLCJwYXRoIjpbMiwxMCwxMSw0LDUsNiwxMiwxM119LHsidyI6Inlhd24iLCJwYXRoIjpbMTQsMjIsMjEsMTVdfSx7InciOiJzbHVtYmVyIiwicGF0aCI6WzE2LDE3LDI1LDI2LDIwLDE5LDE4XX0seyJ3IjoicXVpbHQiLCJwYXRoIjpbMjMsMjQsMzIsMzEsMzddfSx7InciOiJwYWphbWFzIiwicGF0aCI6WzI3LDM0LDMzLDM5LDQwLDQ4LDU0XX0seyJ3IjoiZG96ZSIsInBhdGgiOls0Miw0Myw0NCw1MV19LHsidyI6Imx1bGxhYnkiLCJwYXRoIjpbNDUsNTMsNTksNjAsNjEsNTUsNjJdfSx7InciOiJjcmFkbGUiLCJwYXRoIjpbNDksNTcsNTYsNTAsNTgsNTJdfV19"
+      },
+      {
+        "clue": "Under the hood",
+        "cols": 7,
+        "board": [
+          "eninega",
+          "pgtigst",
+          "isonike",
+          "aunbile",
+          "mtmortd",
+          "ufohiai",
+          "flbuota",
+          "pcebneo",
+          "arumprr"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXV0b21vYmlsZSIsInBhdGgiOlsyMSwyMiwyOSwzNywzMCwzMSwyNCwxOCwyNiwyN119LCJ3b3JkcyI6W3sidyI6ImVuZ2luZSIsInBhdGgiOlswLDEsOCwyLDMsNF19LHsidyI6Imdhc2tldCIsInBhdGgiOls1LDYsMTIsMTksMjAsMTNdfSx7InciOiJwaXN0b24iLCJwYXRoIjpbNywxNCwxNSw5LDE2LDIzXX0seyJ3IjoiaWduaXRpb24iLCJwYXRoIjpbMTAsMTEsMTcsMjUsMzMsMzksNDYsNTNdfSx7InciOiJtdWZmbGVyIiwicGF0aCI6WzI4LDM1LDQyLDM2LDQzLDUxLDU3XX0seyJ3IjoicmFkaWF0b3IiLCJwYXRoIjpbMzIsNDAsMzQsNDEsNDgsNDcsNTUsNjFdfSx7InciOiJodWJjYXAiLCJwYXRoIjpbMzgsNDUsNDQsNTAsNTYsNDldfSx7InciOiJidW1wZXIiLCJwYXRoIjpbNTIsNTgsNTksNjAsNTQsNjJdfV19"
+      },
+      {
+        "clue": "Lay of the land",
+        "cols": 7,
+        "board": [
+          "decclip",
+          "lanyfra",
+          "tsuonfi",
+          "mafmirl",
+          "peoemil",
+          "lasohir",
+          "atntvat",
+          "laedipe",
+          "uascane"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGFuZHNjYXBlIiwicGF0aCI6WzQ5LDUwLDQ0LDUyLDU4LDU5LDYwLDU0LDYyXX0sIndvcmRzIjpbeyJ3IjoiZGVsdGEiLCJwYXRoIjpbMCwxLDcsMTQsMjJdfSx7InciOiJjYW55b24iLCJwYXRoIjpbMiw4LDksMTAsMTcsMThdfSx7InciOiJjbGlmZiIsInBhdGgiOlszLDQsNSwxMSwxOV19LHsidyI6InByYWlyaWUiLCJwYXRoIjpbNiwxMiwxMywyMCwyNiwyNSwzMV19LHsidyI6InN1bW1pdCIsInBhdGgiOlsxNSwxNiwyNCwzMiw0MCw0OF19LHsidyI6Im1lc2EiLCJwYXRoIjpbMjEsMjksMzcsMzZdfSx7InciOiJmb290aGlsbCIsInBhdGgiOlsyMywzMCwzOCw0NSwzOSwzMywyNywzNF19LHsidyI6InBsYXRlYXUiLCJwYXRoIjpbMjgsMzUsNDIsNDMsNTEsNTcsNTZdfSx7InciOiJyYXZpbmUiLCJwYXRoIjpbNDEsNDcsNDYsNTMsNjEsNTVdfV19"
+      },
+      {
+        "clue": "Turn up the volume",
+        "cols": 7,
+        "board": [
+          "jukrbfo",
+          "bsueool",
+          "lolctkx",
+          "euhkepa",
+          "sgncmun",
+          "oobehtn",
+          "esarekg",
+          "plmldga",
+          "latelae"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoianVrZWJveCIsInBhdGgiOlswLDEsMiwxMCw0LDEyLDIwXX0sIndvcmRzIjpbeyJ3Ijoicm9jayIsInBhdGgiOlszLDExLDE3LDI0XX0seyJ3IjoiZm9sayIsInBhdGgiOls1LDYsMTMsMTldfSx7InciOiJibHVlcyIsInBhdGgiOls3LDE0LDIyLDIxLDI4XX0seyJ3Ijoic291bCIsInBhdGgiOls4LDE1LDksMTZdfSx7InciOiJ0ZWNobm8iLCJwYXRoIjpbMTgsMjUsMzEsMjMsMzAsMzZdfSx7InciOiJwdW5rIiwicGF0aCI6WzI2LDMzLDQxLDQ3XX0seyJ3IjoiYW50aGVtIiwicGF0aCI6WzI3LDM0LDQwLDM5LDM4LDMyXX0seyJ3IjoiZ29zcGVsIiwicGF0aCI6WzI5LDM1LDQzLDQ5LDQyLDUwXX0seyJ3IjoiYmFsbGFkIiwicGF0aCI6WzM3LDQ0LDUyLDYwLDYxLDUzXX0seyJ3IjoicmVnZ2FlIiwicGF0aCI6WzQ1LDQ2LDU0LDQ4LDU1LDYyXX0seyJ3IjoibWV0YWwiLCJwYXRoIjpbNTEsNTksNTgsNTcsNTZdfV19"
+      },
+      {
+        "clue": "Airing dirty laundry",
+        "cols": 7,
+        "board": [
+          "liwashh",
+          "dgntmae",
+          "eereper",
+          "tntromr",
+          "wndelat",
+          "uriskir",
+          "labnton",
+          "kahanai",
+          "setnger"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGF1bmRyb21hdCIsInBhdGgiOls0Miw0MywzNSwyOSwzMCwyNCwyNSwyNiwzMywzNF19LCJ3b3JkcyI6W3sidyI6ImxpbnQiLCJwYXRoIjpbMCwxLDksMTBdfSx7InciOiJ3YXNoZXIiLCJwYXRoIjpbMiwzLDQsNSwxMywyMF19LHsidyI6ImhhbXBlciIsInBhdGgiOls2LDEyLDExLDE4LDE5LDI3XX0seyJ3IjoiZGV0ZXJnZW50IiwicGF0aCI6WzcsMTUsMjMsMTcsMTYsOCwxNCwyMiwyMV19LHsidyI6IndyaW5rbGUiLCJwYXRoIjpbMjgsMzYsMzcsNDUsMzksMzIsMzFdfSx7InciOiJzdGFpbiIsInBhdGgiOlszOCw0Niw1NCw1NSw0OF19LHsidyI6Imlyb24iLCJwYXRoIjpbNDAsNDEsNDcsNTNdfSx7InciOiJiYXNrZXQiLCJwYXRoIjpbNDQsNTAsNTYsNDksNTcsNThdfSx7InciOiJoYW5nZXIiLCJwYXRoIjpbNTEsNTIsNTksNjAsNjEsNjJdfV19"
+      }
+    ],
+    "extreme": [
+      {
+        "clue": "Picture perfect",
+        "cols": 8,
+        "board": [
+          "fshzocam",
+          "luteaofe",
+          "astrpmrr",
+          "shheraam",
+          "peotrpie",
+          "lftguaex",
+          "eionrlph",
+          "xeeeetip",
+          "oprtagov",
+          "suiartre"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGhvdG9ncmFwaCIsInBhdGgiOlszMiwyNSwzNCw0Miw1MCw0MywzNiw0NSw1NCw1NV19LCJ3b3JkcyI6W3sidyI6ImZsYXNoIiwicGF0aCI6WzAsOCwxNiwxNywyNl19LHsidyI6InNodXR0ZXIiLCJwYXRoIjpbMSwyLDksMTAsMTgsMTEsMTldfSx7InciOiJ6b29tIiwicGF0aCI6WzMsNCwxMywyMV19LHsidyI6ImNhbWVyYSIsInBhdGgiOls1LDYsNywxNSwyMiwyOV19LHsidyI6ImFwZXJ0dXJlIiwicGF0aCI6WzEyLDIwLDI3LDI4LDM1LDQ0LDUyLDU5XX0seyJ3IjoiZnJhbWUiLCJwYXRoIjpbMTQsMjMsMzAsMzEsMzldfSx7InciOiJzZWxmaWUiLCJwYXRoIjpbMjQsMzMsNDAsNDEsNDksNThdfSx7InciOiJwaXhlbCIsInBhdGgiOlszNywzOCw0Nyw0Niw1M119LHsidyI6ImV4cG9zdXJlIiwicGF0aCI6WzQ4LDU2LDY1LDY0LDcyLDczLDY2LDU3XX0seyJ3IjoibmVnYXRpdmUiLCJwYXRoIjpbNTEsNjAsNjksNjgsNjEsNjIsNzEsNzldfSx7InciOiJwb3J0cmFpdCIsInBhdGgiOls2Myw3MCw3OCw3Nyw3Niw3NSw3NCw2N119XX0="
+      },
+      {
+        "clue": "Paint swatches",
+        "cols": 8,
+        "board": [
+          "idccrilm",
+          "nioorama",
+          "trgssosr",
+          "elutceno",
+          "aorwhaeo",
+          "colmronl",
+          "olvlavco",
+          "vieuehil",
+          "eazterte",
+          "erubeige"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY29sb3J3aGVlbCIsInBhdGgiOls0MCwzMyw0Miw0MSwzNCwzNSwzNiwyOSwzOCw0N119LCJ3b3JkcyI6W3sidyI6ImluZGlnbyIsInBhdGgiOlswLDgsMSw5LDE4LDEwXX0seyJ3IjoiY29yYWwiLCJwYXRoIjpbMiwxMSwxMiwxMyw2XX0seyJ3IjoiY3JpbXNvbiIsInBhdGgiOlszLDQsNSwxNCwyMiwyMSwzMF19LHsidyI6Im1hcm9vbiIsInBhdGgiOls3LDE1LDIzLDMxLDM5LDQ2XX0seyJ3IjoidGVhbCIsInBhdGgiOlsxNiwyNCwzMiwyNV19LHsidyI6InJ1c3QiLCJwYXRoIjpbMTcsMjYsMTksMjddfSx7InciOiJzY2FybGV0IiwicGF0aCI6WzIwLDI4LDM3LDQ0LDUxLDYwLDY3XX0seyJ3IjoibWF1dmUiLCJwYXRoIjpbNDMsNTIsNTksNTAsNThdfSx7InciOiJvY2hyZSIsInBhdGgiOls0NSw1NCw2MSw2OSw2OF19LHsidyI6Im9saXZlIiwicGF0aCI6WzQ4LDQ5LDU3LDU2LDY0XX0seyJ3IjoidmlvbGV0IiwicGF0aCI6WzUzLDYyLDU1LDYzLDcxLDcwXX0seyJ3IjoiYXp1cmUiLCJwYXRoIjpbNjUsNjYsNzQsNzMsNzJdfSx7InciOiJiZWlnZSIsInBhdGgiOls3NSw3Niw3Nyw3OCw3OV19XX0="
+      },
+      {
+        "clue": "Well-rounded (and otherwise)",
+        "cols": 8,
+        "board": [
+          "geomeova",
+          "tianhtrl",
+          "rlgexcoy",
+          "speagunc",
+          "pehcnobt",
+          "rrciroea",
+          "iseoncgp",
+          "mcyrleyr",
+          "ileseead",
+          "ndquarim"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2VvbWV0cnkiLCJwYXRoIjpbMCwxLDIsMyw0LDEzLDE0LDIzXX0sIndvcmRzIjpbeyJ3Ijoib3ZhbCIsInBhdGgiOls1LDYsNywxNV19LHsidyI6InRyaWFuZ2xlIiwicGF0aCI6WzgsMTYsOSwxMCwxMSwxOCwxNywyNl19LHsidyI6ImhleGFnb24iLCJwYXRoIjpbMTIsMTksMjAsMjcsMjgsMzcsMzBdfSx7InciOiJjdWJlIiwicGF0aCI6WzIxLDI5LDM4LDQ2XX0seyJ3Ijoib2N0YWdvbiIsInBhdGgiOlsyMiwzMSwzOSw0Nyw1NCw0NSwzNl19LHsidyI6InNwaGVyZSIsInBhdGgiOlsyNCwyNSwzNCwzMyw0MSw1MF19LHsidyI6InByaXNtIiwicGF0aCI6WzMyLDQwLDQ4LDQ5LDU2XX0seyJ3IjoiY2lyY2xlIiwicGF0aCI6WzM1LDQzLDQ0LDUzLDYwLDY4XX0seyJ3IjoiY29uZSIsInBhdGgiOls0Miw1MSw1Miw2MV19LHsidyI6InB5cmFtaWQiLCJwYXRoIjpbNTUsNjIsNjMsNzAsNzksNzgsNzFdfSx7InciOiJjeWxpbmRlciIsInBhdGgiOls1Nyw1OCw2NSw2NCw3Miw3Myw2Niw1OV19LHsidyI6InNxdWFyZSIsInBhdGgiOls2Nyw3NCw3NSw3Niw3Nyw2OV19XX0="
+      },
+      {
+        "clue": "Airing dirty laundry",
+        "cols": 8,
+        "board": [
+          "deristsf",
+          "yrbrnaot",
+          "aleaonie",
+          "lundchrn",
+          "dtegroae",
+          "eerntwmt",
+          "lbrnseah",
+          "inairesa",
+          "esthprhn",
+          "ktreameg"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGF1bmRyb21hdCIsInBhdGgiOlsyNCwxNiwyNSwyNiwyNywzNiwzNyw0NiwzOCw0N119LCJ3b3JkcyI6W3sidyI6ImRyeWVyIiwicGF0aCI6WzAsOSw4LDEsMl19LHsidyI6Imlyb24iLCJwYXRoIjpbMywxMSwyMCwxMl19LHsidyI6InN0YWluIiwicGF0aCI6WzQsNSwxMywyMiwyMV19LHsidyI6InNvZnRlbmVyIiwicGF0aCI6WzYsMTQsNywxNSwyMywzMSwzOSwzMF19LHsidyI6ImJsZWFjaCIsInBhdGgiOlsxMCwxNywxOCwxOSwyOCwyOV19LHsidyI6ImRldGVyZ2VudCIsInBhdGgiOlszMiw0MCwzMyw0MSw0MiwzNSwzNCw0Myw0NF19LHsidyI6Indhc2hlciIsInBhdGgiOls0NSw1NCw2Miw3MCw2MSw2MF19LHsidyI6ImxpbnQiLCJwYXRoIjpbNDgsNTYsNTcsNjZdfSx7InciOiJiYXNrZXQiLCJwYXRoIjpbNDksNTgsNjUsNzIsNjQsNzNdfSx7InciOiJyaW5zZSIsInBhdGgiOls1MCw1OSw1MSw1Miw1M119LHsidyI6ImhhbmdlciIsInBhdGgiOls1NSw2Myw3MSw3OSw3OCw2OV19LHsidyI6ImhhbXBlciIsInBhdGgiOls2Nyw3Niw3Nyw2OCw3NSw3NF19XX0="
+      },
+      {
+        "clue": "On the side",
+        "cols": 8,
+        "board": [
+          "pckchnts",
+          "ineleumu",
+          "odamteys",
+          "cviipntm",
+          "ineeooaa",
+          "twgsilyr",
+          "aaatoktd",
+          "rrssbehc",
+          "taaagipu",
+          "arlsravy"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY29uZGltZW50cyIsInBhdGgiOlsyNCwxNiw5LDE3LDI2LDE5LDEyLDUsNiw3XX0sIndvcmRzIjpbeyJ3IjoicGlja2xlIiwicGF0aCI6WzAsOCwxLDIsMTEsMTBdfSx7InciOiJjaHV0bmV5IiwicGF0aCI6WzMsNCwxMywyMCwyOSwyMSwyMl19LHsidyI6Im11c3RhcmQiLCJwYXRoIjpbMTQsMTUsMjMsMzAsMzgsNDcsNTVdfSx7InciOiJhaW9saSIsInBhdGgiOlsxOCwyNywzNiw0NSw0NF19LHsidyI6InZpbmVnYXIiLCJwYXRoIjpbMjUsMzIsMzMsMzQsNDIsNDksNTddfSx7InciOiJwZXN0byIsInBhdGgiOlsyOCwzNSw0Myw1MSw1Ml19LHsidyI6Im1heW8iLCJwYXRoIjpbMzEsMzksNDYsMzddfSx7InciOiJ0YXJ0YXIiLCJwYXRoIjpbNDAsNDgsNTYsNjQsNzIsNzNdfSx7InciOiJ3YXNhYmkiLCJwYXRoIjpbNDEsNTAsNTksNjcsNjAsNjldfSx7InciOiJrZXRjaHVwIiwicGF0aCI6WzUzLDYxLDU0LDYzLDYyLDcxLDcwXX0seyJ3Ijoic2Fsc2EiLCJwYXRoIjpbNTgsNjUsNzQsNzUsNjZdfSx7InciOiJncmF2eSIsInBhdGgiOls2OCw3Niw3Nyw3OCw3OV19XX0="
+      },
+      {
+        "clue": "Lay of the land",
+        "cols": 8,
+        "board": [
+          "gsmesaci",
+          "ularplfl",
+          "mticratf",
+          "imdeiufe",
+          "lageliao",
+          "tnralhto",
+          "uddscape",
+          "npdetrne",
+          "berlraai",
+          "uttaiiev"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGFuZHNjYXBlIiwicGF0aCI6WzMyLDMzLDQxLDUwLDUxLDUyLDUzLDU0LDU1XX0sIndvcmRzIjpbeyJ3IjoiZ2xhY2llciIsInBhdGgiOlswLDksMTAsMTksMjgsMjcsMjBdfSx7InciOiJzdW1taXQiLCJwYXRoIjpbMSw4LDE2LDI1LDI0LDE3XX0seyJ3IjoibWVzYSIsInBhdGgiOlsyLDMsNCw1XX0seyJ3IjoiY2xpZmYiLCJwYXRoIjpbNiwxNSw3LDE0LDIzXX0seyJ3IjoicmlkZ2UiLCJwYXRoIjpbMTEsMTgsMjYsMzQsMzVdfSx7InciOiJwbGF0ZWF1IiwicGF0aCI6WzEyLDEzLDIxLDIyLDMxLDM4LDI5XX0seyJ3IjoiZm9vdGhpbGwiLCJwYXRoIjpbMzAsMzksNDcsNDYsNDUsMzcsNDQsMzZdfSx7InciOiJ0dW5kcmEiLCJwYXRoIjpbNDAsNDgsNTYsNDksNDIsNDNdfSx7InciOiJwcmFpcmllIiwicGF0aCI6WzU3LDY2LDc1LDc2LDY4LDc3LDc4XX0seyJ3IjoiZGVsdGEiLCJwYXRoIjpbNTgsNTksNjcsNjAsNjldfSx7InciOiJyYXZpbmUiLCJwYXRoIjpbNjEsNzAsNzksNzEsNjIsNjNdfSx7InciOiJidXR0ZSIsInBhdGgiOls2NCw3Miw3Myw3NCw2NV19XX0="
+      },
+      {
+        "clue": "Breakfast spread",
+        "cols": 8,
+        "board": [
+          "jpcerial",
+          "ueahteme",
+          "cicngrmf",
+          "brncsauf",
+          "tuauanin",
+          "okesocwa",
+          "abalarff",
+          "sgagelob",
+          "etelpmea",
+          "lteeenoc"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnJ1bmNodGltZSIsInBhdGgiOlsyNCwyNSwzMywyNiwxOCwxMSwxMiw1LDE0LDE1XX0sIndvcmRzIjpbeyJ3IjoianVpY2UiLCJwYXRoIjpbMCw4LDE3LDE2LDldfSx7InciOiJwYW5jYWtlIiwicGF0aCI6WzEsMTAsMTksMjcsMzQsNDEsNDJdfSx7InciOiJjZXJlYWwiLCJwYXRoIjpbMiwzLDQsMTMsNiw3XX0seyJ3IjoiZ3Jhbm9sYSIsInBhdGgiOlsyMCwyMSwyOSwzNyw0NCw1MSw1OF19LHsidyI6Im11ZmZpbiIsInBhdGgiOlsyMiwzMCwyMywzMSwzOCwzOV19LHsidyI6InNhdXNhZ2UiLCJwYXRoIjpbMjgsMzYsMzUsNDMsNTIsNTksNjZdfSx7InciOiJ0b2FzdCIsInBhdGgiOlszMiw0MCw0OCw1Niw2NV19LHsidyI6ImNyZXBlIiwicGF0aCI6WzQ1LDUzLDYwLDY4LDc1XX0seyJ3Ijoid2FmZmxlIiwicGF0aCI6WzQ2LDQ3LDU1LDU0LDYxLDcwXX0seyJ3IjoiYmFnZWwiLCJwYXRoIjpbNDksNTAsNTcsNjQsNzJdfSx7InciOiJvbWVsZXQiLCJwYXRoIjpbNjIsNjksNzYsNjcsNzQsNzNdfSx7InciOiJiYWNvbiIsInBhdGgiOls2Myw3MSw3OSw3OCw3N119XX0="
+      },
+      {
+        "clue": "Herb garden",
+        "cols": 8,
+        "board": [
+          "ttaagpcl",
+          "hserroao",
+          "yagelrnv",
+          "mmbydsoe",
+          "iesailrg",
+          "ntillrae",
+          "asoeonoc",
+          "ecmnsnli",
+          "sunaiago",
+          "miyrntrs"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic2Vhc29uaW5ncyIsInBhdGgiOls2NCw1Niw0OCw0OSw1MCw1OSw2OCw2MSw3MCw3OV19LCJ3b3JkcyI6W3sidyI6InRoeW1lIiwicGF0aCI6WzAsOCwxNiwyNCwzM119LHsidyI6InRhcnJhZ29uIiwicGF0aCI6WzEsMiwxMSwxMiwzLDQsMTMsMjJdfSx7InciOiJwYXJzbGV5IiwicGF0aCI6WzUsMTQsMjEsMjksMjAsMTksMjddfSx7InciOiJjbG92ZSIsInBhdGgiOls2LDcsMTUsMjMsMzFdfSx7InciOiJzYWdlIiwicGF0aCI6WzksMTcsMTgsMTBdfSx7InciOiJtaW50IiwicGF0aCI6WzI1LDMyLDQwLDQxXX0seyJ3IjoiYmFzaWwiLCJwYXRoIjpbMjYsMzUsMzQsNDIsNDNdfSx7InciOiJkaWxsIiwicGF0aCI6WzI4LDM2LDM3LDQ0XX0seyJ3Ijoib3JlZ2FubyIsInBhdGgiOlszMCwzOCw0NywzOSw0Niw1Myw1NF19LHsidyI6InJvc2VtYXJ5IiwicGF0aCI6WzQ1LDUyLDYwLDUxLDU4LDY3LDc1LDc0XX0seyJ3IjoiY2lsYW50cm8iLCJwYXRoIjpbNTUsNjMsNjIsNjksNzYsNzcsNzgsNzFdfSx7InciOiJjdW1pbiIsInBhdGgiOls1Nyw2NSw3Miw3Myw2Nl19XX0="
+      },
+      {
+        "clue": "Down on the farm",
+        "cols": 8,
+        "board": [
+          "mdlgoats",
+          "oueyghrh",
+          "nkelooes",
+          "lvmaosee",
+          "ibesepcc",
+          "duchtoak",
+          "tcrciekt",
+          "kuaknctl",
+          "pfleelml",
+          "iglytaea"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibGl2ZXN0b2NrIiwicGF0aCI6WzI0LDMyLDI1LDM0LDM1LDQ0LDQ1LDM4LDQ3XX0sIndvcmRzIjpbeyJ3IjoibXVsZSIsInBhdGgiOlswLDksMiwxMF19LHsidyI6ImRvbmtleSIsInBhdGgiOlsxLDgsMTYsMTcsMTgsMTFdfSx7InciOiJnb2F0IiwicGF0aCI6WzMsNCw1LDZdfSx7InciOiJzaGVlcCIsInBhdGgiOls3LDE1LDIyLDMwLDM3XX0seyJ3IjoiZ29vc2UiLCJwYXRoIjpbMTIsMjAsMjgsMjksMzZdfSx7InciOiJob3JzZSIsInBhdGgiOlsxMywyMSwxNCwyMywzMV19LHsidyI6ImxhbWIiLCJwYXRoIjpbMTksMjcsMjYsMzNdfSx7InciOiJjYXR0bGUiLCJwYXRoIjpbMzksNDYsNTUsNjIsNjksNzhdfSx7InciOiJkdWNrIiwicGF0aCI6WzQwLDQxLDQ5LDU2XX0seyJ3IjoiY2hpY2tlbiIsInBhdGgiOls0Miw0Myw1Miw2MSw1NCw1Myw2MF19LHsidyI6InR1cmtleSIsInBhdGgiOls0OCw1Nyw1MCw1OSw2OCw3NV19LHsidyI6ImNhbGYiLCJwYXRoIjpbNTEsNTgsNjYsNjVdfSx7InciOiJsbGFtYSIsInBhdGgiOls2Myw3MSw3OSw3MCw3N119LHsidyI6InBpZ2xldCIsInBhdGgiOls2NCw3Miw3Myw3NCw2Nyw3Nl19XX0="
+      },
+      {
+        "clue": "Pocket change",
+        "cols": 8,
+        "board": [
+          "pednicpw",
+          "osimneka",
+          "curyenel",
+          "qperelcl",
+          "utordney",
+          "earunktf",
+          "rurnorsr",
+          "oupeahan",
+          "blfleicn",
+          "ilodllig"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY3VycmVuY3kiLCJwYXRoIjpbMTYsMTcsMTgsMjcsMjgsMzcsMzAsMzldfSwid29yZHMiOlt7InciOiJwZXNvIiwicGF0aCI6WzAsMSw5LDhdfSx7InciOiJkaW1lIiwicGF0aCI6WzIsMTAsMTEsMjBdfSx7InciOiJuaWNrZWwiLCJwYXRoIjpbMyw0LDUsMTQsMjIsMjldfSx7InciOiJwZW5ueSIsInBhdGgiOls2LDEzLDIxLDEyLDE5XX0seyJ3Ijoid2FsbGV0IiwicGF0aCI6WzcsMTUsMjMsMzEsMzgsNDZdfSx7InciOiJxdWFydGVyIiwicGF0aCI6WzI0LDMyLDQxLDQyLDMzLDI2LDM1XX0seyJ3IjoicG91bmQiLCJwYXRoIjpbMjUsMzQsNDMsNDQsMzZdfSx7InciOiJldXJvIiwicGF0aCI6WzQwLDQ5LDQ4LDU2XX0seyJ3Ijoia3JvbmEiLCJwYXRoIjpbNDUsNTMsNTIsNTEsNjBdfSx7InciOiJmcmFuYyIsInBhdGgiOls0Nyw1NSw2Miw2Myw3MF19LHsidyI6InJ1cGVlIiwicGF0aCI6WzUwLDU3LDU4LDU5LDY4XX0seyJ3Ijoic2hpbGxpbmciLCJwYXRoIjpbNTQsNjEsNjksNzYsNzcsNzgsNzEsNzldfSx7InciOiJiaWxsZm9sZCIsInBhdGgiOls2NCw3Miw2NSw3Myw2Niw3NCw2Nyw3NV19XX0="
+      },
+      {
+        "clue": "Ahoy, matey",
+        "cols": 8,
+        "board": [
+          "ebotycrr",
+          "ypotchee",
+          "egaadewa",
+          "accnnoun",
+          "lcanolbc",
+          "ulsnponh",
+          "beoploro",
+          "trenyakr",
+          "erlgsena",
+          "asuasnkk"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnVjY2FuZWVyIiwicGF0aCI6WzQ4LDQwLDMzLDI2LDE5LDI4LDIxLDE0LDddfSwid29yZHMiOlt7InciOiJleWVwYXRjaCIsInBhdGgiOlswLDgsMTYsOSwxOCwxMSwxMiwxM119LHsidyI6ImJvb3R5IiwicGF0aCI6WzEsMiwxMCwzLDRdfSx7InciOiJjcmV3IiwicGF0aCI6WzUsNiwxNSwyMl19LHsidyI6ImdhbGxlb24iLCJwYXRoIjpbMTcsMjQsMzIsNDEsNDksNTAsNTldfSx7InciOiJkb3VibG9vbiIsInBhdGgiOlsyMCwyOSwzMCwzOCwzNyw0NSw1Myw0Nl19LHsidyI6ImFuY2hvciIsInBhdGgiOlsyMywzMSwzOSw0Nyw1NSw1NF19LHsidyI6ImNhbm5vbiIsInBhdGgiOlsyNSwzNCwyNywzNSwzNiw0M119LHsidyI6InNweWdsYXNzIiwicGF0aCI6WzQyLDUxLDYwLDY3LDY2LDc1LDY4LDc2XX0seyJ3IjoicGxhbmsiLCJwYXRoIjpbNDQsNTIsNjEsNzAsNzldfSx7InciOiJ0cmVhc3VyZSIsInBhdGgiOls1Niw1Nyw2NCw3Miw3Myw3NCw2NSw1OF19LHsidyI6ImtyYWtlbiIsInBhdGgiOls2Miw2Myw3MSw3OCw2OSw3N119XX0="
+      },
+      {
+        "clue": "Look to the night sky",
+        "cols": 8,
+        "board": [
+          "scosmomy",
+          "gtarnosm",
+          "alaxonee",
+          "qstryctb",
+          "auatarue",
+          "orsealop",
+          "tbmarcru",
+          "inoreorl",
+          "soicmasn",
+          "epletavo"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXN0cm9ub215IiwicGF0aCI6WzMyLDI1LDI2LDI3LDIwLDEyLDEzLDYsN119LCJ3b3JkcyI6W3sidyI6InN0YXIiLCJwYXRoIjpbMCw5LDEwLDExXX0seyJ3IjoiY29zbW9zIiwicGF0aCI6WzEsMiwzLDQsNSwxNF19LHsidyI6ImdhbGF4eSIsInBhdGgiOls4LDE2LDE3LDE4LDE5LDI4XX0seyJ3IjoibWV0ZW9yIiwicGF0aCI6WzE1LDIzLDMwLDM5LDQ2LDU0XX0seyJ3IjoibmVidWxhIiwicGF0aCI6WzIxLDIyLDMxLDM4LDQ1LDQ0XX0seyJ3IjoicXVhc2FyIiwicGF0aCI6WzI0LDMzLDM0LDQyLDUxLDU5XX0seyJ3IjoiY3JhdGVyIiwicGF0aCI6WzI5LDM3LDM2LDM1LDQzLDUyXX0seyJ3Ijoib3JiaXQiLCJwYXRoIjpbNDAsNDEsNDksNTYsNDhdfSx7InciOiJwdWxzYXIiLCJwYXRoIjpbNDcsNTUsNjMsNzAsNjksNjJdfSx7InciOiJtb29uIiwicGF0aCI6WzUwLDU4LDY1LDU3XX0seyJ3IjoiY29tZXQiLCJwYXRoIjpbNTMsNjEsNjgsNzUsNzZdfSx7InciOiJlY2xpcHNlIiwicGF0aCI6WzYwLDY3LDc0LDY2LDczLDY0LDcyXX0seyJ3Ijoibm92YSIsInBhdGgiOls3MSw3OSw3OCw3N119XX0="
+      },
+      {
+        "clue": "Say cheese",
+        "cols": 8,
+        "board": [
+          "eeeboaed",
+          "phsbrrrd",
+          "crvaiima",
+          "loopseco",
+          "gogiaatf",
+          "rnoarmte",
+          "uegudeta",
+          "yomaesnc",
+          "eunrtrah",
+          "reesadde"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY2hlZXNlYm9hcmQiLCJwYXRoIjpbMTYsOSwwLDEsMTAsMiwzLDQsNSwxNCw3XX0sIndvcmRzIjpbeyJ3IjoiZWRhbSIsInBhdGgiOls2LDE1LDIzLDIyXX0seyJ3IjoicHJvdm9sb25lIiwicGF0aCI6WzgsMTcsMjYsMTgsMjUsMjQsMzMsNDEsNDldfSx7InciOiJicmllIiwicGF0aCI6WzExLDEyLDIwLDI5XX0seyJ3Ijoicmljb3R0YSIsInBhdGgiOlsxMywyMSwzMCwzMSwzOCw0NiwzN119LHsidyI6ImFzaWFnbyIsInBhdGgiOlsxOSwyOCwzNSw0Myw1MCw1N119LHsidyI6InBhcm1lc2FuIiwicGF0aCI6WzI3LDM2LDQ0LDQ1LDUzLDYxLDcwLDYyXX0seyJ3IjoiZ3J1eWVyZSIsInBhdGgiOlszMiw0MCw0OCw1Niw2NCw3Miw3M119LHsidyI6ImdvdWRhIiwicGF0aCI6WzM0LDQyLDUxLDUyLDU5XX0seyJ3IjoiZmV0YSIsInBhdGgiOlszOSw0Nyw1NCw1NV19LHsidyI6Im11ZW5zdGVyIiwicGF0aCI6WzU4LDY1LDc0LDY2LDc1LDY4LDYwLDY5XX0seyJ3IjoiY2hlZGRhciIsInBhdGgiOls2Myw3MSw3OSw3OCw3Nyw3Niw2N119XX0="
+      },
+      {
+        "clue": "Family fun after dinner",
+        "cols": 8,
+        "board": [
+          "dobcahan",
+          "mningrdg",
+          "idopuosm",
+          "itelzjna",
+          "coeszsak",
+          "ehkercsc",
+          "ceekehhm",
+          "namcsgat",
+          "gtreisrb",
+          "aivinsel"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2FtZW5pZ2h0IiwicGF0aCI6WzY0LDU3LDU4LDY3LDc2LDY4LDYxLDU0LDYzXX0sIndvcmRzIjpbeyJ3IjoiZG9taW5vZXMiLCJwYXRoIjpbMCwxLDgsMTYsOSwxOCwyNiwzNV19LHsidyI6ImJpbmdvIiwicGF0aCI6WzIsMTAsMTEsMTIsMjFdfSx7InciOiJjYXJkcyIsInBhdGgiOlszLDQsMTMsMTQsMjJdfSx7InciOiJoYW5nbWFuIiwicGF0aCI6WzUsNiw3LDE1LDIzLDMxLDMwXX0seyJ3IjoiZGljZSIsInBhdGgiOlsxNywyNCwzMiw0MF19LHsidyI6InB1enpsZSIsInBhdGgiOlsxOSwyMCwyOCwzNiwyNywzNF19LHsidyI6InRva2VuIiwicGF0aCI6WzI1LDMzLDQyLDQ5LDU2XX0seyJ3IjoiamFja3MiLCJwYXRoIjpbMjksMzgsNDcsMzksNDZdfSx7InciOiJjaGVja2VycyIsInBhdGgiOls0OCw0MSw1MCw1OSw1MSw0Myw0NCwzN119LHsidyI6ImNoZXNzIiwicGF0aCI6WzQ1LDUzLDUyLDYwLDY5XX0seyJ3IjoibWFyYmxlcyIsInBhdGgiOls1NSw2Miw3MCw3MSw3OSw3OCw3N119LHsidyI6InRyaXZpYSIsInBhdGgiOls2NSw2Niw3NSw3NCw3Myw3Ml19XX0="
+      },
+      {
+        "clue": "Under the hood",
+        "cols": 8,
+        "board": [
+          "rahcluwh",
+          "dpaubitc",
+          "iitbrcpr",
+          "sornapae",
+          "ctogkiit",
+          "ahaoegni",
+          "sutsmbio",
+          "asmekonl",
+          "eitufere",
+          "snginfle"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYXV0b21vYmlsZSIsInBhdGgiOls1Niw0OSw1MCw0Myw1Miw2MSw1Myw1NCw2Myw3MV19LCJ3b3JkcyI6W3sidyI6InJhZGlhdG9yIiwicGF0aCI6WzAsMSw4LDE3LDEwLDE4LDI1LDI2XX0seyJ3IjoiaHViY2FwIiwicGF0aCI6WzIsMTEsMTIsMjEsMzAsMjldfSx7InciOiJjbHV0Y2giLCJwYXRoIjpbMyw0LDUsMTQsMTUsN119LHsidyI6IndpcGVyIiwicGF0aCI6WzYsMTMsMjIsMzEsMjNdfSx7InciOiJwaXN0b24iLCJwYXRoIjpbOSwxNiwyNCwzMywzNCwyN119LHsidyI6ImJyYWtlIiwicGF0aCI6WzE5LDIwLDI4LDM2LDQ0XX0seyJ3IjoiY2hhc3NpcyIsInBhdGgiOlszMiw0MSw0MCw0OCw1Nyw2NSw3Ml19LHsidyI6Imdhc2tldCIsInBhdGgiOlszNSw0Miw1MSw2MCw1OSw2Nl19LHsidyI6Imlnbml0aW9uIiwicGF0aCI6WzM3LDQ1LDQ2LDM4LDM5LDQ3LDU1LDYyXX0seyJ3IjoibXVmZmxlciIsInBhdGgiOls1OCw2Nyw2OCw3Nyw3OCw3OSw3MF19LHsidyI6ImVuZ2luZSIsInBhdGgiOls2NCw3Myw3NCw3NSw3Niw2OV19XX0="
+      },
+      {
+        "clue": "Al dente",
+        "cols": 8,
+        "board": [
+          "penzitma",
+          "rneorioc",
+          "olozinar",
+          "tiiignoc",
+          "fnnreoci",
+          "usgnitnh",
+          "iliuigai",
+          "llasgliv",
+          "ipgnaoai",
+          "saahettr"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic3BhZ2hldHRpIiwicGF0aCI6WzcyLDY1LDczLDY2LDc1LDc2LDc3LDc4LDcxXX0sIndvcmRzIjpbeyJ3IjoicGVubmUiLCJwYXRoIjpbMCwxLDksMiwxMF19LHsidyI6InppdGkiLCJwYXRoIjpbMyw0LDUsMTNdfSx7InciOiJtYWNhcm9uaSIsInBhdGgiOls2LDcsMTUsMjIsMjMsMTQsMjEsMjBdfSx7InciOiJyb3RpbmkiLCJwYXRoIjpbOCwxNiwyNCwyNSwzNCwyN119LHsidyI6Im9yem8iLCJwYXRoIjpbMTEsMTIsMTksMThdfSx7InciOiJsaW5ndWluZSIsInBhdGgiOlsxNywyNiwzMyw0Miw1MSw1MCw0MywzNl19LHsidyI6Imdub2NjaGkiLCJwYXRoIjpbMjgsMjksMzAsMzEsMzgsNDcsNTVdfSx7InciOiJmdXNpbGxpIiwicGF0aCI6WzMyLDQwLDQxLDQ4LDQ5LDU2LDY0XX0seyJ3IjoicmlnYXRvbmkiLCJwYXRoIjpbMzUsNDQsNTMsNTQsNDUsMzcsNDYsMzldfSx7InciOiJyYXZpb2xpIiwicGF0aCI6Wzc5LDcwLDYzLDYyLDY5LDYxLDUyXX0seyJ3IjoibGFzYWduYSIsInBhdGgiOls1Nyw1OCw1OSw2OCw2MCw2Nyw3NF19XX0="
+      },
+      {
+        "clue": "Nine to five",
+        "cols": 8,
+        "board": [
+          "coflkybo",
+          "mefdeeam",
+          "eeergdro",
+          "tideaend",
+          "kengdtie",
+          "sriloacc",
+          "onkplrub",
+          "wreprcif",
+          "bgeirelo",
+          "eadtnedl"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid29ya3BsYWNlIiwicGF0aCI6WzU2LDQ4LDQxLDUwLDU5LDUyLDQ1LDQ2LDM5XX0sIndvcmRzIjpbeyJ3IjoiY29mZmVlIiwicGF0aCI6WzAsMSwyLDEwLDE4LDE3XX0seyJ3IjoibGVkZ2VyIiwicGF0aCI6WzMsMTIsMTEsMjAsMjcsMTldfSx7InciOiJrZXlib2FyZCIsInBhdGgiOls0LDEzLDUsNiw3LDE0LDIyLDMxXX0seyJ3IjoibWVldGluZyIsInBhdGgiOls4LDksMTYsMjQsMjUsMzQsMzVdfSx7InciOiJtb25pdG9yIiwicGF0aCI6WzE1LDIzLDMwLDM4LDM3LDQ0LDUzXX0seyJ3IjoiZGVhZGxpbmUiLCJwYXRoIjpbMjEsMjksMjgsMzYsNDMsNDIsNDksNThdfSx7InciOiJkZXNrIiwicGF0aCI6WzI2LDMzLDQwLDMyXX0seyJ3IjoiY3ViaWNsZSIsInBhdGgiOls0Nyw1NCw1NSw2Miw2MSw3MCw2OV19LHsidyI6InByaW50ZXIiLCJwYXRoIjpbNTEsNjAsNjcsNzYsNzUsNjYsNTddfSx7InciOiJmb2xkZXIiLCJwYXRoIjpbNjMsNzEsNzksNzgsNzcsNjhdfSx7InciOiJiYWRnZSIsInBhdGgiOls2NCw3Myw3NCw2NSw3Ml19XX0="
+      },
+      {
+        "clue": "Days of yore",
+        "cols": 8,
+        "board": [
+          "mmjikgit",
+          "oedoenhs",
+          "atucavow",
+          "dsasdral",
+          "trsgtdrr",
+          "eheloabi",
+          "iltjnswd",
+          "rhdehqeg",
+          "oaresrur",
+          "enldetie"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibWVkaWV2YWwiLCJwYXRoIjpbMCw5LDEwLDMsMTIsMjEsMzAsMzFdfSwid29yZHMiOlt7InciOiJtb2F0IiwicGF0aCI6WzEsOCwxNiwxN119LHsidyI6ImpvdXN0IiwicGF0aCI6WzIsMTEsMTgsMjUsMzJdfSx7InciOiJrbmlnaHQiLCJwYXRoIjpbNCwxMyw2LDUsMTQsN119LHsidyI6InN3b3JkIiwicGF0aCI6WzE1LDIzLDIyLDI5LDI4XX0seyJ3IjoiY2FzdGxlIiwicGF0aCI6WzE5LDIwLDI3LDM2LDQzLDQyXX0seyJ3IjoiZHJhZ29uIiwicGF0aCI6WzI0LDMzLDI2LDM1LDQ0LDUyXX0seyJ3Ijoic2hpZWxkIiwicGF0aCI6WzM0LDQxLDQ4LDQwLDQ5LDU4XX0seyJ3IjoiZHJhd2JyaWRnZSIsInBhdGgiOlszNywzOCw0NSw1NCw0NiwzOSw0Nyw1NSw2Myw2Ml19LHsidyI6InRocm9uZSIsInBhdGgiOls1MCw1Nyw1Niw2NCw3Myw3Ml19LHsidyI6Implc3RlciIsInBhdGgiOls1MSw1OSw2OCw3Nyw3Niw2OV19LHsidyI6InNxdWlyZSIsInBhdGgiOls1Myw2MSw3MCw3OCw3MSw3OV19LHsidyI6ImhlcmFsZCIsInBhdGgiOls2MCw2Nyw2Niw2NSw3NCw3NV19XX0="
+      },
+      {
+        "clue": "Going nuts",
+        "cols": 8,
+        "board": [
+          "npeachet",
+          "kurackns",
+          "etcnaceu",
+          "rfiuwotr",
+          "nltlalrn",
+          "emacbenu",
+          "haaarpto",
+          "zmldatii",
+          "elodmash",
+          "nutnitac"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibnV0Y3JhY2tlciIsInBhdGgiOlswLDksMTcsMTgsMTAsMywxMiwxMywyMiwzMV19LCJ3b3JkcyI6W3sidyI6InBlYW51dCIsInBhdGgiOlsxLDIsMTEsMTksMjcsMzRdfSx7InciOiJjaGVzdG51dCIsInBhdGgiOls0LDUsNiwxNSw3LDE0LDIzLDMwXX0seyJ3Ijoia2VybmVsIiwicGF0aCI6WzgsMTYsMjQsMzIsNDAsMzNdfSx7InciOiJhY29ybiIsInBhdGgiOlsyMCwyMSwyOSwzOCwzOV19LHsidyI6ImZpbGJlcnQiLCJwYXRoIjpbMjUsMjYsMzUsNDQsNDUsNTIsNjFdfSx7InciOiJ3YWxudXQiLCJwYXRoIjpbMjgsMzYsMzcsNDYsNDcsNTRdfSx7InciOiJtYWNhZGFtaWEiLCJwYXRoIjpbNDEsNDIsNDMsNTAsNTksNjAsNjgsNzYsNjldfSx7InciOiJoYXplbG51dCIsInBhdGgiOls0OCw0OSw1Niw2NCw2NSw3Miw3Myw3NF19LHsidyI6ImFsbW9uZCIsInBhdGgiOls1MSw1OCw1Nyw2Niw3NSw2N119LHsidyI6InBpc3RhY2hpbyIsInBhdGgiOls1Myw2Miw3MCw3Nyw3OCw3OSw3MSw2Myw1NV19XX0="
+      },
+      {
+        "clue": "Up, up, and away",
+        "cols": 8,
+        "board": [
+          "tpadobmp",
+          "akrrneli",
+          "blealiht",
+          "oalfcgro",
+          "zoetuhac",
+          "enairitk",
+          "ppelsres",
+          "biinhpae",
+          "panilanp",
+          "lepenale"
+        ],
+        "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidGFrZWZsaWdodCIsInBhdGgiOlswLDgsOSwxOCwyNywyMCwyMSwyOSwyMiwyM119LCJ3b3JkcyI6W3sidyI6InBhcmFjaHV0ZSIsInBhdGgiOlsxLDIsMTAsMTksMjgsMzcsMzYsMzUsMzRdfSx7InciOiJkcm9uZSIsInBhdGgiOlszLDExLDQsMTIsMTNdfSx7InciOiJibGltcCIsInBhdGgiOls1LDE0LDE1LDYsN119LHsidyI6ImJhbGxvb24iLCJwYXRoIjpbMTYsMjUsMjYsMTcsMjQsMzMsNDFdfSx7InciOiJyb2NrZXQiLCJwYXRoIjpbMzAsMzEsMzksNDcsNTQsNDZdfSx7InciOiJ6ZXBwZWxpbiIsInBhdGgiOlszMiw0MCw0OCw0OSw1MCw1MSw1OCw1OV19LHsidyI6ImFpcnBsYW5lIiwicGF0aCI6WzM4LDQ1LDUzLDYxLDY4LDY5LDcwLDc5XX0seyJ3IjoiYWlyc2hpcCIsInBhdGgiOls0Miw0Myw0NCw1Miw2MCw2Nyw3NF19LHsidyI6InNlYXBsYW5lIiwicGF0aCI6WzU1LDYzLDYyLDcxLDc4LDc3LDc2LDc1XX0seyJ3IjoiYmlwbGFuZSIsInBhdGgiOls1Niw1Nyw2NCw3Miw2NSw2Niw3M119XX0="
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-04T17:02:53.290Z"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "emy",
+        "plr",
+        "cnt",
+        "sod"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "iua",
+        "tbn",
+        "lrs",
+        "emg"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "eit",
+        "nsm",
+        "uya",
+        "gbl"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-04T17:02:50.162Z"
+}

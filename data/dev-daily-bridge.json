@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "stand",
+          "y": "station"
+        },
+        {
+          "x": "town",
+          "y": "wife"
+        },
+        {
+          "x": "stop",
+          "y": "hang"
+        },
+        {
+          "x": "air",
+          "y": "feed"
+        },
+        {
+          "x": "week",
+          "y": "light"
+        }
+      ],
+      "answers": "WyJvdXQiLCJob3VzZSIsIm92ZXIiLCJsaW5lIiwiZGF5Il0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "censor",
+          "y": "yard"
+        },
+        {
+          "x": "black",
+          "y": "cage"
+        },
+        {
+          "x": "back",
+          "y": "step"
+        },
+        {
+          "x": "come",
+          "y": "play"
+        },
+        {
+          "x": "over",
+          "y": "zone"
+        }
+      ],
+      "answers": "WyJzaGlwIiwiYmlyZCIsInNpZGUiLCJkb3duIiwidGltZSJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "still",
+          "y": "place"
+        },
+        {
+          "x": "mete",
+          "y": "let"
+        },
+        {
+          "x": "gall",
+          "y": "eater"
+        },
+        {
+          "x": "play",
+          "y": "yard"
+        },
+        {
+          "x": "hand",
+          "y": "worm"
+        }
+      ],
+      "answers": "WyJiaXJ0aCIsInJpbmciLCJhbnQiLCJiYWNrIiwiYm9vayJd",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-04T17:02:50.162Z"
+}

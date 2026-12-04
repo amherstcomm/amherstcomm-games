@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "tub",
+        "ims",
+        "lrh",
+        "eaf"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "sap",
+        "iuf",
+        "mtg",
+        "rne"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "syi",
+        "evl",
+        "ura",
+        "mnh"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-04T17:02:49.369Z"
+}

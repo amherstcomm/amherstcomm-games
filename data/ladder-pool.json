@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-04",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "tub",
+        "to": "vat",
+        "par": 4
+      },
+      {
+        "from": "pane",
+        "to": "wall",
+        "par": 3
+      },
+      {
+        "from": "cast",
+        "to": "mold",
+        "par": 4
+      },
+      {
+        "from": "eat",
+        "to": "jaw",
+        "par": 3
+      },
+      {
+        "from": "cub",
+        "to": "lad",
+        "par": 3
+      },
+      {
+        "from": "bend",
+        "to": "road",
+        "par": 3
+      },
+      {
+        "from": "jam",
+        "to": "mob",
+        "par": 3
+      },
+      {
+        "from": "famed",
+        "to": "noted",
+        "par": 4
+      },
+      {
+        "from": "dame",
+        "to": "lady",
+        "par": 3
+      },
+      {
+        "from": "nutty",
+        "to": "tasty",
+        "par": 3
+      }
+    ],
+    "hard": [
+      {
+        "from": "cave",
+        "to": "roof",
+        "par": 6
+      },
+      {
+        "from": "plain",
+        "to": "stark",
+        "par": 6
+      },
+      {
+        "from": "room",
+        "to": "wall",
+        "par": 6
+      },
+      {
+        "from": "fuss",
+        "to": "spat",
+        "par": 6
+      },
+      {
+        "from": "rock",
+        "to": "sway",
+        "par": 5
+      },
+      {
+        "from": "rent",
+        "to": "snag",
+        "par": 5
+      },
+      {
+        "from": "bird",
+        "to": "doll",
+        "par": 6
+      },
+      {
+        "from": "lead",
+        "to": "take",
+        "par": 5
+      },
+      {
+        "from": "flux",
+        "to": "weld",
+        "par": 5
+      },
+      {
+        "from": "rump",
+        "to": "seat",
+        "par": 5
+      }
+    ],
+    "extreme": [
+      {
+        "from": "bide",
+        "to": "stay",
+        "par": 7
+      },
+      {
+        "from": "fleck",
+        "to": "stain",
+        "par": 8
+      },
+      {
+        "from": "glint",
+        "to": "spark",
+        "par": 8
+      },
+      {
+        "from": "aged",
+        "to": "worn",
+        "par": 8
+      },
+      {
+        "from": "clay",
+        "to": "tile",
+        "par": 8
+      },
+      {
+        "from": "bust",
+        "to": "raid",
+        "par": 7
+      },
+      {
+        "from": "beaked",
+        "to": "billed",
+        "par": 7
+      },
+      {
+        "from": "flog",
+        "to": "lash",
+        "par": 7
+      },
+      {
+        "from": "bland",
+        "to": "suave",
+        "par": 7
+      },
+      {
+        "from": "doom",
+        "to": "fate",
+        "par": 7
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-04T17:03:17.868Z"
+}
