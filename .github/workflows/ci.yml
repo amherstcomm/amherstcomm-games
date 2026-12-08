@@ -78,6 +78,7 @@ jobs:
               tests/contract/publish-day.test.ts
               tests/contract/preflight.test.ts
               tests/contract/check-timers.test.ts
+              tests/contract/racks.test.ts
           - group: round days
             files: >-
               tests/contract/publish-rounds-daily.test.ts
@@ -101,7 +102,7 @@ jobs:
       # rather than silently never running.
       - if: matrix.group == 'themed'
         run: |
-          listed="themed-daily publish-day preflight check-timers publish-rounds-daily generator preview drain-publish-requests publish-rounds seed-salt"
+          listed="themed-daily publish-day preflight check-timers racks publish-rounds-daily generator preview drain-publish-requests publish-rounds seed-salt"
           missing=0
           for f in tests/contract/*.test.ts; do
             name=$(basename "$f" .test.ts)
