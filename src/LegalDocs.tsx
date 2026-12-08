@@ -258,9 +258,11 @@ export function PrivacyPolicy() {
         </li>
       </List>
       <P>
-        We never see your password. Signing in with GitHub or Google tells us your
-        email address and nothing else — not your repositories, contacts, or any
-        other part of those accounts. The database enforces, at the row level, that
+        We never see your password: you type it into the company&apos;s sign-in page,
+        not this site. Company sign-in tells us your email address, your name as the
+        directory has it, and which games role you hold (playing, setting games up,
+        or running the site) — nothing else from your company account. The database
+        enforces, at the row level, that
         an account can only ever read or write its own rows.
       </P>
 
