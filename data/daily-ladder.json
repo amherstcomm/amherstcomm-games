@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "from": "fix",
+      "to": "jam",
+      "par": 4
+    },
+    "hard": {
+      "from": "cooked",
+      "to": "seared",
+      "par": 5
+    },
+    "extreme": {
+      "from": "cleft",
+      "to": "crack",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2026-12-12T01:33:58.162Z"
+}

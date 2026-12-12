@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "exult",
+          "y": "eater"
+        },
+        {
+          "x": "business",
+          "y": "hole"
+        },
+        {
+          "x": "arm",
+          "y": "stand"
+        },
+        {
+          "x": "knock",
+          "y": "cry"
+        },
+        {
+          "x": "busy",
+          "y": "man"
+        }
+      ],
+      "answers": "WyJhbnQiLCJtYW4iLCJiYW5kIiwib3V0Iiwid29yayJd",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "dog",
+          "y": "break"
+        },
+        {
+          "x": "house",
+          "y": "down"
+        },
+        {
+          "x": "blue",
+          "y": "out"
+        },
+        {
+          "x": "crack",
+          "y": "play"
+        },
+        {
+          "x": "there",
+          "y": "hand"
+        }
+      ],
+      "answers": "WyJob3VzZSIsImJyZWFrIiwicHJpbnQiLCJkb3duIiwiZm9yZSJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "down",
+          "y": "fall"
+        },
+        {
+          "x": "blue",
+          "y": "boy"
+        },
+        {
+          "x": "pull",
+          "y": "simplify"
+        },
+        {
+          "x": "star",
+          "y": "weight"
+        },
+        {
+          "x": "human",
+          "y": "red"
+        }
+      ],
+      "answers": "WyJ3aW5kIiwiYmVsbCIsIm92ZXIiLCJsaWdodCIsImtpbmQiXQ==",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-12T01:33:58.162Z"
+}

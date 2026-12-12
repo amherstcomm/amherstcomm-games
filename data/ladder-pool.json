@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "pane",
+        "to": "wall",
+        "par": 3
+      },
+      {
+        "from": "bird",
+        "to": "wing",
+        "par": 3
+      },
+      {
+        "from": "last",
+        "to": "live",
+        "par": 4
+      },
+      {
+        "from": "bang",
+        "to": "bash",
+        "par": 3
+      },
+      {
+        "from": "form",
+        "to": "kind",
+        "par": 4
+      },
+      {
+        "from": "jump",
+        "to": "leap",
+        "par": 4
+      },
+      {
+        "from": "meat",
+        "to": "seed",
+        "par": 4
+      },
+      {
+        "from": "dad",
+        "to": "pop",
+        "par": 3
+      },
+      {
+        "from": "mint",
+        "to": "pile",
+        "par": 3
+      },
+      {
+        "from": "pack",
+        "to": "pile",
+        "par": 3
+      }
+    ],
+    "hard": [
+      {
+        "from": "cage",
+        "to": "coop",
+        "par": 5
+      },
+      {
+        "from": "dull",
+        "to": "soft",
+        "par": 5
+      },
+      {
+        "from": "bend",
+        "to": "turn",
+        "par": 5
+      },
+      {
+        "from": "curved",
+        "to": "hooked",
+        "par": 6
+      },
+      {
+        "from": "scant",
+        "to": "stint",
+        "par": 5
+      },
+      {
+        "from": "gape",
+        "to": "yawn",
+        "par": 5
+      },
+      {
+        "from": "long",
+        "to": "tall",
+        "par": 5
+      },
+      {
+        "from": "burn",
+        "to": "glow",
+        "par": 6
+      },
+      {
+        "from": "boot",
+        "to": "kick",
+        "par": 5
+      },
+      {
+        "from": "face",
+        "to": "nose",
+        "par": 5
+      }
+    ],
+    "extreme": [
+      {
+        "from": "helm",
+        "to": "ship",
+        "par": 7
+      },
+      {
+        "from": "skimp",
+        "to": "stint",
+        "par": 7
+      },
+      {
+        "from": "body",
+        "to": "neck",
+        "par": 7
+      },
+      {
+        "from": "rooms",
+        "to": "suite",
+        "par": 7
+      },
+      {
+        "from": "flip",
+        "to": "leaf",
+        "par": 7
+      },
+      {
+        "from": "burned",
+        "to": "cooked",
+        "par": 8
+      },
+      {
+        "from": "trash",
+        "to": "tripe",
+        "par": 7
+      },
+      {
+        "from": "glint",
+        "to": "spark",
+        "par": 8
+      },
+      {
+        "from": "trip",
+        "to": "walk",
+        "par": 7
+      },
+      {
+        "from": "lash",
+        "to": "whip",
+        "par": 8
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-12T01:34:30.663Z"
+}

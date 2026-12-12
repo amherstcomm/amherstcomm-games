@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Going nuts",
+      "cols": 6,
+      "board": [
+        "pcashn",
+        "ecacre",
+        "amaodw",
+        "rncaea",
+        "cackmr",
+        "fttaid",
+        "uirlna",
+        "nlbemo"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibnV0Y3JhY2tlciIsInBhdGgiOls0MiwzNiwzMSwyNCwxOCwyNSwyNiwyNywyMiwyOV19LCJ3b3JkcyI6W3sidyI6InBlY2FuIiwicGF0aCI6WzAsNiw3LDEyLDE5XX0seyJ3IjoiY2FzaGV3IiwicGF0aCI6WzEsOCwzLDQsMTEsMTddfSx7InciOiJhY29ybiIsInBhdGgiOlsyLDksMTUsMTAsNV19LHsidyI6Im1hY2FkYW1pYSIsInBhdGgiOlsxMywxNCwyMCwyMSwxNiwyMywyOCwzNCw0MV19LHsidyI6ImZpbGJlcnQiLCJwYXRoIjpbMzAsMzcsNDMsNDQsNDUsMzgsMzJdfSx7InciOiJhbG1vbmQiLCJwYXRoIjpbMzMsMzksNDYsNDcsNDAsMzVdfV19"
+    },
+    "hard": {
+      "clue": "Save room for it",
+      "cols": 7,
+      "board": [
+        "debfuge",
+        "orsedts",
+        "wsssrco",
+        "notuneo",
+        "riedapk",
+        "mbeeuei",
+        "oigecdg",
+        "rualldn",
+        "sseotai"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZGVzc2VydHMiLCJwYXRoIjpbMCwxLDksMTYsMTAsMTgsMTIsMTNdfSwid29yZHMiOlt7InciOiJicm93bmllIiwicGF0aCI6WzIsOCw3LDE0LDIxLDI5LDM3XX0seyJ3IjoiZnVkZ2UiLCJwYXRoIjpbMyw0LDExLDUsNl19LHsidyI6InNvcmJldCIsInBhdGgiOlsxNSwyMiwyOCwzNiwzMCwyM119LHsidyI6InN1bmRhZSIsInBhdGgiOlsxNywyNCwyNSwzMSwzMiwyNl19LHsidyI6ImNvb2tpZSIsInBhdGgiOlsxOSwyMCwyNywzNCw0MSw0MF19LHsidyI6InB1ZGRpbmciLCJwYXRoIjpbMzMsMzksNDcsNTQsNjIsNTUsNDhdfSx7InciOiJtb3Vzc2UiLCJwYXRoIjpbMzUsNDIsNTAsNTYsNTcsNThdfSx7InciOiJlY2xhaXIiLCJwYXRoIjpbMzgsNDYsNTIsNTEsNDMsNDldfSx7InciOiJnZWxhdG8iLCJwYXRoIjpbNDQsNDUsNTMsNjEsNjAsNTldfV19"
+    },
+    "extreme": {
+      "clue": "Bundle up",
+      "cols": 8,
+      "board": [
+        "ssktbgan",
+        "ctaoogsh",
+        "arinpaok",
+        "icfmgvra",
+        "fuieield",
+        "lrclttra",
+        "rnsleezz",
+        "yiteinhi",
+        "wsnwrgle",
+        "namotimb"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid2ludGVydGltZSIsInBhdGgiOls2NCw1Nyw0OSw1OCw1OSw2OCw3Niw3Nyw3OCw3MV19LCJ3b3JkcyI6W3sidyI6InNjYXJmIiwicGF0aCI6WzAsOCwxNiwxNywyNl19LHsidyI6InNrYXRpbmciLCJwYXRoIjpbMSwyLDEwLDksMTgsMTksMjhdfSx7InciOiJ0b2JvZ2dhbiIsInBhdGgiOlszLDExLDQsMTIsNSwxMyw2LDddfSx7InciOiJzaG92ZWwiLCJwYXRoIjpbMTQsMTUsMjIsMjksMzcsMzhdfSx7InciOiJwYXJrYSIsInBhdGgiOlsyMCwyMSwzMCwyMywzMV19LHsidyI6ImljaWNsZSIsInBhdGgiOlsyNCwyNSwzNCw0Miw0MywzNV19LHsidyI6Im1pdHRlbiIsInBhdGgiOlsyNywzNiw0NCw0NSw1Myw2MV19LHsidyI6ImZsdXJyeSIsInBhdGgiOlszMiw0MCwzMyw0MSw0OCw1Nl19LHsidyI6ImJsaXp6YXJkIiwicGF0aCI6Wzc5LDcwLDYzLDU1LDU0LDQ3LDQ2LDM5XX0seyJ3Ijoic2xlaWdoIiwicGF0aCI6WzUwLDUxLDUyLDYwLDY5LDYyXX0seyJ3Ijoic25vd21hbiIsInBhdGgiOls2NSw2Niw3NSw2Nyw3NCw3Myw3Ml19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-12T01:33:58.162Z"
+}

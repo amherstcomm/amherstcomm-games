@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "from": "cram",
+      "to": "drum",
+      "par": 4
+    },
+    "hard": {
+      "from": "damp",
+      "to": "dull",
+      "par": 5
+    },
+    "extreme": {
+      "from": "tree",
+      "to": "wood",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2026-12-12T01:33:59.670Z"
+}

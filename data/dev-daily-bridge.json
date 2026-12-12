@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "gaunt",
+          "y": "down"
+        },
+        {
+          "x": "cur",
+          "y": "side"
+        },
+        {
+          "x": "work",
+          "y": "look"
+        },
+        {
+          "x": "pull",
+          "y": "hear"
+        },
+        {
+          "x": "town",
+          "y": "load"
+        }
+      ],
+      "answers": "WyJsZXQiLCJiZWQiLCJvdXQiLCJvdmVyIiwic2hpcCJd",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "hat",
+          "y": "raft"
+        },
+        {
+          "x": "clock",
+          "y": "load"
+        },
+        {
+          "x": "volley",
+          "y": "room"
+        },
+        {
+          "x": "free",
+          "y": "side"
+        },
+        {
+          "x": "sand",
+          "y": "slaughter"
+        }
+      ],
+      "answers": "WyJyZWQiLCJ3b3JrIiwiYmFsbCIsIndheSIsIm1hbiJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "pillow",
+          "y": "work"
+        },
+        {
+          "x": "guide",
+          "y": "shelf"
+        },
+        {
+          "x": "hunch",
+          "y": "packer"
+        },
+        {
+          "x": "fear",
+          "y": "body"
+        },
+        {
+          "x": "war",
+          "y": "phone"
+        }
+      ],
+      "answers": "WyJjYXNlIiwiYm9vayIsImJhY2siLCJzb21lIiwiaGVhZCJd",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-12T01:33:59.670Z"
+}

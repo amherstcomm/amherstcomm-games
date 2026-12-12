@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "lrn",
+        "pym",
+        "oui",
+        "abs"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "rih",
+        "esm",
+        "cua",
+        "tok"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "irl",
+        "pdm",
+        "sco",
+        "ean"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-12T01:33:58.162Z"
+}
