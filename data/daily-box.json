@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "eic",
+        "awv",
+        "nmg",
+        "rto"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "aro",
+        "xcb",
+        "eui",
+        "njt"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "noi",
+        "yre",
+        "mcl",
+        "apd"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:33.902Z"
+}

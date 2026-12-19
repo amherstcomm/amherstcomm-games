@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "defend",
+          "y": "hill"
+        },
+        {
+          "x": "out",
+          "y": "card"
+        },
+        {
+          "x": "shake",
+          "y": "wind"
+        },
+        {
+          "x": "wheel",
+          "y": "person"
+        },
+        {
+          "x": "stand",
+          "y": "wit"
+        }
+      ],
+      "answers": "WyJhbnQiLCJwb3N0IiwiZG93biIsImNoYWlyIiwib3V0Il0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "sure",
+          "y": "proof"
+        },
+        {
+          "x": "sea",
+          "y": "handle"
+        },
+        {
+          "x": "blue",
+          "y": "seed"
+        },
+        {
+          "x": "boy",
+          "y": "wink"
+        },
+        {
+          "x": "change",
+          "y": "rate"
+        }
+      ],
+      "answers": "WyJmaXJlIiwibWFuIiwiYmlyZCIsImhvb2QiLCJvdmVyIl0=",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "fear",
+          "y": "where"
+        },
+        {
+          "x": "any",
+          "y": "ward"
+        },
+        {
+          "x": "some",
+          "y": "break"
+        },
+        {
+          "x": "bob",
+          "y": "walk"
+        },
+        {
+          "x": "lift",
+          "y": "set"
+        }
+      ],
+      "answers": "WyJzb21lIiwid2F5IiwiZGF5IiwiY2F0Iiwib2ZmIl0=",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:50.520Z"
+}

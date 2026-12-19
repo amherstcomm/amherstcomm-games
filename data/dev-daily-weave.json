@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Getting around town",
+      "cols": 6,
+      "board": [
+        "wgsott",
+        "oaocre",
+        "tnmoro",
+        "rinprl",
+        "aseolt",
+        "tnpdye",
+        "trasba",
+        "ramuyw"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidHJhbnNwb3J0IiwicGF0aCI6WzMwLDM3LDM4LDMxLDI1LDMyLDI3LDIyLDI5XX0sIndvcmRzIjpbeyJ3Ijoid2Fnb24iLCJwYXRoIjpbMCw3LDEsNiwxM119LHsidyI6InNjb290ZXIiLCJwYXRoIjpbMiw5LDgsMyw0LDExLDE2XX0seyJ3IjoidHJvbGxleSIsInBhdGgiOls1LDEwLDE3LDIzLDI4LDM1LDM0XX0seyJ3IjoidHJhaW4iLCJwYXRoIjpbMTIsMTgsMjQsMTksMjBdfSx7InciOiJtb3BlZCIsInBhdGgiOlsxNCwxNSwyMSwyNiwzM119LHsidyI6InRyYW0iLCJwYXRoIjpbMzYsNDIsNDMsNDRdfSx7InciOiJzdWJ3YXkiLCJwYXRoIjpbMzksNDUsNDAsNDcsNDEsNDZdfV19"
+    },
+    "hard": {
+      "clue": "May I have this dance",
+      "cols": 7,
+      "board": [
+        "switwom",
+        "algnoit",
+        "brlrpos",
+        "taumakl",
+        "nojbbad",
+        "gviocci",
+        "moeloso",
+        "aorewna",
+        "bmztlag"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYmFsbHJvb20iLCJwYXRoIjpbMTQsNyw4LDE2LDE3LDExLDUsNl19LCJ3b3JkcyI6W3sidyI6InN3aW5nIiwicGF0aCI6WzAsMSwyLDEwLDldfSx7InciOiJ0d2lzdCIsInBhdGgiOlszLDQsMTIsMjAsMTNdfSx7InciOiJydW1iYSIsInBhdGgiOlsxNSwyMywyNCwzMiwzM119LHsidyI6InBvbGthIiwicGF0aCI6WzE4LDE5LDI3LDI2LDI1XX0seyJ3IjoidGFuZ28iLCJwYXRoIjpbMjEsMjIsMjgsMzUsMjldfSx7InciOiJqaXZlIiwicGF0aCI6WzMwLDM3LDM2LDQ0XX0seyJ3IjoiYm9sZXJvIiwicGF0aCI6WzMxLDM4LDQ1LDUyLDUxLDQzXX0seyJ3IjoiZGlzY28iLCJwYXRoIjpbMzQsNDEsNDcsNDAsNDhdfSx7InciOiJjb25nYSIsInBhdGgiOlszOSw0Niw1NCw2Miw1NV19LHsidyI6Im1hbWJvIiwicGF0aCI6WzQyLDQ5LDU3LDU2LDUwXX0seyJ3Ijoid2FsdHoiLCJwYXRoIjpbNTMsNjEsNjAsNTksNThdfV19"
+    },
+    "extreme": {
+      "clue": "Up, up, and away",
+      "cols": 8,
+      "board": [
+        "debarbip",
+        "nrasiprl",
+        "oallhaaa",
+        "izooipnc",
+        "pretnbeh",
+        "elpeletu",
+        "lpankimp",
+        "inericht",
+        "taflogsa",
+        "keenalpe"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidGFrZWZsaWdodCIsInBhdGgiOls2NCw2NSw3Miw3Myw2Niw2Nyw2MCw2OSw2Miw2M119LCJ3b3JkcyI6W3sidyI6ImRyb25lIiwicGF0aCI6WzAsOSwxNiw4LDFdfSx7InciOiJiYWxsb29uIiwicGF0aCI6WzIsMTAsMTksMTgsMjYsMjcsMzZdfSx7InciOiJhaXJzaGlwIiwicGF0aCI6WzMsMTIsNCwxMSwyMCwyOCwyOV19LHsidyI6ImJpcGxhbmUiLCJwYXRoIjpbNSw2LDcsMTUsMjIsMzAsMzhdfSx7InciOiJwYXJhY2h1dGUiLCJwYXRoIjpbMTMsMjEsMTQsMjMsMzEsMzksNDcsNDYsNDVdfSx7InciOiJhaXJwbGFuZSIsInBhdGgiOlsxNywyNCwzMywzMiw0MSw1MCw1MSw1OF19LHsidyI6InplcHBlbGluIiwicGF0aCI6WzI1LDM0LDQyLDQ5LDQwLDQ4LDU2LDU3XX0seyJ3Ijoicm9ja2V0IiwicGF0aCI6WzU5LDY4LDYxLDUyLDQzLDM1XX0seyJ3IjoiYmxpbXAiLCJwYXRoIjpbMzcsNDQsNTMsNTQsNTVdfSx7InciOiJzZWFwbGFuZSIsInBhdGgiOls3MCw3OSw3MSw3OCw3Nyw3Niw3NSw3NF19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:50.520Z"
+}

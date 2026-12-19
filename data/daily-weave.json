@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Picture perfect",
+      "cols": 6,
+      "board": [
+        "leopur",
+        "sexshe",
+        "cnmepa",
+        "paogra",
+        "htnsrf",
+        "oteuhl",
+        "eetgaa",
+        "rvitsh"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoicGhvdG9ncmFwaCIsInBhdGgiOlsxOCwyNCwzMCwyNSwyMCwyMSwyOCwyMywxNiwxMF19LCJ3b3JkcyI6W3sidyI6ImxlbnMiLCJwYXRoIjpbMCw3LDEzLDZdfSx7InciOiJleHBvc3VyZSIsInBhdGgiOlsxLDgsMywyLDksNCw1LDExXX0seyJ3IjoiY2FtZXJhIiwicGF0aCI6WzEyLDE5LDE0LDE1LDIyLDE3XX0seyJ3IjoibmVnYXRpdmUiLCJwYXRoIjpbMjYsMzIsMzksNDAsNDUsNDQsNDMsMzddfSx7InciOiJzaHV0dGVyIiwicGF0aCI6WzI3LDM0LDMzLDM4LDMxLDM2LDQyXX0seyJ3IjoiZmxhc2giLCJwYXRoIjpbMjksMzUsNDEsNDYsNDddfV19"
+    },
+    "hard": {
+      "clue": "Bird watching",
+      "cols": 7,
+      "board": [
+        "orlwren",
+        "raonrds",
+        "ribiicw",
+        "kogbhar",
+        "slnsilb",
+        "eoprecf",
+        "rraakin",
+        "wosldce",
+        "wolwaeh"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoic29uZ2JpcmRzIiwicGF0aCI6WzI4LDM2LDMwLDIzLDI0LDE4LDExLDEyLDEzXX0sIndvcmRzIjpbeyJ3Ijoib3Jpb2xlIiwicGF0aCI6WzAsNywxNSwyMiwyOSwzNV19LHsidyI6InJvYmluIiwicGF0aCI6WzEsOSwxNiwxNywxMF19LHsidyI6ImxhcmsiLCJwYXRoIjpbMiw4LDE0LDIxXX0seyJ3Ijoid3JlbiIsInBhdGgiOlszLDQsNSw2XX0seyJ3IjoiY2hpY2thZGVlIiwicGF0aCI6WzE5LDI1LDMyLDQwLDQ2LDQ1LDUzLDYxLDU1XX0seyJ3Ijoid2FyYmxlciIsInBhdGgiOlsyMCwyNiwyNywzNCwzMywzOSwzOF19LHsidyI6InNwYXJyb3ciLCJwYXRoIjpbMzEsMzcsNDQsNDMsNDIsNTAsNDldfSx7InciOiJmaW5jaCIsInBhdGgiOls0MSw0Nyw0OCw1NCw2Ml19LHsidyI6InN3YWxsb3ciLCJwYXRoIjpbNTEsNTksNjAsNTIsNTgsNTcsNTZdfV19"
+    },
+    "extreme": {
+      "clue": "Fresh from the garden",
+      "cols": 8,
+      "board": [
+        "onispitu",
+        "bsnoccnr",
+        "qetohaan",
+        "vuelrris",
+        "eateblep",
+        "gshaepop",
+        "cetcklet",
+        "ebbaoeap",
+        "rlaettpr",
+        "yegtucee"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoidmVnZXRhYmxlcyIsInBhdGgiOlsyNCwzMiw0MCw0OSw1MCw0MywzNiwzNywzOCwzMV19LCJ3b3JkcyI6W3sidyI6Im9uaW9uIiwicGF0aCI6WzAsMSwyLDExLDEwXX0seyJ3Ijoic3BpbmFjaCIsInBhdGgiOlszLDQsNSwxNCwyMSwxMiwyMF19LHsidyI6InR1cm5pcCIsInBhdGgiOls2LDcsMTUsMjMsMzAsMzldfSx7InciOiJiZWV0IiwicGF0aCI6WzgsMTcsMjYsMzRdfSx7InciOiJzcXVhc2giLCJwYXRoIjpbOSwxNiwyNSwzMyw0MSw0Ml19LHsidyI6ImNhcnJvdCIsInBhdGgiOlsxMywyMiwyOSwyOCwxOSwxOF19LHsidyI6ImxlZWsiLCJwYXRoIjpbMjcsMzUsNDQsNTJdfSx7InciOiJwb3RhdG8iLCJwYXRoIjpbNDUsNDYsNTUsNjIsNjksNjBdfSx7InciOiJwZXBwZXIiLCJwYXRoIjpbNDcsNTQsNjMsNzAsNzksNzFdfSx7InciOiJjZWxlcnkiLCJwYXRoIjpbNDgsNTYsNjUsNzMsNjQsNzJdfSx7InciOiJjYWJiYWdlIiwicGF0aCI6WzUxLDU5LDU4LDU3LDY2LDc0LDY3XX0seyJ3IjoibGV0dHVjZSIsInBhdGgiOls1Myw2MSw2OCw3NSw3Niw3Nyw3OF19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:33.902Z"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "from": "scab",
+      "to": "skin",
+      "par": 4
+    },
+    "hard": {
+      "from": "boar",
+      "to": "tusk",
+      "par": 6
+    },
+    "extreme": {
+      "from": "hump",
+      "to": "neck",
+      "par": 7
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:50.520Z"
+}

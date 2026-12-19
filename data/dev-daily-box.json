@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "rtf",
+        "scw",
+        "nip",
+        "eoa"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "kvt",
+        "rws",
+        "nlc",
+        "oie"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "otg",
+        "lid",
+        "nec",
+        "aub"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:50.520Z"
+}

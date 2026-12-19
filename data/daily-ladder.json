@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "from": "roam",
+      "to": "swan",
+      "par": 4
+    },
+    "hard": {
+      "from": "dashed",
+      "to": "dotted",
+      "par": 6
+    },
+    "extreme": {
+      "from": "fine",
+      "to": "thin",
+      "par": 7
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:33.902Z"
+}

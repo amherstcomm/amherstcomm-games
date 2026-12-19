@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "stand",
+          "y": "load"
+        },
+        {
+          "x": "sand",
+          "y": "boy"
+        },
+        {
+          "x": "hatch",
+          "y": "fire"
+        },
+        {
+          "x": "push",
+          "y": "rate"
+        },
+        {
+          "x": "sleepy",
+          "y": "wind"
+        }
+      ],
+      "answers": "WyJvZmYiLCJwYXBlciIsImJhY2siLCJvdmVyIiwiaGVhZCJd",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "court",
+          "y": "mate"
+        },
+        {
+          "x": "meddle",
+          "y": "place"
+        },
+        {
+          "x": "wash",
+          "y": "rage"
+        },
+        {
+          "x": "human",
+          "y": "red"
+        },
+        {
+          "x": "paper",
+          "y": "bench"
+        }
+      ],
+      "answers": "WyJyb29tIiwic29tZSIsIm91dCIsImtpbmQiLCJ3b3JrIl0=",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "second",
+          "y": "pick"
+        },
+        {
+          "x": "court",
+          "y": "husband"
+        },
+        {
+          "x": "handy",
+          "y": "power"
+        },
+        {
+          "x": "country",
+          "y": "show"
+        },
+        {
+          "x": "break",
+          "y": "size"
+        }
+      ],
+      "answers": "WyJoYW5kIiwiaG91c2UiLCJtYW4iLCJzaWRlIiwiZG93biJd",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-19T13:16:33.902Z"
+}

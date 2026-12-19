@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-19",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "have",
+        "to": "lack",
+        "par": 4
+      },
+      {
+        "from": "last",
+        "to": "live",
+        "par": 4
+      },
+      {
+        "from": "hate",
+        "to": "love",
+        "par": 3
+      },
+      {
+        "from": "sand",
+        "to": "spit",
+        "par": 4
+      },
+      {
+        "from": "sour",
+        "to": "tart",
+        "par": 4
+      },
+      {
+        "from": "soar",
+        "to": "zoom",
+        "par": 4
+      },
+      {
+        "from": "better",
+        "to": "punter",
+        "par": 3
+      },
+      {
+        "from": "class",
+        "to": "grade",
+        "par": 4
+      },
+      {
+        "from": "mail",
+        "to": "send",
+        "par": 4
+      },
+      {
+        "from": "furred",
+        "to": "haired",
+        "par": 4
+      }
+    ],
+    "hard": [
+      {
+        "from": "mush",
+        "to": "pulp",
+        "par": 5
+      },
+      {
+        "from": "dart",
+        "to": "tear",
+        "par": 5
+      },
+      {
+        "from": "gape",
+        "to": "yawn",
+        "par": 5
+      },
+      {
+        "from": "bolt",
+        "to": "slap",
+        "par": 5
+      },
+      {
+        "from": "lope",
+        "to": "trot",
+        "par": 5
+      },
+      {
+        "from": "bread",
+        "to": "flour",
+        "par": 6
+      },
+      {
+        "from": "dense",
+        "to": "heavy",
+        "par": 6
+      },
+      {
+        "from": "heap",
+        "to": "mint",
+        "par": 5
+      },
+      {
+        "from": "heaps",
+        "to": "piles",
+        "par": 6
+      },
+      {
+        "from": "care",
+        "to": "fear",
+        "par": 6
+      }
+    ],
+    "extreme": [
+      {
+        "from": "item",
+        "to": "list",
+        "par": 8
+      },
+      {
+        "from": "jolly",
+        "to": "merry",
+        "par": 8
+      },
+      {
+        "from": "flap",
+        "to": "wave",
+        "par": 8
+      },
+      {
+        "from": "chip",
+        "to": "nick",
+        "par": 7
+      },
+      {
+        "from": "quiz",
+        "to": "test",
+        "par": 7
+      },
+      {
+        "from": "crib",
+        "to": "trot",
+        "par": 7
+      },
+      {
+        "from": "beaked",
+        "to": "billed",
+        "par": 7
+      },
+      {
+        "from": "helm",
+        "to": "ship",
+        "par": 7
+      },
+      {
+        "from": "even",
+        "to": "flat",
+        "par": 8
+      },
+      {
+        "from": "tilted",
+        "to": "tipped",
+        "par": 8
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-19T13:17:36.635Z"
+}
