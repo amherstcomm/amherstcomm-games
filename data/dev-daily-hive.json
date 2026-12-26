@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "center": "o",
+      "outers": [
+        "n",
+        "c",
+        "e",
+        "d",
+        "i",
+        "v"
+      ],
+      "words": 74
+    },
+    "hard": {
+      "center": "l",
+      "outers": [
+        "g",
+        "t",
+        "e",
+        "p",
+        "a",
+        "n"
+      ],
+      "words": 84
+    },
+    "extreme": {
+      "center": "a",
+      "outers": [
+        "c",
+        "l",
+        "e",
+        "p",
+        "d",
+        "h"
+      ],
+      "words": 92
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:23.628Z"
+}

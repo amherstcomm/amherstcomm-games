@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "elh",
+        "tug",
+        "rsi",
+        "naf"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "nei",
+        "has",
+        "tmc",
+        "uro"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "sld",
+        "run",
+        "pti",
+        "aoe"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:23.628Z"
+}

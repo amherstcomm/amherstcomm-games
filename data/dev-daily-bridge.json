@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "hide",
+          "y": "line"
+        },
+        {
+          "x": "author",
+          "y": "yard"
+        },
+        {
+          "x": "frame",
+          "y": "sheet"
+        },
+        {
+          "x": "goal",
+          "y": "man"
+        },
+        {
+          "x": "box",
+          "y": "rot"
+        }
+      ],
+      "answers": "WyJvdXQiLCJzaGlwIiwid29yayIsInBvc3QiLCJjYXIiXQ==",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "fore",
+          "y": "rate"
+        },
+        {
+          "x": "hold",
+          "y": "come"
+        },
+        {
+          "x": "win",
+          "y": "how"
+        },
+        {
+          "x": "there",
+          "y": "effect"
+        },
+        {
+          "x": "handle",
+          "y": "bell"
+        }
+      ],
+      "answers": "WyJjYXN0Iiwib3ZlciIsInNvbWUiLCJhZnRlciIsImJhciJd",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "god",
+          "y": "proof"
+        },
+        {
+          "x": "spear",
+          "y": "line"
+        },
+        {
+          "x": "power",
+          "y": "wife"
+        },
+        {
+          "x": "wild",
+          "y": "boat"
+        },
+        {
+          "x": "account",
+          "y": "eater"
+        }
+      ],
+      "answers": "WyJjaGlsZCIsImhlYWQiLCJob3VzZSIsImxpZmUiLCJhbnQiXQ==",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:23.628Z"
+}

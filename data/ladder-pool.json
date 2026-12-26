@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "mass",
+        "to": "pile",
+        "par": 4
+      },
+      {
+        "from": "punt",
+        "to": "push",
+        "par": 3
+      },
+      {
+        "from": "furred",
+        "to": "haired",
+        "par": 4
+      },
+      {
+        "from": "jar",
+        "to": "lid",
+        "par": 4
+      },
+      {
+        "from": "soar",
+        "to": "zoom",
+        "par": 4
+      },
+      {
+        "from": "box",
+        "to": "lid",
+        "par": 4
+      },
+      {
+        "from": "lash",
+        "to": "welt",
+        "par": 4
+      },
+      {
+        "from": "better",
+        "to": "punter",
+        "par": 3
+      },
+      {
+        "from": "dust",
+        "to": "junk",
+        "par": 3
+      },
+      {
+        "from": "bang",
+        "to": "bash",
+        "par": 3
+      }
+    ],
+    "hard": [
+      {
+        "from": "give",
+        "to": "sell",
+        "par": 5
+      },
+      {
+        "from": "roar",
+        "to": "wail",
+        "par": 6
+      },
+      {
+        "from": "veto",
+        "to": "vote",
+        "par": 6
+      },
+      {
+        "from": "arm",
+        "to": "paw",
+        "par": 5
+      },
+      {
+        "from": "mush",
+        "to": "pulp",
+        "par": 5
+      },
+      {
+        "from": "damp",
+        "to": "dull",
+        "par": 5
+      },
+      {
+        "from": "dead",
+        "to": "live",
+        "par": 6
+      },
+      {
+        "from": "kind",
+        "to": "sort",
+        "par": 5
+      },
+      {
+        "from": "rock",
+        "to": "sway",
+        "par": 5
+      },
+      {
+        "from": "deal",
+        "to": "mint",
+        "par": 6
+      }
+    ],
+    "extreme": [
+      {
+        "from": "chunk",
+        "to": "clump",
+        "par": 8
+      },
+      {
+        "from": "creep",
+        "to": "sneak",
+        "par": 7
+      },
+      {
+        "from": "slops",
+        "to": "swill",
+        "par": 8
+      },
+      {
+        "from": "span",
+        "to": "yoke",
+        "par": 8
+      },
+      {
+        "from": "goofy",
+        "to": "silly",
+        "par": 7
+      },
+      {
+        "from": "damned",
+        "to": "doomed",
+        "par": 8
+      },
+      {
+        "from": "molded",
+        "to": "shaped",
+        "par": 8
+      },
+      {
+        "from": "poky",
+        "to": "slow",
+        "par": 7
+      },
+      {
+        "from": "teeth",
+        "to": "tooth",
+        "par": 8
+      },
+      {
+        "from": "dress",
+        "to": "frock",
+        "par": 8
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-26T14:56:54.981Z"
+}

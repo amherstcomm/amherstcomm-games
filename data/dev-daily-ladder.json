@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "from": "hint",
+      "to": "mite",
+      "par": 3
+    },
+    "hard": {
+      "from": "long",
+      "to": "tall",
+      "par": 5
+    },
+    "extreme": {
+      "from": "soap",
+      "to": "wash",
+      "par": 7
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:23.628Z"
+}

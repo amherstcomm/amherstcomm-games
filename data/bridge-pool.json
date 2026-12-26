@@ -1,0 +1,792 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": [
+      {
+        "prompts": [
+          {
+            "x": "watch",
+            "y": "hunt"
+          },
+          {
+            "x": "care",
+            "y": "loader"
+          },
+          {
+            "x": "river",
+            "y": "kick"
+          },
+          {
+            "x": "pull",
+            "y": "bid"
+          },
+          {
+            "x": "show",
+            "y": "mate"
+          }
+        ],
+        "answers": "WyJtYW4iLCJmcmVlIiwic2lkZSIsIm91dCIsInJvb20iXQ==",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "print",
+            "y": "patient"
+          },
+          {
+            "x": "workman",
+            "y": "wreck"
+          },
+          {
+            "x": "type",
+            "y": "back"
+          },
+          {
+            "x": "end",
+            "y": "ring"
+          },
+          {
+            "x": "hold",
+            "y": "crowd"
+          }
+        ],
+        "answers": "WyJvdXQiLCJzaGlwIiwic2V0IiwiZWFyIiwib3ZlciJd",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "clamp",
+            "y": "time"
+          },
+          {
+            "x": "close",
+            "y": "growth"
+          },
+          {
+            "x": "hold",
+            "y": "due"
+          },
+          {
+            "x": "hit",
+            "y": "ring"
+          },
+          {
+            "x": "war",
+            "y": "smith"
+          }
+        ],
+        "answers": "WyJkb3duIiwib3V0Iiwib3ZlciIsImhlciIsImxvY2siXQ==",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "handy",
+            "y": "hood"
+          },
+          {
+            "x": "stop",
+            "y": "house"
+          },
+          {
+            "x": "wood",
+            "y": "mark"
+          },
+          {
+            "x": "hang",
+            "y": "burst"
+          },
+          {
+            "x": "come",
+            "y": "right"
+          }
+        ],
+        "answers": "WyJtYW4iLCJsaWdodCIsImxhbmQiLCJvdXQiLCJkb3duIl0=",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "doll",
+            "y": "husband"
+          },
+          {
+            "x": "intern",
+            "y": "load"
+          },
+          {
+            "x": "wash",
+            "y": "cast"
+          },
+          {
+            "x": "bank",
+            "y": "book"
+          },
+          {
+            "x": "play",
+            "y": "log"
+          }
+        ],
+        "answers": "WyJob3VzZSIsInNoaXAiLCJvdXQiLCJub3RlIiwiYmFjayJd",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "hand",
+            "y": "down"
+          },
+          {
+            "x": "body",
+            "y": "out"
+          },
+          {
+            "x": "mountain",
+            "y": "kick"
+          },
+          {
+            "x": "pot",
+            "y": "button"
+          },
+          {
+            "x": "blow",
+            "y": "skirt"
+          }
+        ],
+        "answers": "WyJzaGFrZSIsIndvcmsiLCJzaWRlIiwiYmVsbHkiLCJvdXQiXQ==",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "pass",
+            "y": "ray"
+          },
+          {
+            "x": "print",
+            "y": "station"
+          },
+          {
+            "x": "pocket",
+            "y": "end"
+          },
+          {
+            "x": "over",
+            "y": "fill"
+          },
+          {
+            "x": "ten",
+            "y": "eater"
+          }
+        ],
+        "answers": "WyJwb3J0Iiwib3V0IiwiYm9vayIsImxhbmQiLCJhbnQiXQ==",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "mete",
+            "y": "leader"
+          },
+          {
+            "x": "hide",
+            "y": "perform"
+          },
+          {
+            "x": "cam",
+            "y": "hover"
+          },
+          {
+            "x": "may",
+            "y": "dream"
+          },
+          {
+            "x": "feed",
+            "y": "lash"
+          }
+        ],
+        "answers": "WyJyaW5nIiwib3V0IiwicHVzIiwiZGF5IiwiYmFjayJd",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "repent",
+            "y": "acid"
+          },
+          {
+            "x": "cow",
+            "y": "out"
+          },
+          {
+            "x": "pillow",
+            "y": "worker"
+          },
+          {
+            "x": "out",
+            "y": "mat"
+          },
+          {
+            "x": "clock",
+            "y": "place"
+          }
+        ],
+        "answers": "WyJhbnQiLCJoaWRlIiwiY2FzZSIsImRvb3IiLCJ3b3JrIl0=",
+        "hints": 3
+      },
+      {
+        "prompts": [
+          {
+            "x": "wash",
+            "y": "cry"
+          },
+          {
+            "x": "match",
+            "y": "store"
+          },
+          {
+            "x": "block",
+            "y": "light"
+          },
+          {
+            "x": "rain",
+            "y": "fall"
+          },
+          {
+            "x": "flex",
+            "y": "table"
+          }
+        ],
+        "answers": "WyJvdXQiLCJib29rIiwiaGVhZCIsIndhdGVyIiwidGltZSJd",
+        "hints": 3
+      }
+    ],
+    "hard": [
+      {
+        "prompts": [
+          {
+            "x": "stop",
+            "y": "step"
+          },
+          {
+            "x": "second",
+            "y": "pick"
+          },
+          {
+            "x": "partner",
+            "y": "yard"
+          },
+          {
+            "x": "lone",
+            "y": "thing"
+          },
+          {
+            "x": "slow",
+            "y": "size"
+          }
+        ],
+        "answers": "WyJvdmVyIiwiaGFuZCIsInNoaXAiLCJzb21lIiwiZG93biJd",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "shake",
+            "y": "town"
+          },
+          {
+            "x": "pull",
+            "y": "wit"
+          },
+          {
+            "x": "guide",
+            "y": "keeper"
+          },
+          {
+            "x": "head",
+            "y": "side"
+          },
+          {
+            "x": "sand",
+            "y": "boy"
+          }
+        ],
+        "answers": "WyJkb3duIiwib3V0IiwiYm9vayIsIndheSIsInBhcGVyIl0=",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "hatch",
+            "y": "yard"
+          },
+          {
+            "x": "gold",
+            "y": "bowl"
+          },
+          {
+            "x": "take",
+            "y": "station"
+          },
+          {
+            "x": "card",
+            "y": "walk"
+          },
+          {
+            "x": "wild",
+            "y": "like"
+          }
+        ],
+        "answers": "WyJiYWNrIiwiZmlzaCIsIm91dCIsImJvYXJkIiwibGlmZSJd",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "cross",
+            "y": "lap"
+          },
+          {
+            "x": "handle",
+            "y": "tender"
+          },
+          {
+            "x": "wash",
+            "y": "weigh"
+          },
+          {
+            "x": "sleepy",
+            "y": "way"
+          },
+          {
+            "x": "mantel",
+            "y": "work"
+          }
+        ],
+        "answers": "WyJvdmVyIiwiYmFyIiwib3V0IiwiaGVhZCIsInBpZWNlIl0=",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "congress",
+            "y": "hunt"
+          },
+          {
+            "x": "foot",
+            "y": "sheet"
+          },
+          {
+            "x": "hold",
+            "y": "coat"
+          },
+          {
+            "x": "bare",
+            "y": "wear"
+          },
+          {
+            "x": "awe",
+            "y": "time"
+          }
+        ],
+        "answers": "WyJtYW4iLCJ3b3JrIiwib3ZlciIsImZvb3QiLCJzb21lIl0=",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "assembly",
+            "y": "hunt"
+          },
+          {
+            "x": "hatch",
+            "y": "yard"
+          },
+          {
+            "x": "don",
+            "y": "word"
+          },
+          {
+            "x": "egg",
+            "y": "long"
+          },
+          {
+            "x": "wash",
+            "y": "run"
+          }
+        ],
+        "answers": "WyJtYW4iLCJiYWNrIiwia2V5IiwiaGVhZCIsIm91dCJd",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "fire",
+            "y": "kick"
+          },
+          {
+            "x": "buoy",
+            "y": "hill"
+          },
+          {
+            "x": "match",
+            "y": "shelf"
+          },
+          {
+            "x": "ear",
+            "y": "leader"
+          },
+          {
+            "x": "after",
+            "y": "time"
+          }
+        ],
+        "answers": "WyJzaWRlIiwiYW50IiwiYm9vayIsInJpbmciLCJsaWZlIl0=",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "star",
+            "y": "bowl"
+          },
+          {
+            "x": "hand",
+            "y": "store"
+          },
+          {
+            "x": "close",
+            "y": "look"
+          },
+          {
+            "x": "chair",
+            "y": "hole"
+          },
+          {
+            "x": "case",
+            "y": "sheet"
+          }
+        ],
+        "answers": "WyJmaXNoIiwiYm9vayIsIm91dCIsIm1hbiIsIndvcmsiXQ==",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "finger",
+            "y": "out"
+          },
+          {
+            "x": "there",
+            "y": "man"
+          },
+          {
+            "x": "under",
+            "y": "front"
+          },
+          {
+            "x": "stake",
+            "y": "class"
+          },
+          {
+            "x": "fur",
+            "y": "time"
+          }
+        ],
+        "answers": "WyJwcmludCIsImZvcmUiLCJ3YXRlciIsIm91dCIsImxvbmciXQ==",
+        "hints": 1
+      },
+      {
+        "prompts": [
+          {
+            "x": "head",
+            "y": "rain"
+          },
+          {
+            "x": "try",
+            "y": "put"
+          },
+          {
+            "x": "art",
+            "y": "book"
+          },
+          {
+            "x": "one",
+            "y": "keeper"
+          },
+          {
+            "x": "black",
+            "y": "master"
+          }
+        ],
+        "answers": "WyJyZXN0Iiwib3V0Iiwid29yayIsInRpbWUiLCJoZWFkIl0=",
+        "hints": 1
+      }
+    ],
+    "extreme": [
+      {
+        "prompts": [
+          {
+            "x": "take",
+            "y": "power"
+          },
+          {
+            "x": "skull",
+            "y": "rice"
+          },
+          {
+            "x": "paper",
+            "y": "packer"
+          },
+          {
+            "x": "try",
+            "y": "cast"
+          },
+          {
+            "x": "gun",
+            "y": "brand"
+          }
+        ],
+        "answers": "WyJvdmVyIiwiY2FwIiwiYmFjayIsIm91dCIsImZpcmUiXQ==",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "coward",
+            "y": "box"
+          },
+          {
+            "x": "hold",
+            "y": "head"
+          },
+          {
+            "x": "drop",
+            "y": "crop"
+          },
+          {
+            "x": "out",
+            "y": "log"
+          },
+          {
+            "x": "bed",
+            "y": "track"
+          }
+        ],
+        "answers": "WyJpY2UiLCJvdmVyIiwib3V0IiwiYmFjayIsInNpZGUiXQ==",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "war",
+            "y": "light"
+          },
+          {
+            "x": "hang",
+            "y": "perform"
+          },
+          {
+            "x": "wild",
+            "y": "fish"
+          },
+          {
+            "x": "bed",
+            "y": "sheet"
+          },
+          {
+            "x": "suit",
+            "y": "work"
+          }
+        ],
+        "answers": "WyJoZWFkIiwib3V0IiwiY2F0Iiwic3ByZWFkIiwiY2FzZSJd",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "second",
+            "y": "cuff"
+          },
+          {
+            "x": "cut",
+            "y": "set"
+          },
+          {
+            "x": "leader",
+            "y": "load"
+          },
+          {
+            "x": "toll",
+            "y": "way"
+          },
+          {
+            "x": "crack",
+            "y": "cast"
+          }
+        ],
+        "answers": "WyJoYW5kIiwib2ZmIiwic2hpcCIsImdhdGUiLCJkb3duIl0=",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "flash",
+            "y": "space"
+          },
+          {
+            "x": "expect",
+            "y": "eater"
+          },
+          {
+            "x": "cat",
+            "y": "bowl"
+          },
+          {
+            "x": "hat",
+            "y": "raft"
+          },
+          {
+            "x": "there",
+            "y": "runner"
+          }
+        ],
+        "answers": "WyJiYWNrIiwiYW50IiwiZmlzaCIsInJlZCIsImZvcmUiXQ==",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "foot",
+            "y": "park"
+          },
+          {
+            "x": "hang",
+            "y": "put"
+          },
+          {
+            "x": "assail",
+            "y": "hem"
+          },
+          {
+            "x": "statesman",
+            "y": "yard"
+          },
+          {
+            "x": "sun",
+            "y": "wind"
+          }
+        ],
+        "answers": "WyJiYWxsIiwib3V0IiwiYW50Iiwic2hpcCIsImRvd24iXQ==",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "back",
+            "y": "stand"
+          },
+          {
+            "x": "mail",
+            "y": "power"
+          },
+          {
+            "x": "news",
+            "y": "ration"
+          },
+          {
+            "x": "out",
+            "y": "fire"
+          },
+          {
+            "x": "black",
+            "y": "station"
+          }
+        ],
+        "answers": "WyJoYW5kIiwibWFuIiwiY2FzdCIsImJhY2siLCJvdXQiXQ==",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "store",
+            "y": "husband"
+          },
+          {
+            "x": "over",
+            "y": "word"
+          },
+          {
+            "x": "wild",
+            "y": "nap"
+          },
+          {
+            "x": "come",
+            "y": "state"
+          },
+          {
+            "x": "push",
+            "y": "burden"
+          }
+        ],
+        "answers": "WyJob3VzZSIsInBhc3MiLCJjYXQiLCJkb3duIiwib3ZlciJd",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "hard",
+            "y": "track"
+          },
+          {
+            "x": "take",
+            "y": "smart"
+          },
+          {
+            "x": "father",
+            "y": "wink"
+          },
+          {
+            "x": "turn",
+            "y": "joy"
+          },
+          {
+            "x": "world",
+            "y": "spread"
+          }
+        ],
+        "answers": "WyJiYWNrIiwib3V0IiwiaG9vZCIsIm92ZXIiLCJ3aWRlIl0=",
+        "hints": 0
+      },
+      {
+        "prompts": [
+          {
+            "x": "stand",
+            "y": "line"
+          },
+          {
+            "x": "stair",
+            "y": "work"
+          },
+          {
+            "x": "stop",
+            "y": "due"
+          },
+          {
+            "x": "body",
+            "y": "fare"
+          },
+          {
+            "x": "kick",
+            "y": "side"
+          }
+        ],
+        "answers": "WyJvdXQiLCJjYXNlIiwib3ZlciIsIndvcmsiLCJiYWNrIl0=",
+        "hints": 0
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-26T14:56:54.981Z"
+}

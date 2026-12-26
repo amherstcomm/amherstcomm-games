@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Jewelry box",
+      "cols": 6,
+      "board": [
+        "jadprs",
+        "rleeeu",
+        "barntb",
+        "geoyyo",
+        "etcolp",
+        "msreza",
+        "rlmaop",
+        "aedlal"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZ2Vtc3RvbmVzIiwicGF0aCI6WzE4LDI0LDMwLDMxLDI1LDIwLDE1LDEwLDVdfSwid29yZHMiOlt7InciOiJqYWRlIiwicGF0aCI6WzAsMSwyLDldfSx7InciOiJwZWFybCIsInBhdGgiOlszLDgsMTMsNiw3XX0seyJ3IjoicnVieSIsInBhdGgiOls0LDExLDE3LDIyXX0seyJ3IjoiYmVyeWwiLCJwYXRoIjpbMTIsMTksMTQsMjEsMjhdfSx7InciOiJ0b3BheiIsInBhdGgiOlsxNiwyMywyOSwzNSwzNF19LHsidyI6ImNvcmFsIiwicGF0aCI6WzI2LDI3LDMyLDM5LDQ1XX0seyJ3IjoiZW1lcmFsZCIsInBhdGgiOlszMywzOCw0MywzNiw0MiwzNyw0NF19LHsidyI6Im9wYWwiLCJwYXRoIjpbNDAsNDEsNDYsNDddfV19"
+    },
+    "hard": {
+      "clue": "Legendary creatures",
+      "cols": 7,
+      "board": [
+        "wevscym",
+        "byrnpec",
+        "eaiharl",
+        "ennimog",
+        "hsxdpru",
+        "minfisn",
+        "mynifai",
+        "rthoccl",
+        "uatinro"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoibXl0aGljYWwiLCJwYXRoIjpbNDIsNDMsNTAsNTEsNTksNTMsNDcsNTVdfSwid29yZHMiOlt7InciOiJ3eXZlcm4iLCJwYXRoIjpbMCw4LDIsMSw5LDEwXX0seyJ3Ijoic3BoaW54IiwicGF0aCI6WzMsMTEsMTcsMTYsMjIsMzBdfSx7InciOiJjeWNsb3BzIiwicGF0aCI6WzQsNSwxMywyMCwyNiwzMiw0MF19LHsidyI6Im1lcm1haWQiLCJwYXRoIjpbNiwxMiwxOSwyNSwxOCwyNCwzMV19LHsidyI6ImJhbnNoZWUiLCJwYXRoIjpbNywxNSwyMywyOSwyOCwyMSwxNF19LHsidyI6ImdyaWZmaW4iLCJwYXRoIjpbMjcsMzMsMzksNDYsMzgsNDUsMzddfSx7InciOiJ1bmljb3JuIiwicGF0aCI6WzM0LDQxLDQ4LDU0LDYyLDYxLDYwXX0seyJ3IjoibWlub3RhdXIiLCJwYXRoIjpbMzUsMzYsNDQsNTIsNTgsNTcsNTYsNDldfV19"
+    },
+    "extreme": {
+      "clue": "Best in show",
+      "cols": 8,
+      "board": [
+        "dmastidf",
+        "agbreefs",
+        "olmhtscl",
+        "dsuaipol",
+        "ckwhatai",
+        "royinene",
+        "gppprrli",
+        "ieopibxe",
+        "ttioeroe",
+        "ernodler"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZG9nYnJlZWRzIiwicGF0aCI6WzI0LDE2LDksMTAsMTEsMTIsMTMsNiwxNV19LCJ3b3JkcyI6W3sidyI6ImRhbG1hdGlhbiIsInBhdGgiOlswLDgsMTcsMTgsMjcsMjAsMjgsMzYsNDRdfSx7InciOiJtYXN0aWZmIiwicGF0aCI6WzEsMiwzLDQsNSwxNCw3XX0seyJ3IjoiaHVza3kiLCJwYXRoIjpbMTksMjYsMjUsMzMsNDJdfSx7InciOiJzcGFuaWVsIiwicGF0aCI6WzIxLDI5LDM4LDQ2LDU1LDYzLDU0XX0seyJ3IjoiY29sbGllIiwicGF0aCI6WzIyLDMwLDIzLDMxLDM5LDQ3XX0seyJ3IjoiY29yZ2kiLCJwYXRoIjpbMzIsNDEsNDAsNDgsNTZdfSx7InciOiJ3aGlwcGV0IiwicGF0aCI6WzM0LDM1LDQzLDUxLDUwLDU3LDY0XX0seyJ3IjoidGVycmllciIsInBhdGgiOlszNyw0NSw1Miw1Myw2MCw2OCw2OV19LHsidyI6InBvaW50ZXIiLCJwYXRoIjpbNDksNTgsNjYsNzQsNjUsNzIsNzNdfSx7InciOiJwb29kbGUiLCJwYXRoIjpbNTksNjcsNzUsNzYsNzcsNzhdfSx7InciOiJib3hlciIsInBhdGgiOls2MSw3MCw2Miw3MSw3OV19XX0="
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:20.272Z"
+}

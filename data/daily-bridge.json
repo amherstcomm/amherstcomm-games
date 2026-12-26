@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "bad",
+          "y": "piece"
+        },
+        {
+          "x": "hide",
+          "y": "post"
+        },
+        {
+          "x": "wood",
+          "y": "station"
+        },
+        {
+          "x": "priest",
+          "y": "wink"
+        },
+        {
+          "x": "cease",
+          "y": "brand"
+        }
+      ],
+      "answers": "WyJtb3V0aCIsIm91dCIsIndvcmsiLCJob29kIiwiZmlyZSJd",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "change",
+          "y": "haul"
+        },
+        {
+          "x": "king",
+          "y": "prick"
+        },
+        {
+          "x": "buoy",
+          "y": "acid"
+        },
+        {
+          "x": "green",
+          "y": "track"
+        },
+        {
+          "x": "bare",
+          "y": "note"
+        }
+      ],
+      "answers": "WyJvdmVyIiwicGluIiwiYW50IiwiYmFjayIsImZvb3QiXQ==",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "pony",
+          "y": "pipe"
+        },
+        {
+          "x": "service",
+          "y": "grove"
+        },
+        {
+          "x": "craftsman",
+          "y": "load"
+        },
+        {
+          "x": "sword",
+          "y": "tail"
+        },
+        {
+          "x": "pocket",
+          "y": "shop"
+        }
+      ],
+      "answers": "WyJ0YWlsIiwibWFuIiwic2hpcCIsImZpc2giLCJib29rIl0=",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:20.272Z"
+}

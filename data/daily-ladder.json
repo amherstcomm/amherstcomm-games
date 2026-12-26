@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "from": "melt",
+      "to": "thaw",
+      "par": 4
+    },
+    "hard": {
+      "from": "flog",
+      "to": "welt",
+      "par": 5
+    },
+    "extreme": {
+      "from": "feller",
+      "to": "logger",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:20.272Z"
+}

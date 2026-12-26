@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "iea",
+        "nvc",
+        "osf",
+        "rdg"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "ukj",
+        "eby",
+        "scr",
+        "tad"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "sib",
+        "tvn",
+        "ako",
+        "cyl"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2026-12-26T14:56:20.272Z"
+}
