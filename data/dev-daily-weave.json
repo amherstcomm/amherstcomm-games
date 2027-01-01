@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": {
+      "clue": "Written in the stars",
+      "cols": 6,
+      "board": [
+        "ztausp",
+        "oguril",
+        "edibis",
+        "macsrc",
+        "niaaev",
+        "irosio",
+        "ierrcp",
+        "hosoge"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiaG9yb3Njb3BlIiwicGF0aCI6WzQyLDQzLDM4LDMyLDMzLDQwLDM1LDQxLDQ3XX0sIndvcmRzIjpbeyJ3Ijoiem9kaWFjIiwicGF0aCI6WzAsNiwxMywxNCwxOSwyMF19LHsidyI6InRhdXJ1cyIsInBhdGgiOlsxLDIsOCw5LDMsNF19LHsidyI6InBpc2NlcyIsInBhdGgiOls1LDEwLDE3LDIzLDI4LDIxXX0seyJ3IjoiZ2VtaW5pIiwicGF0aCI6WzcsMTIsMTgsMjUsMjQsMzBdfSx7InciOiJsaWJyYSIsInBhdGgiOlsxMSwxNiwxNSwyMiwyN119LHsidyI6ImFyaWVzIiwicGF0aCI6WzI2LDMxLDM2LDM3LDQ0XX0seyJ3IjoidmlyZ28iLCJwYXRoIjpbMjksMzQsMzksNDYsNDVdfV19"
+    },
+    "hard": {
+      "clue": "Out on the water",
+      "cols": 7,
+      "board": [
+        "rabarsy",
+        "ttfpgak",
+        "ranueic",
+        "scwtkfh",
+        "ohlraft",
+        "oereryk",
+        "nercaat",
+        "taspcfo",
+        "wlooane"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3Ijoid2F0ZXJjcmFmdCIsInBhdGgiOls1Niw1MCw0OSw0Myw0NCw0NSwzOSw0Niw1NCw0OF19LCJ3b3JkcyI6W3sidyI6InJhZnQiLCJwYXRoIjpbMCwxLDksOF19LHsidyI6ImJhcmdlIiwicGF0aCI6WzIsMyw0LDExLDE4XX0seyJ3Ijoic2tpZmYiLCJwYXRoIjpbNSwxMywxOSwyNiwzM119LHsidyI6InlhY2h0IiwicGF0aCI6WzYsMTIsMjAsMjcsMzRdfSx7InciOiJ0cmF3bGVyIiwicGF0aCI6WzcsMTQsMTUsMjMsMzAsMzgsMzFdfSx7InciOiJwdW50IiwicGF0aCI6WzEwLDE3LDE2LDI0XX0seyJ3Ijoic2Nob29uZXIiLCJwYXRoIjpbMjEsMjIsMjksMjgsMzUsNDIsMzYsMzddfSx7InciOiJrYXlhayIsInBhdGgiOlsyNSwzMiw0MCw0Nyw0MV19LHsidyI6InNsb29wIiwicGF0aCI6WzUxLDU3LDU4LDU5LDUyXX0seyJ3IjoiY2Fub2UiLCJwYXRoIjpbNTMsNjAsNjEsNTUsNjJdfV19"
+    },
+    "extreme": {
+      "clue": "Best in show",
+      "cols": 8,
+      "board": [
+        "clismwte",
+        "olpeahpt",
+        "hkaispie",
+        "suynetrr",
+        "pobnliis",
+        "dgirtfde",
+        "doreeefr",
+        "alnpoldc",
+        "miabeoor",
+        "atoxergi"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiZG9nYnJlZWRzIiwicGF0aCI6WzQwLDQ5LDQxLDM0LDQzLDUyLDUzLDQ2LDM5XX0sIndvcmRzIjpbeyJ3IjoiY29sbGllIiwicGF0aCI6WzAsOCw5LDEsMiwxMV19LHsidyI6InNwYW5pZWwiLCJwYXRoIjpbMywxMCwxOCwyNywxOSwyOCwzNl19LHsidyI6Im1hc3RpZmYiLCJwYXRoIjpbNCwxMiwyMCwyOSwzNyw0NSw1NF19LHsidyI6IndoaXBwZXQiLCJwYXRoIjpbNSwxMywyMiwyMSwxNCw3LDZdfSx7InciOiJ0ZXJyaWVyIiwicGF0aCI6WzE1LDIzLDMxLDMwLDM4LDQ3LDU1XX0seyJ3IjoiaHVza3kiLCJwYXRoIjpbMTYsMjUsMjQsMTcsMjZdfSx7InciOiJwb2ludGVyIiwicGF0aCI6WzMyLDMzLDQyLDM1LDQ0LDUxLDUwXX0seyJ3IjoiZGFsbWF0aWFuIiwicGF0aCI6WzQ4LDU2LDU3LDY0LDcyLDczLDY1LDY2LDU4XX0seyJ3IjoicG9vZGxlIiwicGF0aCI6WzU5LDYwLDY5LDYyLDYxLDY4XX0seyJ3IjoiY29yZ2kiLCJwYXRoIjpbNjMsNzAsNzEsNzgsNzldfSx7InciOiJib3hlciIsInBhdGgiOls2Nyw3NCw3NSw3Niw3N119XX0="
+    }
+  },
+  "fetchedAt": "2027-01-01T16:44:56.454Z"
+}

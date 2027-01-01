@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": {
+      "sides": [
+        "eil",
+        "sot",
+        "kby",
+        "pua"
+      ],
+      "par": 2
+    },
+    "hard": {
+      "sides": [
+        "osy",
+        "cem",
+        "tid",
+        "rla"
+      ],
+      "par": 2
+    },
+    "extreme": {
+      "sides": [
+        "etd",
+        "olz",
+        "ivg",
+        "arn"
+      ],
+      "par": 2
+    }
+  },
+  "fetchedAt": "2027-01-01T16:44:54.481Z"
+}

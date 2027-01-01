@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "take",
+          "y": "placement"
+        },
+        {
+          "x": "fire",
+          "y": "land"
+        },
+        {
+          "x": "farm",
+          "y": "slide"
+        },
+        {
+          "x": "sweat",
+          "y": "keeper"
+        },
+        {
+          "x": "come",
+          "y": "drop"
+        }
+      ],
+      "answers": "WyJvdXQiLCJ3b29kIiwibGFuZCIsInNob3AiLCJiYWNrIl0=",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "hang",
+          "y": "sleep"
+        },
+        {
+          "x": "country",
+          "y": "date"
+        },
+        {
+          "x": "hard",
+          "y": "all"
+        },
+        {
+          "x": "coffee",
+          "y": "boat"
+        },
+        {
+          "x": "rest",
+          "y": "storm"
+        }
+      ],
+      "answers": "WyJvdmVyIiwibWFuIiwiY292ZXIiLCJob3VzZSIsInJhaW4iXQ==",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "screen",
+          "y": "back"
+        },
+        {
+          "x": "basket",
+          "y": "park"
+        },
+        {
+          "x": "sure",
+          "y": "wall"
+        },
+        {
+          "x": "peace",
+          "y": "table"
+        },
+        {
+          "x": "rail",
+          "y": "worthy"
+        }
+      ],
+      "answers": "WyJwbGF5IiwiYmFsbCIsImZpcmUiLCJ0aW1lIiwicm9hZCJd",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2027-01-01T16:44:54.481Z"
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": {
+      "prompts": [
+        {
+          "x": "lumber",
+          "y": "hammer"
+        },
+        {
+          "x": "counter",
+          "y": "way"
+        },
+        {
+          "x": "bed",
+          "y": "step"
+        },
+        {
+          "x": "over",
+          "y": "wide"
+        },
+        {
+          "x": "throw",
+          "y": "ward"
+        }
+      ],
+      "answers": "WyJqYWNrIiwicGFydCIsInNpZGUiLCJzdGF0ZSIsImJhY2siXQ==",
+      "hints": 3
+    },
+    "hard": {
+      "prompts": [
+        {
+          "x": "stair",
+          "y": "worker"
+        },
+        {
+          "x": "fire",
+          "y": "paper"
+        },
+        {
+          "x": "hot",
+          "y": "wind"
+        },
+        {
+          "x": "close",
+          "y": "side"
+        },
+        {
+          "x": "hold",
+          "y": "price"
+        }
+      ],
+      "answers": "WyJjYXNlIiwid2FsbCIsImhlYWQiLCJvdXQiLCJvdmVyIl0=",
+      "hints": 1
+    },
+    "extreme": {
+      "prompts": [
+        {
+          "x": "match",
+          "y": "shelf"
+        },
+        {
+          "x": "arm",
+          "y": "man"
+        },
+        {
+          "x": "door",
+          "y": "grove"
+        },
+        {
+          "x": "birth",
+          "y": "break"
+        },
+        {
+          "x": "hand",
+          "y": "where"
+        }
+      ],
+      "answers": "WyJib29rIiwiY2hhaXIiLCJtYW4iLCJkYXkiLCJzb21lIl0=",
+      "hints": 0
+    }
+  },
+  "fetchedAt": "2027-01-01T16:44:56.454Z"
+}

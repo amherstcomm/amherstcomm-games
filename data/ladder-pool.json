@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": [
+      {
+        "from": "dull",
+        "to": "mute",
+        "par": 3
+      },
+      {
+        "from": "fool",
+        "to": "gull",
+        "par": 4
+      },
+      {
+        "from": "roam",
+        "to": "swan",
+        "par": 4
+      },
+      {
+        "from": "bang",
+        "to": "bolt",
+        "par": 4
+      },
+      {
+        "from": "dour",
+        "to": "glum",
+        "par": 4
+      },
+      {
+        "from": "bull",
+        "to": "fake",
+        "par": 4
+      },
+      {
+        "from": "slim",
+        "to": "thin",
+        "par": 4
+      },
+      {
+        "from": "cast",
+        "to": "mold",
+        "par": 4
+      },
+      {
+        "from": "bar",
+        "to": "pub",
+        "par": 4
+      },
+      {
+        "from": "snap",
+        "to": "tear",
+        "par": 4
+      }
+    ],
+    "hard": [
+      {
+        "from": "ace",
+        "to": "wiz",
+        "par": 6
+      },
+      {
+        "from": "bird",
+        "to": "rump",
+        "par": 6
+      },
+      {
+        "from": "cube",
+        "to": "dice",
+        "par": 5
+      },
+      {
+        "from": "cure",
+        "to": "heal",
+        "par": 5
+      },
+      {
+        "from": "neat",
+        "to": "tidy",
+        "par": 5
+      },
+      {
+        "from": "roar",
+        "to": "yowl",
+        "par": 5
+      },
+      {
+        "from": "leaf",
+        "to": "lobe",
+        "par": 5
+      },
+      {
+        "from": "heel",
+        "to": "shoe",
+        "par": 5
+      },
+      {
+        "from": "prod",
+        "to": "stab",
+        "par": 6
+      },
+      {
+        "from": "clod",
+        "to": "lump",
+        "par": 6
+      }
+    ],
+    "extreme": [
+      {
+        "from": "dusk",
+        "to": "even",
+        "par": 7
+      },
+      {
+        "from": "cane",
+        "to": "flog",
+        "par": 8
+      },
+      {
+        "from": "new",
+        "to": "old",
+        "par": 8
+      },
+      {
+        "from": "bread",
+        "to": "clams",
+        "par": 8
+      },
+      {
+        "from": "brew",
+        "to": "sour",
+        "par": 7
+      },
+      {
+        "from": "skimp",
+        "to": "stint",
+        "par": 7
+      },
+      {
+        "from": "quiz",
+        "to": "test",
+        "par": 7
+      },
+      {
+        "from": "gawk",
+        "to": "lump",
+        "par": 7
+      },
+      {
+        "from": "dumb",
+        "to": "slow",
+        "par": 7
+      },
+      {
+        "from": "rapid",
+        "to": "river",
+        "par": 7
+      }
+    ]
+  },
+  "fetchedAt": "2027-01-01T16:45:17.232Z"
+}

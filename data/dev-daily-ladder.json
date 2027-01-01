@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": {
+      "from": "back",
+      "to": "hind",
+      "par": 4
+    },
+    "hard": {
+      "from": "cask",
+      "to": "ring",
+      "par": 5
+    },
+    "extreme": {
+      "from": "teeth",
+      "to": "tooth",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2027-01-01T16:44:56.454Z"
+}

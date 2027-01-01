@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": {
+      "clue": "On the side",
+      "cols": 6,
+      "board": [
+        "cutpsa",
+        "hwenil",
+        "aayasc",
+        "bsemkl",
+        "ciines",
+        "ondmtg",
+        "psayvr",
+        "etoyoa"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiY29uZGltZW50cyIsInBhdGgiOlsyNCwzMCwzMSwzMiwyNiwyMSwyMCwyNywzNCwyOV19LCJ3b3JkcyI6W3sidyI6ImNodXRuZXkiLCJwYXRoIjpbMCw2LDEsMiw5LDgsMTRdfSx7InciOiJwaWNrbGUiLCJwYXRoIjpbMywxMCwxNywyMiwyMywyOF19LHsidyI6InNhbHNhIiwicGF0aCI6WzQsNSwxMSwxNiwxNV19LHsidyI6Indhc2FiaSIsInBhdGgiOls3LDEzLDE5LDEyLDE4LDI1XX0seyJ3IjoibWF5byIsInBhdGgiOlszMywzOCwzOSw0Nl19LHsidyI6ImdyYXZ5IiwicGF0aCI6WzM1LDQxLDQ3LDQwLDQ1XX0seyJ3IjoicGVzdG8iLCJwYXRoIjpbMzYsNDIsMzcsNDMsNDRdfV19"
+    },
+    "hard": {
+      "clue": "Ahoy, matey",
+      "cols": 7,
+      "board": [
+        "pktspya",
+        "clnrlgn",
+        "craaecp",
+        "awesaah",
+        "nonsrso",
+        "nktrbru",
+        "rakoort",
+        "ccaeeoy",
+        "bunneer"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYnVjY2FuZWVyIiwicGF0aCI6WzU2LDU3LDQ5LDUwLDUxLDU5LDYwLDYxLDYyXX0sIndvcmRzIjpbeyJ3IjoicGxhbmsiLCJwYXRoIjpbMCw4LDE2LDksMV19LHsidyI6InRyZWFzdXJlIiwicGF0aCI6WzIsMTAsMTgsMjUsMzMsNDEsNDcsNTNdfSx7InciOiJzcHlnbGFzcyIsInBhdGgiOlszLDQsNSwxMiwxMSwxNywyNCwzMV19LHsidyI6ImFuY2hvciIsInBhdGgiOls2LDEzLDE5LDI3LDM0LDQwXX0seyJ3IjoiY3JldyIsInBhdGgiOls3LDE1LDIzLDIyXX0seyJ3IjoiY2Fubm9uIiwicGF0aCI6WzE0LDIxLDI4LDM1LDI5LDMwXX0seyJ3IjoicGFycm90IiwicGF0aCI6WzIwLDI2LDMyLDM4LDQ1LDM3XX0seyJ3Ijoia3Jha2VuIiwicGF0aCI6WzM2LDQyLDQzLDQ0LDUyLDU4XX0seyJ3IjoiYm9vdHkiLCJwYXRoIjpbMzksNDYsNTQsNDgsNTVdfV19"
+    },
+    "extreme": {
+      "clue": "Life is better in flip-flops",
+      "cols": 8,
+      "board": [
+        "sseaebsh",
+        "urshlluo",
+        "sifgwcvt",
+        "uenaskee",
+        "bnvcrnol",
+        "coseenrk",
+        "oeadduee",
+        "lorrwanl",
+        "breumllk",
+        "eezbrela"
+      ],
+      "answers": "eyJzcGFuZ3JhbSI6eyJ3IjoiYm9hcmR3YWxrIiwicGF0aCI6WzMyLDQxLDUwLDU5LDUxLDYwLDYxLDcwLDcxXX0sIndvcmRzIjpbeyJ3Ijoic3VyZmluZyIsInBhdGgiOlswLDgsOSwxOCwxNywyNiwxOV19LHsidyI6InNlYXNoZWxsIiwicGF0aCI6WzEsMiwzLDEwLDExLDQsMTIsMTNdfSx7InciOiJidWNrZXQiLCJwYXRoIjpbNSwxNCwyMSwyOSwzMCwyM119LHsidyI6InNob3ZlbCIsInBhdGgiOls2LDcsMTUsMjIsMzEsMzldfSx7InciOiJzdW5zY3JlZW4iLCJwYXRoIjpbMTYsMjQsMzMsNDIsMzUsMzYsNDMsNDQsNDVdfSx7InciOiJ3YXZlIiwicGF0aCI6WzIwLDI3LDM0LDI1XX0seyJ3Ijoic25vcmtlbCIsInBhdGgiOlsyOCwzNywzOCw0Niw0Nyw1NCw2M119LHsidyI6ImNvb2xlciIsInBhdGgiOls0MCw0OCw1Nyw1Niw0OSw1OF19LHsidyI6ImR1bmUiLCJwYXRoIjpbNTIsNTMsNjIsNTVdfSx7InciOiJicmVlemUiLCJwYXRoIjpbNjQsNjUsNzIsNzMsNzQsNjZdfSx7InciOiJ1bWJyZWxsYSIsInBhdGgiOls2Nyw2OCw3NSw3Niw3Nyw2OSw3OCw3OV19XX0="
+    }
+  },
+  "fetchedAt": "2027-01-01T16:44:54.481Z"
+}

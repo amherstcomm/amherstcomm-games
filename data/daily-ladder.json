@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-01",
+  "byDifficulty": {
+    "easy": {
+      "from": "dame",
+      "to": "lady",
+      "par": 3
+    },
+    "hard": {
+      "from": "char",
+      "to": "sear",
+      "par": 5
+    },
+    "extreme": {
+      "from": "goon",
+      "to": "thug",
+      "par": 8
+    }
+  },
+  "fetchedAt": "2027-01-01T16:44:54.481Z"
+}
